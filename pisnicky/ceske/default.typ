@@ -13,6 +13,7 @@
 #include "carpe_diem.typ"
 #include "cernej_pasazer.typ"
 // #include "cerne_oci_jdete_spat.typ"
+#include "cert_vi_proc.typ"
 #include "chci_ti_rict.typ"
 #include "chci_zas_v_tobe_spat.typ"
 #include "chvalim_te_zeme_ma.typ"
