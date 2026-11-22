@@ -24,6 +24,7 @@
 #include "dajana.typ"
 #include "delani.typ"
 #include "delfini.typ"
+#include "de_nimes.typ"
 #include "dinosaur.typ"
 #include "divokej_hoskej_tymian.typ"
 #include "drobna_paralela.typ"

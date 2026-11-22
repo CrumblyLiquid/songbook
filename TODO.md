@@ -75,7 +75,7 @@
 - [x] Vlaštovky
 - [ ] Vlak v 0.5
 - [ ] Voda už je svařená
-- [ ] Z diplomky nemám nic
+- [x] Z diplomky nemám nic
 - [ ] Za svou pravdou stát
 - [ ] Zakázané uvolnění
 - [x] Zpátky do lesů
