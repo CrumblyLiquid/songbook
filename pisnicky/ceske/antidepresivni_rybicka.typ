@@ -5,7 +5,7 @@
 
 #show: doc => song(
   title: [Antidepresivní rybička],
-  author: [Vypsaná fixa],
+  author: [Vypsaná fiXa],
   doc,
 )
 

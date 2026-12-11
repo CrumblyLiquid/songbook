@@ -17,6 +17,7 @@
 #include "rolling_in_the_deep.typ"
 #include "scarborough_fair.typ"
 #include "someone_like_you.typ"
+#include "somewhere_over_the_rainbow.typ"
 #include "the_sound_of_silence.typ"
 #include "undisclosed_desires.typ"
 #include "viva_la_vida.typ"
