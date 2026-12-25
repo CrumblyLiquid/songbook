@@ -1,11 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Král a klaun],
   author: [Karel Kryl],
   url: "https://www.youtube.com/watch?v=rFQrmL61QWA",
-  line_spacing: 0.5em,
-  font_size: 0.90em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.90em),
   doc,
 )
 

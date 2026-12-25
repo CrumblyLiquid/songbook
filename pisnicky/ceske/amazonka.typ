@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Amazonka],
@@ -13,7 +10,7 @@
 #solo[G C/G G]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   column-gutter: 3em,
   verse[
     Byly krásný naše #c[G]plány,#c[Gsus4 G]\
@@ -22,10 +19,10 @@
     #c[Ami7]starší jsme jen o pár #c[D]let.#c[Dsus4 D]
   ],
   verse[
-    #c[~]Tenkrát byly děti malý,\
-    #c[~]ale život utíká,\
-    #c[~]už na "táto" slyší jinej,\
-    #c[~]i když si tak neříká.
+    #c[]Tenkrát byly děti malý,\
+    #c[]ale život utíká,\
+    #c[]už na "táto" slyší jinej,\
+    #c[]i když si tak neříká.
   ],
 )
 
@@ -37,7 +34,7 @@
 ]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   column-gutter: 3em,
   verse[
     Kluci tenkrát, co tě znali,\

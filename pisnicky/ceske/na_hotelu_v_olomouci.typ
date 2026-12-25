@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Na hotelu v Olomouci],
@@ -14,8 +14,8 @@
 ]
 
 #chorus[
-  #rep(repeat: 3)[#c[Dmi]Na, #s[Ami]na, #s[C G]na...]\
-  #c[Dmi]Na, #s[F]na, #c[C G]na...
+  #rep(3)[#c[Dmi]Na, #c[Ami]na, #c[C G]na...]\
+  #c[Dmi]Na, #c[F]na, #c[C G]na...
 ]
 
 #verse[
@@ -37,8 +37,8 @@
 ]
 
 #chorus[
-  #rep(repeat: 3)[#c[Emi]Na, #s[Hmi]na, #s[D A]na...]\
-  #c[Emi]Na, #s[G]na, #c[D A]na...
+  #rep(3)[#c[Emi]Na, #c[Hmi]na, #c[D A]na...]\
+  #c[Emi]Na, #c[G]na, #c[D A]na...
 ]
 
 #verse[

@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Husličky],
@@ -11,10 +8,10 @@
 
 #verse[
   #rep[
-    #c[C]Čí že ste, husličky, #c[F]či#w[C]e, #c[Dmi]kdo vás tu #c[Ami~]zane#w[G]chal
+    #c[C]Čí že ste, husličky, #c[F]či#c[C]e, #c[Dmi]kdo vás tu #c[Ami]zane#c[G]chal
   ]\
-  #c[Dmi7]na trávě #c[G]pová#w[C]lané,#c[F] #s[Dmi]na trávě #c[G]pová#w[C]lané,#c[F]\
-  #c[Dmi]u paty #c[Ami]oře#w[G]cha?#c[Dmi Ami G]
+  #c[Dmi7]na trávě #c[G]pová#c[C]lané,#c[F] #c[Dmi]na trávě #c[G]pová#c[C]lané,#c[F]\
+  #c[Dmi]u paty #c[Ami]oře#c[G]cha?#c[Dmi Ami G]
 ]
 
 #verse[

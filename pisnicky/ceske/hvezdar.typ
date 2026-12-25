@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Hvězdář],
@@ -55,7 +52,7 @@
 ]
 
 #bridge[
-  #rep(repeat: 3)[
+  #rep(3)[
     Obzor ne#c[D]klesne níž, je ráno #c[A]a ty spíš.\
     Od vlků #c[Emi]odraná hvězdáře #c[G]Giordána...
   ]

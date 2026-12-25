@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Muzeum],
@@ -21,45 +18,45 @@
 ]
 
 #verse[
-  #ca[A]Budeš-li poslouchat a #ca[E]nebudeš-li #ca[F\#mi]odmlouvat,\
-  složíš-li svoje #ca[D]maturity, #ca[A]vychováš pár dětí a #ca[E]vyděláš dost #ca[A]peněz,#ca[E]\
-  #ca[A]můžeš se za odměnu #ca[E]svézt na velkém #ca[F\#mi]kolotoči,\
-  dostaneš #ca[D]krásnou knihu s #ca[A]věnováním #ca[E]zaru#ca[A]čeně\
-  #ca[D]a ty bys chtěl plout na hřbetě #ca[A]krokodýla\
-  #ca[Hmi]po řece Nil a volat: "#ca[G]Tutanchámon, #ca[D]Vivat, Vivat!" #ca[A]po egyptském #ca[D]kraji\
-  v #ca[A]pět třicet pět jednou z #ca[E]pravidelných #ca[F\#mi]linek,\
-  sedm zastávek do #ca[D]Kateřinek, #ca[A]ukončete nástup, #ca[E]dveře se #ca[A]zavírají
+  #c[A]Budeš-li poslouchat a #c[E]nebudeš-li #c[F\#mi]odmlouvat,\
+  složíš-li svoje #c[D]maturity, #c[A]vychováš pár dětí a #c[E]vyděláš dost #c[A]peněz,#c[E]\
+  #c[A]můžeš se za odměnu #c[E]svézt na velkém #c[F\#mi]kolotoči,\
+  dostaneš #c[D]krásnou knihu s #c[A]věnováním #c[E]zaru#c[A]čeně\
+  #c[D]a ty bys chtěl plout na hřbetě #c[A]krokodýla\
+  #c[Hmi]po řece Nil a volat: "#c[G]Tutanchámon, #c[D]Vivat, Vivat!" #c[A]po egyptském #c[D]kraji\
+  v #c[A]pět třicet pět jednou z #c[E]pravidelných #c[F\#mi]linek,\
+  sedm zastávek do #c[D]Kateřinek, #c[A]ukončete nástup, #c[E]dveře se #c[A]zavírají
 ]
 
 #verse[
-  #ca[A]Pionýrský šátek #ca[E]uvážeš si #ca[F\#mi]kolem krku,\
-  ve Valtické #ca[D]poručíš si #ca[A]čtyři deci rumu a #ca[E]utopence k #ca[A]tomu,#ca[E]\
-  #ca[A]na politém stole #ca[E]na ubruse #ca[F\#mi]píšeš svou rýmovanou #ca[D]Odysseu,\
-  #ca[A]nežli přijde někdo, #ca[E]abys šel už #ca[A]domů\
-  ale #ca[D]není žádné doma jako #ca[A]není žádné #ca[Hmi]venku,\
-  není žádné venku, #ca[G]to jsou jenom #ca[D]slova, která #ca[A]obrátit se #ca[D]dají\
-  v #ca[A]pět třicet pět jednou z #ca[E]pravidelných #ca[F\#mi]linek,\
-  sedm zastávek do #ca[D]Kateřinek, #ca[A]ukončete nástup, #ca[E]dveře se #ca[A]zavírají
+  #c[A]Pionýrský šátek #c[E]uvážeš si #c[F\#mi]kolem krku,\
+  ve Valtické #c[D]poručíš si #c[A]čtyři deci rumu a #c[E]utopence k #c[A]tomu,#c[E]\
+  #c[A]na politém stole #c[E]na ubruse #c[F\#mi]píšeš svou rýmovanou #c[D]Odysseu,\
+  #c[A]nežli přijde někdo, #c[E]abys šel už #c[A]domů\
+  ale #c[D]není žádné doma jako #c[A]není žádné #c[Hmi]venku,\
+  není žádné venku, #c[G]to jsou jenom #c[D]slova, která #c[A]obrátit se #c[D]dají\
+  v #c[A]pět třicet pět jednou z #c[E]pravidelných #c[F\#mi]linek,\
+  sedm zastávek do #c[D]Kateřinek, #c[A]ukončete nástup, #c[E]dveře se #c[A]zavírají
 ]
 
 #verse[
-  #ca[A]Možná si k tobě někdo #ca[E]přisedne,\
-  a #ca[F\#mi]možná to bude zrovna #ca[D]muž, který #ca[A]osobně znal #ca[E]Egypťana #ca[A]Sinuheta,#ca[E]\
-  #ca[A]dřevěnou nohou bude #ca[E]vyťukávat #ca[F\#mi]do podlahy\
-  rytmus #ca[D]metronomu, #ca[A]který tady klepe #ca[E]od počátku #ca[A]světa\
-  #ca[D]nebyli jsme, nebudem a #ca[A]nebyli jsme, #ca[Hmi]nebudem\
-  a co budem, až #ca[G]nebudem, jen #ca[D]navezená mrva v #ca[A]boží #ca[D]stáji\
-  v #ca[A]pět třicet pět jednou z #ca[E]pravidelných #ca[F\#mi]linek,\
-  sedm zastávek do #ca[D]Kateřinek, #ca[A]ukončete nástup, #ca[E]dveře se #ca[A]zavírají
+  #c[A]Možná si k tobě někdo #c[E]přisedne,\
+  a #c[F\#mi]možná to bude zrovna #c[D]muž, který #c[A]osobně znal #c[E]Egypťana #c[A]Sinuheta,#c[E]\
+  #c[A]dřevěnou nohou bude #c[E]vyťukávat #c[F\#mi]do podlahy\
+  rytmus #c[D]metronomu, #c[A]který tady klepe #c[E]od počátku #c[A]světa\
+  #c[D]nebyli jsme, nebudem a #c[A]nebyli jsme, #c[Hmi]nebudem\
+  a co budem, až #c[G]nebudem, jen #c[D]navezená mrva v #c[A]boží #c[D]stáji\
+  v #c[A]pět třicet pět jednou z #c[E]pravidelných #c[F\#mi]linek,\
+  sedm zastávek do #c[D]Kateřinek, #c[A]ukončete nástup, #c[E]dveře se #c[A]zavírají
 ]
 
 #verse[
-  #ca[A]Žena doma pláče a #ca[E]děti doma #ca[F\#mi]pláčí\
-  pes potřebuje #ca[D]venčit a #ca[A]stát potřebuje daň z #ca[E]přidané #ca[A]hodnoty#ca[E]\
-  #ca[A]a ty si koupíš #ca[E]krejčovský #ca[F\#mi]metr\
-  a pak nůžkama #ca[D]odstřiháváš #ca[A]pondělí úterý středy #ca[E]čtvrtky pátky #ca[A]soboty\
-  #ca[D]v neděli zajdeš #ca[A]do Slezského #ca[Hmi]muzea\
-  podívat se #ca[G]na vitrínu #ca[D]kterou tam #ca[A]pro tebe už #ca[D]mají\
-  v #ca[A]pět třicet pět jednou z #ca[E]pravidelných #ca[F\#mi]linek,\
-  sedm zastávek do #ca[D]Kateřinek, #ca[A]ukončete nástup, #ca[E]dveře se #ca[A]zavírají
+  #c[A]Žena doma pláče a #c[E]děti doma #c[F\#mi]pláčí\
+  pes potřebuje #c[D]venčit a #c[A]stát potřebuje daň z #c[E]přidané #c[A]hodnoty#c[E]\
+  #c[A]a ty si koupíš #c[E]krejčovský #c[F\#mi]metr\
+  a pak nůžkama #c[D]odstřiháváš #c[A]pondělí úterý středy #c[E]čtvrtky pátky #c[A]soboty\
+  #c[D]v neděli zajdeš #c[A]do Slezského #c[Hmi]muzea\
+  podívat se #c[G]na vitrínu #c[D]kterou tam #c[A]pro tebe už #c[D]mají\
+  v #c[A]pět třicet pět jednou z #c[E]pravidelných #c[F\#mi]linek,\
+  sedm zastávek do #c[D]Kateřinek, #c[A]ukončete nástup, #c[E]dveře se #c[A]zavírají
 ]

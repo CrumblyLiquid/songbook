@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Srdce jako kníže Rohan],
@@ -18,10 +15,10 @@
 ]
 
 #verse[
-  #ca[F]Moje teta, tvoje teta, #ca[C]parole\
-  #ca[Ami]Dvaatřicet karet křepčí #ca[G]na stole\
-  #ca[F]Měsíc svítí sám a chleba n#ca[C]ežere\
-  #ca[Ami]Ty to ale koukej trefit, f#ca[G]rajere, protože
+  #c[F]Moje teta, tvoje teta, #c[C]parole\
+  #c[Ami]Dvaatřicet karet křepčí #c[G]na stole\
+  #c[F]Měsíc svítí sám a chleba n#c[C]ežere\
+  #c[Ami]Ty to ale koukej trefit, f#c[G]rajere, protože
 ]
 
 #chorus[
@@ -32,47 +29,47 @@
 ]
 
 #verse[
-  #ca[F]Ať jsi přes den docent nebo #ca[C]tunelář\
-  #ca[Ami]Herold svatý pravdy nebo j#ca[G]inej lhář\
-  #ca[F]Tady na to každej kašle z#ca[C]vysoka\
-  #ca[Ami]Pravda je jen jedna. #ca[G]Slova proroka\
+  #c[F]Ať jsi přes den docent nebo #c[C]tunelář\
+  #c[Ami]Herold svatý pravdy nebo j#c[G]inej lhář\
+  #c[F]Tady na to každej kašle z#c[C]vysoka\
+  #c[Ami]Pravda je jen jedna. #c[G]Slova proroka\
   Říkaj, že
 ]
 
 #chorus[
-  #ca[F]Když je valcha u starýho R#ca[C]ůžičky\
-  #ca[Ami]Budou vcelku na nic všechny ř#ca[G]ečičky\
-  #ca[F]Buďto trefa, nebo kufr\
-  #ca[C]Smůla, nebo šnit\
-  #ca[Ami]Jen to srdce jako Rohan #ca[G]musíš mít
+  #c[F]Když je valcha u starýho R#c[C]ůžičky\
+  #c[Ami]Budou vcelku na nic všechny ř#c[G]ečičky\
+  #c[F]Buďto trefa, nebo kufr\
+  #c[C]Smůla, nebo šnit\
+  #c[Ami]Jen to srdce jako Rohan #c[G]musíš mít
 ]
 
 #verse[
-  #ca[F]Kdo se bojí, má jen hnědý k#ca[C]aliko\
-  #ca[Ami]Možná občas nebudeš mít na #ca[G]mlíko\
-  #ca[F]Jistě ale poznáš, #ca[C]co jsi vlastně zač\
-  #ca[Ami]Svět nepatřil nikomu #ca[G]kdo nebyl hráč. A proto
+  #c[F]Kdo se bojí, má jen hnědý k#c[C]aliko\
+  #c[Ami]Možná občas nebudeš mít na #c[G]mlíko\
+  #c[F]Jistě ale poznáš, #c[C]co jsi vlastně zač\
+  #c[Ami]Svět nepatřil nikomu #c[G]kdo nebyl hráč. A proto
 ]
 
 #chorus[
-  #ca[F]Ať je valcha u starýho R#ca[C]ůžičky\
-  #ca[Ami]Nebo pouť až k tváři Boží rod#ca[G]ičky\
-  #ca[F]Ať je válka, červen, mlha\
-  #ca[C]Bouřka nebo klid\
-  #ca[Ami]Srdce jako kníže Rohan #ca[G]musíš mít
+  #c[F]Ať je valcha u starýho R#c[C]ůžičky\
+  #c[Ami]Nebo pouť až k tváři Boží rod#c[G]ičky\
+  #c[F]Ať je válka, červen, mlha\
+  #c[C]Bouřka nebo klid\
+  #c[Ami]Srdce jako kníže Rohan #c[G]musíš mít
 ]
 
 #chorus[
-  #ca[F]Dnes je valcha u starýho R#ca[C]ůžičky\
-  #ca[Ami]Když jsi malej, tak si stoupni na #ca[G]špičky\
-  #ca[F]Malej nebo nachlapenej\
-  #ca[C]Cikán, Brňák, Žid -\
-  #ca[Ami]Srdce jako kníže Rohan #ca[G]musíš mít
+  #c[F]Dnes je valcha u starýho R#c[C]ůžičky\
+  #c[Ami]Když jsi malej, tak si stoupni na #c[G]špičky\
+  #c[F]Malej nebo nachlapenej\
+  #c[C]Cikán, Brňák, Žid -\
+  #c[Ami]Srdce jako kníže Rohan #c[G]musíš mít
 ]
 
 #chorus[
-  #ca[F]Dnes je valcha u starýho R#ca[C]ůžičky.\
-  #ca[Ami]Dej si prachy do pořádný r#ca[G]uličky\
-  #ca[F]Co je na tom, že to není\
-  #ca[C]Extra nóbl byt? #ca[Ami]Srdce jako kníže Rohan #ca[G]musíš mít
+  #c[F]Dnes je valcha u starýho R#c[C]ůžičky.\
+  #c[Ami]Dej si prachy do pořádný r#c[G]uličky\
+  #c[F]Co je na tom, že to není\
+  #c[C]Extra nóbl byt? #c[Ami]Srdce jako kníže Rohan #c[G]musíš mít
 ]

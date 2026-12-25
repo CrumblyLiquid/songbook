@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Šípková Růženka],
@@ -25,11 +25,11 @@
 #solo[A Emi A Emi G A Emi]
 
 #verse[
-  #ca[Emi]Kdo ji ústa k ústům dá, kdo ji #ca[D]zachrání,\
-  #ca[Emi]kdo si dívku pobledlou, #ca[Hmi]vezme za paní.\
-  #ca[Emi]Vyjdi zítra za ní a #ca[D]nevěř pohádkám,\
+  #c[Emi]Kdo ji ústa k ústům dá, kdo ji #c[D]zachrání,\
+  #c[Emi]kdo si dívku pobledlou, #c[Hmi]vezme za paní.\
+  #c[Emi]Vyjdi zítra za ní a #c[D]nevěř pohádkám,\
   // TODO: Optional chords
-  #ca[Emi]žádný princ už není, #ca[Hmi]musíš tam jít sám.#ca[(C)]
+  #c[Emi]žádný princ už není, #c[Hmi]musíš tam jít sám.#c[(C)]
 ]
 
 #chorus[

@@ -1,11 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Ztrácíš se],
   author: [Marek Ztracený],
-  line_spacing: 0.5em,
-  font_size: 0.9em,
-  columns: 2,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.9em),
+  columns: (desktop: 2),
   doc,
 )
 
@@ -47,7 +47,7 @@
   Ztrácíš se z mojí paměti...
 ]
 
-#colbreak()
+#for_variant((desktop: colbreak()))
 
 #verse[
   #c[F]Já přece vím, že jsem ten, co chybuje, a marně #c[G]doufá...\

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Skládanka],
@@ -15,19 +15,19 @@
 ]
 
 #verse[
-  Do závě#ca[A]sů nutí se #ca[Hmi]den a my máme #ca[A]půlnoc,\
-  cítím tvůj #ca[A]dech a trochu se #ca[Hmi]bráním hladit tě #ca[A]víc,\
-  poprvé #ca[E]blízko, blízko tě mám\
-  a tvoje #ca[F\#mi]tvář je plná stop #ca[D]mých,\
-  začnu se #ca[A]bát, jestli to moje #ca[Hmi]rád ti neublí#ca[E]ží.
+  Do závě#c[A]sů nutí se #c[Hmi]den a my máme #c[A]půlnoc,\
+  cítím tvůj #c[A]dech a trochu se #c[Hmi]bráním hladit tě #c[A]víc,\
+  poprvé #c[E]blízko, blízko tě mám\
+  a tvoje #c[F\#mi]tvář je plná stop #c[D]mých,\
+  začnu se #c[A]bát, jestli to moje #c[Hmi]rád ti neublí#c[E]ží.
 ]
 
 #verse[
-  A už se mi #ca[A]stýská, pitomej #ca[Hmi]čas, už musíš #ca[A]jít,\
-  uklidím #ca[A]okurky, polštáře, #ca[Hmi]naposledy pusu ti #ca[A]dám,\
-  ruce si #ca[E]chvíli nebudu mýt,\
-  pel z tvojí #ca[F\#mi]kůže nechci si #ca[D]vzít,\
-  tak zase #ca[A]zítra, ty můj #ca[Hmi]vánku milova#ca[E]ný.
+  A už se mi #c[A]stýská, pitomej #c[Hmi]čas, už musíš #c[A]jít,\
+  uklidím #c[A]okurky, polštáře, #c[Hmi]naposledy pusu ti #c[A]dám,\
+  ruce si #c[E]chvíli nebudu mýt,\
+  pel z tvojí #c[F\#mi]kůže nechci si #c[D]vzít,\
+  tak zase #c[A]zítra, ty můj #c[Hmi]vánku milova#c[E]ný.
 ]
 
 #verse[

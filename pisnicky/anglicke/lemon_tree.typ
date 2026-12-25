@@ -1,11 +1,8 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Lemon Tree],
   author: [Fool's Garden],
-  font_size: 0.85em,
-  columns: 2,
-  gutter: 0.25em,
   doc,
 )
 
@@ -34,7 +31,7 @@
   I'm #c[C]turnin' my head #c[G]up and down\
   I'm #c[Ami]turnin', turnin', turnin', turnin', #c[Emi]turnin' around\
   And #c[F]all that I can #c[F\#dim7]see is just another #c[G]lemon tree#c[G7]
-]
+]<lemon-tree>
 
 #bridge[
   Sing\
@@ -43,10 +40,10 @@
   #c[Emi]Dap, di-di-li-#c[Ami]da
 ]
 
-#colbreak()
+#for_variant((desktop: colbreak()))
 
 #verse[
-  #c[~]I'm sittin' here, I missed the power\
+  #c[]I'm sittin' here, I missed the power\
   I'd like to go out, takin' a shower\
   But there's a heavy cloud inside my head\
   I feel so tired, put myself into bed\
@@ -66,7 +63,7 @@
   And you wonder
 ]
 
-#chorus[
+#chorus(ref: <lemon-tree>)[
   I wonder how, I wonder why\
   Yesterday, you told me 'bout the blue, blue sky\
   And all that I can see is just a yellow lemon tree\

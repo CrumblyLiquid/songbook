@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Miluju a maluju],
@@ -44,5 +41,5 @@
   srdce z lásky maluju.\
   Protože já, protože já,\
   protože já miluju.\
-  A #c[C]miluju#c[F][~] a #c[C]maluju#c[F][,] a #c[C]miluju#c[F][~] a #c[C]maluju#c[F C F].
+  A #c[C]miluju#c[F] a #c[C]maluju#c[F][,] a #c[C]miluju#c[F] a #c[C]maluju#c[F C F].
 ]

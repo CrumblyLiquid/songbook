@@ -1,22 +1,22 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Got my mind set on you],
   author: [George Harrison],
-  font_size: 0.9em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.9em),
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
 #chorus[
-  I got my mind #c[C\#mi]set #s[G\#7]on #s[C\#mi]you\
+  #snip[I got my mind #c[C\#mi]set #c[G\#7]on #c[C\#mi]you]\
   I got my mind #c[E]set #c[H]on #c[E]you\
-  I got my mind #c[C\#mi]set #s[G\#7]on #s[C\#mi]you\
+  I got my mind #c[C\#mi]set #c[G\#7]on #c[C\#mi]you\
   I got my mind #c[E]set #c[H]on #c[E]you
-]
+]<got-my-mind>
 
 #verse[
-  But it's gonna take #c[E]money#c[A H]\
+  #snip[But it's gonna take #c[E]money#c[A H]]\
   A whole lotta #c[E]spendin' #c[A]mo#c[H]ney\
   It's gonna take #c[E]plenty of #c[A]mo#c[H]ney\
   To do it right, #c[E]child#c[A H]
@@ -26,41 +26,31 @@
   It's gonna take patience and time, mmm\
   To do it, to do it, to do it, to do it, to do it\
   To do it right, child
-]
+]<its-gonna-take-money>
 
-#chorus[
-  I got my mind set on you...
-]
+#chorus(ref: <got-my-mind>)
 
 #bridge[
-  And #c[E]this time I know it's #c[A]real\
+  #snip[And #c[E]this time I know it's #c[A]real]\
   The #c[E]feelin' that I #c[A]feel\
   I #c[E]know if I put my mind #c[A]to it\
   I #c[E]know that I really can #c[H7]do it
-]
+]<this-time-i-know-its-real>
 
-#chorus[
-  I got my mind set on you...
-]
+#chorus(ref: <got-my-mind>)
 
-#verse[
-  \= 1.
-]
+#verse(ref: <its-gonna-take-money>)
 
-#chorus[
-  I got my mind set on you...
-]
+#chorus(ref: <got-my-mind>)
 
-#bridge[
-  And this time I know it's real...
-]
+#bridge(ref: <this-time-i-know-its-real>)
 
-#verse[
-  \= 1.
-]
+#verse(ref: <its-gonna-take-money>)
 
-#chorus[
-  #c[C\#mi]Set #s[G\#7]on #s[C\#mi]you\
-  #c[E]Set #c[H]on #c[E]you
+#chorus(ref: <got-my-mind>)[
+  #primary[
+    #c[C\#mi]Set #c[G\#7]on #c[C\#mi]you\
+    #c[E]Set #c[H]on #c[E]you
+  ]
 ]
 

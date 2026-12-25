@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Lachtani],
@@ -9,14 +9,14 @@
 #set text(size: 0.9em)
 
 #chorus[
-  #rep[#c[C]Lach, lach, #c[F]jé#s[C]jé, #c[Ami]lach, lach, #c[G]jé#s[C]jé]
+  #rep[#c[C]Lach, lach, #c[F]jé#c[C]jé, #c[Ami]lach, lach, #c[G]jé#c[C]jé]
 ]
 
 #verse[
   #c[C]Jedna lachtaní #c[F]rodi#c[C]na\
   #c[Ami]rozhodla se, že si vyjde #c[G]do ki#c[C]na,\
   jeli #c[C]vlakem, metrem, lodí a pak #c[F]tramva#c[C]jí\
-  a teď #c[Ami]u kina Vesmír #c[G]lachta#c[C][jí.]~\
+  a teď #c[Ami]u kina Vesmír #c[G]lachta#c[C][jí.]\
   #c[G]Lachtaní úspory #c[C]dali dohromady,\
   #c[G]koupili si lístky #c[C]do první #c[G]řady,\
   #c[C]táta lachtan řekl: "Nebudem #c[F]třít bí#c[C]du"\
@@ -28,7 +28,7 @@
 ]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   gutter: -2em,
   [
     #verse[

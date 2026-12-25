@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Let It Be],
@@ -16,9 +16,9 @@
 ]
 
 #chorus[
-  #c[C]Let it #c[Ami]be, let it #c[G]be, let it #c[F]be, let it #c[C]be\
+  #snip[#c[C]Let it #c[Ami]be], let it #c[G]be, let it #c[F]be, let it #c[C]be\
   #c[C]Whisper words of #c[G]wisdom, let it #c[F C Dmi C]be
-]
+]<words-of-wisdom>
 
 #verse[
   And when the broken hearted people living in the world agree\
@@ -32,15 +32,9 @@
   There will be an answer, let it be
 ]
 
-#chorus[
-  Let it be, let it be, let it be, let it be\
-  Whisper words of wisdom, let it be
-]
+#chorus(ref: <words-of-wisdom>)
 
-#chorus[
-  Let it be, let it be, let it be, let it be\
-  Whisper words of wisdom, let it be, be
-]
+#chorus(ref: <words-of-wisdom>)
 
 #verse[
   And when the night is cloudy there is still a light that shines on me\
@@ -49,13 +43,6 @@
   Speaking words of wisdom, let it be
 ]
 
-#chorus[
-  And let it be, let it be, let it be, let it be\
-  Whisper words of wisdom, let it be
-]
+#chorus(ref: <words-of-wisdom>)
 
-#chorus[
-  And let it be, let it be, let it be, let it be\
-  Whisper words of wisdom, let it be
-]
-
+#chorus(ref: <words-of-wisdom>)

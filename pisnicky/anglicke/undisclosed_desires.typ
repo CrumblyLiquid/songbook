@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Undisclosed Desires],
@@ -15,11 +15,11 @@
 ]
 
 #chorus[
-  #c[Ami]I want to #c[C]reconcile the #c[Emi]violence in your #c[G]heart\
+  #snip[#c[Ami]I want to #c[C]reconcile the #c[Emi]violence in your #c[G]heart]\
   #c[Ami]I want to #c[C]recognize your #c[Emi]beauty's not just a #c[G]mask\
   #c[Ami]I want to #c[C]exorcise the #c[Emi]demons from your #c[G]past\
   #c[Ami]I want to #c[C]satisfy the #c[Emi]undisclosed #c[G]desires in your #c[C]heart
-]
+]<reconcile-the-violence>
 
 #verse[
   You trick your lovers that you're wicked and divine\
@@ -28,9 +28,7 @@
   Tease me, you are the one
 ]
 
-#verse[
-  I want to reconcile...
-]
+#chorus(ref: <reconcile-the-violence>)
 
 #solo[Ami Emi Ami Emi]
 
@@ -39,9 +37,6 @@
   Trust me, you are the one
 ]
 
-#chorus[
-  I want to reconcile...
-]
-
+#chorus(ref: <reconcile-the-violence>)
 #solo[C Emi C Emi]
 

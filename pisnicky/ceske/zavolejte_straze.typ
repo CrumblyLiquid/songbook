@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Zavolejte Stráže],
@@ -12,18 +12,18 @@
 ]
 
 #verse[
-  #ca[E]Skutálí si páže kouli velké ráže\
-  #ca[H]kouli velké ráže, #ca[E]můžete se smát
+  #c[E]Skutálí si páže kouli velké ráže\
+  #c[H]kouli velké ráže, #c[E]můžete se smát
 ]
 
 #verse[
-  #ca[E]Vám se asi zdá, že páže nedokáže \
-  #ca[H]páže nedokáže #ca[E]ztéci pevný hrad
+  #c[E]Vám se asi zdá, že páže nedokáže \
+  #c[H]páže nedokáže #c[E]ztéci pevný hrad
 ]
 
 #verse[
-  #ca[E]To neznáte páže, s koulí velké ráže\
-  #ca[H]s koulí velké ráže, #ca[E]může se to stát
+  #c[E]To neznáte páže, s koulí velké ráže\
+  #c[H]s koulí velké ráže, #c[E]může se to stát
 ]
 
 #chorus[
@@ -32,12 +32,12 @@
 ]
 
 #verse[
-  #ca[E]Zavolejte stráže, zbláznilo se páže\
-  #ca[H]zbláznilo se páže, #ca[E]prý chce dobýt hrad
+  #c[E]Zavolejte stráže, zbláznilo se páže\
+  #c[H]zbláznilo se páže, #c[E]prý chce dobýt hrad
 ]
 
 #verse[
-  #ca[E]To neznáte páže, s koulí velké ráže\
-  #ca[H]s koulí velké ráže, #ca[E]může se to stát
+  #c[E]To neznáte páže, s koulí velké ráže\
+  #c[H]s koulí velké ráže, #c[E]může se to stát
 ]
 

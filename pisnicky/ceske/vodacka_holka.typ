@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Vodácká holka],
@@ -17,17 +14,17 @@
 ]
 
 #verse[
-  Kdo #ca[Ami]pádlem jen #ca[Emi]kmitne a #ca[F]převrátí #ca[C]loď\
-  Pak #ca[Ami]ječí jak #ca[Emi]staženej z #ca[G]ků#ca[C]že\
-  Že #ca[Ami]ty jseš ta #ca[Emi]atrapa, #ca[F]ty jseš ten #ca[C]cvok\
-  Co za #ca[D]každý cvaknutí mů#ca[G]že
+  Kdo #c[Ami]pádlem jen #c[Emi]kmitne a #c[F]převrátí #c[C]loď\
+  Pak #c[Ami]ječí jak #c[Emi]staženej z #c[G]ků#c[C]že\
+  Že #c[Ami]ty jseš ta #c[Emi]atrapa, #c[F]ty jseš ten #c[C]cvok\
+  Co za #c[D]každý cvaknutí mů#c[G]že
 ]
 
 #verse[
-  #ca[C]Je pěkná jak #ca[Dmi]ráno a #ca[F]voní jak #ca[G]les\
-  Když #ca[C]na dřevo #ca[Dmi]u ohně #ca[F]hrá#ca[G]vá\
-  Je #ca[C]zrádná jak #ca[Dmi]kočka a #ca[F]věrná jak #ca[G]pes\
-  Ta #ca[C]holka, co #ca[Dmi]při tobě #ca[G]spá#ca[C]vá
+  #c[C]Je pěkná jak #c[Dmi]ráno a #c[F]voní jak #c[G]les\
+  Když #c[C]na dřevo #c[Dmi]u ohně #c[F]hrá#c[G]vá\
+  Je #c[C]zrádná jak #c[Dmi]kočka a #c[F]věrná jak #c[G]pes\
+  Ta #c[C]holka, co #c[Dmi]při tobě #c[G]spá#c[C]vá
 ]
 
 #chorus[
@@ -40,24 +37,24 @@
 ]
 
 #verse[
-  Kdo #ca[C]připálí #ca[Dmi]rejži a #ca[F]přesolí #ca[G]čaj\
-  Kdo #ca[C]sůl nechá v #ca[Dmi]posledním #ca[F]kem#ca[G]pu\
-  Kdo #ca[C]ráj změní v #ca[Dmi]peklo a #ca[F]peklo zas v #ca[G]ráj\
-  Kdo #ca[C]zná všechny #ca[Dmi]písničky #ca[G]trem#ca[C]pů
+  Kdo #c[C]připálí #c[Dmi]rejži a #c[F]přesolí #c[G]čaj\
+  Kdo #c[C]sůl nechá v #c[Dmi]posledním #c[F]kem#c[G]pu\
+  Kdo #c[C]ráj změní v #c[Dmi]peklo a #c[F]peklo zas v #c[G]ráj\
+  Kdo #c[C]zná všechny #c[Dmi]písničky #c[G]trem#c[C]pů
 ]
 
 #verse[
-  Kdo #ca[Ami]přeje ti #ca[Emi]štěstí a #ca[F]kope ti #ca[C]hrob\
-  Kdo #ca[Ami]sladce hned #ca[Emi]šeptá, hned #ca[F]vří#ca[C]ská\
-  A #ca[Ami]koho bys #ca[Emi]roztrh' a #ca[F]praštil a #ca[C]kop\
-  A #ca[D]po kom se celej den stý#ca[G]ská
+  Kdo #c[Ami]přeje ti #c[Emi]štěstí a #c[F]kope ti #c[C]hrob\
+  Kdo #c[Ami]sladce hned #c[Emi]šeptá, hned #c[F]vří#c[C]ská\
+  A #c[Ami]koho bys #c[Emi]roztrh' a #c[F]praštil a #c[C]kop\
+  A #c[D]po kom se celej den stý#c[G]ská
 ]
 
 #verse[
-  Až #ca[C]vlasy nám #ca[Dmi]odbarví #ca[F]nebeskej #ca[G]král\
-  A #ca[C]vrásky nám #ca[Dmi]počmáraj' #ca[F]ků#ca[G]ži\
-  Svý #ca[C]holce dej #ca[Dmi]pusu a #ca[F]řekni; jdem #ca[G]dál\
-  A na #ca[C]pádlo #ca[Dmi]polož jí #ca[G]rů#ca[C]ži
+  Až #c[C]vlasy nám #c[Dmi]odbarví #c[F]nebeskej #c[G]král\
+  A #c[C]vrásky nám #c[Dmi]počmáraj' #c[F]ků#c[G]ži\
+  Svý #c[C]holce dej #c[Dmi]pusu a #c[F]řekni; jdem #c[G]dál\
+  A na #c[C]pádlo #c[Dmi]polož jí #c[G]rů#c[C]ži
 ]
 
 #chorus[

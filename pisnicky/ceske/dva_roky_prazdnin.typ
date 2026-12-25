@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dva roky prázdnin],
@@ -10,7 +10,7 @@
   #c[Ami]Vzhůru na palubu, #c[Dmi]dálky #c[Ami]volají,\
   #c[Ami]vítr už příhodný #c[G]vane #c[Ami]nám.\
   #c[Ami]Tajemné příběhy #c[Dmi]nás teď #c[Ami]čekají,\
-  #c[Ami]tvým domovem bude #c[G]oce#w[Ami]án.
+  #c[Ami]tvým domovem bude #c[G]oce#c[Ami]án.
 ]
 
 #chorus[

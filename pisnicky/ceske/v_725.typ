@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [V 7:25],
@@ -31,10 +28,10 @@
 ]
 
 #verse[
-  #ca[Ami]Kdyby mi tréma ta #ca[C]nesebrala všechna témata,\
-  #ca[G]jak řeč zavésti #ca[D]beze trapných předzvěstí.\
-  #ca[Ami]Až bude zatáčka #ca[C]nenápadně k ní se namačkám,\
-  #ca[G]pak se jí omluvím, #ca[D]aspoň tak s ní promluvím, když –
+  #c[Ami]Kdyby mi tréma ta #c[C]nesebrala všechna témata,\
+  #c[G]jak řeč zavésti #c[D]beze trapných předzvěstí.\
+  #c[Ami]Až bude zatáčka #c[C]nenápadně k ní se namačkám,\
+  #c[G]pak se jí omluvím, #c[D]aspoň tak s ní promluvím, když –
 ]
 
 #chorus[

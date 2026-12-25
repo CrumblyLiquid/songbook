@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Blue (Da Ba Dee)],
   author: [Eiffel 65],
-  font_size: 0.9em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.9em),
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
@@ -21,19 +21,15 @@
 ]
 
 #chorus[
-  I'm #c[Ami]Blue da ba #c[G]dee da ba #c[C]daa\
+  #snip[I'm #c[Ami]Blue] da ba #c[G]dee da ba #c[C]daa\
   da ba #c[F]dee da ba #c[Ami]daa da ba #c[G]dee da ba #c[C]daa\
   da ba #c[F]dee da ba #c[Ami]daa da ba #c[G]dee da ba #c[C]daa\
   da ba #c[F]dee da ba #c[Ami]daa da ba #c[G]dee da ba #c[Ami]daa
-]
+]<im-blue>
 
-#chorus[
-  I'm Blue...
-]
+#chorus(ref: <im-blue>)
 
 #bridge[
-  #set text(size: 0.95em)
-
   #c[Emi]I have a blue house with a blue window,
   #c[Emi]blue is the colour of all that I #c[Ami]wear.\
   #c[Emi]Blue are the streets and all the trees are too,
@@ -45,13 +41,10 @@
   #c[G]blue are the feelings that #c[C]live inside me
 ]
 
-#chorus[
-  I'm Blue...
-]
+#chorus(ref: <im-blue>)
 
-#chorus[
-  I'm Blue...
-]
+#chorus(ref: <im-blue>)
+
 
 #verse[
   Inside and outside\

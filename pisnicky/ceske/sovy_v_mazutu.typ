@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Sovy v mazutu],
@@ -32,10 +29,10 @@
 ]
 
 #verse[
-  #ca[G]Hajný jde #ca[D]sklesle #ca[C]lesní #ca[G]tišinou\
-  #ca[G]a cestou #ca[D]sbírá #ca[C]umrlé #ca[G]zmije\
-  #ca[G]včera byl #ca[D]na Bábě a #ca[C]neví čí #ca[G]jsou\
-  #ca[G]jestli jsou to #ca[D]zmije nebo #ca[C]schizofréni#ca[G]e.
+  #c[G]Hajný jde #c[D]sklesle #c[C]lesní #c[G]tišinou\
+  #c[G]a cestou #c[D]sbírá #c[C]umrlé #c[G]zmije\
+  #c[G]včera byl #c[D]na Bábě a #c[C]neví čí #c[G]jsou\
+  #c[G]jestli jsou to #c[D]zmije nebo #c[C]schizofréni#c[G]e.
 ]
 
 #chorus[

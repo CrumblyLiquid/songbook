@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Pět ježibab],
@@ -17,15 +14,15 @@
 ]
 
 #verse[
-  #ca[Dmi]Pět ježibab #ca[A]s jedním u#ca[Dmi]chem\
-  #ca[Dmi]jako hejno #ca[A]letí vzdu#ca[Dmi]chem,\
-  #ca[F]letí, letí #ca[C]v letu sva#ca[F]čí\
-  #ca[Dmi]pět ježibab #ca[A]na tryská#ca[Dmi]či.
+  #c[Dmi]Pět ježibab #c[A]s jedním u#c[Dmi]chem\
+  #c[Dmi]jako hejno #c[A]letí vzdu#c[Dmi]chem,\
+  #c[F]letí, letí #c[C]v letu sva#c[F]čí\
+  #c[Dmi]pět ježibab #c[A]na tryská#c[Dmi]či.
 ]
 
 #verse[
-  #ca[Dmi]Pět ježibab #ca[A]s jedním no#ca[Dmi]sem\
-  #ca[Dmi]volá na mě: "#ca[A]Arnošt, pojď #ca[Dmi]sem!"\
-  #ca[F]A když nejdu, #ca[C]tak se ště#ca[F]tí,\
-  #ca[Dmi]pět ježibab #ca[A]na koště#ca[Dmi]ti.
+  #c[Dmi]Pět ježibab #c[A]s jedním no#c[Dmi]sem\
+  #c[Dmi]volá na mě: "#c[A]Arnošt, pojď #c[Dmi]sem!"\
+  #c[F]A když nejdu, #c[C]tak se ště#c[F]tí,\
+  #c[Dmi]pět ježibab #c[A]na koště#c[Dmi]ti.
 ]

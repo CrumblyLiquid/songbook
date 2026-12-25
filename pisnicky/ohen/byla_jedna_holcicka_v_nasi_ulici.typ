@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Byla jedna holčička v naší ulici],
@@ -19,33 +19,33 @@
   #c[A]vlněný tričko #c[D]přes úzký boky.\
   #c[D]Ona byla štíhlá #c[A]jako rybička,\
   #c[A]oba dva se vešli do #c[D]jednoho trička.
+]<kalhoty>
+
+#verse[
+  #c[D]Když vyrostla holčička #c[A]v naší ulici\
+  #c[A]tak si vzala chlapečka #c[D]s bílou čepicí.\
+  #c[D]Z chlapečka se vyklubal #c[A]statný kapitán,\
+  #c[A]svaly měl jak Herkules, #c[D]břicho jako džbán.
+]
+
+#chorus(ref: <kalhoty>)[
+  #c[D]Nosil kalhoty #c[A]dole široký,\
+  #c[A]vlněný tričko #c[D]přes tlustý boky.\
+  #c[D]Říkal jí stále #c[A]moje rybičko,\
+  #c[A]oba dva však měli #c[D]své vlastní tričko
 ]
 
 #verse[
-  #ca[D]Když vyrostla holčička #ca[A]v naší ulici\
-  #ca[A]tak si vzala chlapečka #ca[D]s bílou čepicí.\
-  #ca[D]Z chlapečka se vyklubal #ca[A]statný kapitán,\
-  #ca[A]svaly měl jak Herkules, #ca[D]břicho jako džbán.
+  #c[D]Teď chodí babička #c[A]naší ulicí,\
+  #c[A]za ní cupe dědeček #c[D]s bílou čepicí.\
+  #c[D]O dědečkovi se ví, #c[A]že byl admirál,\
+  #c[A]že pil když byl námořníkem #c[D]a že pije dál.
 ]
 
-#chorus[
-  #ca[D]Nosil kalhoty #ca[A]dole široký,\
-  #ca[A]vlněný tričko #ca[D]přes tlustý boky.\
-  #ca[D]Říkal jí stále #ca[A]moje rybičko,\
-  #ca[A]oba dva však měli #ca[D]své vlastní tričko
-]
-
-#verse[
-  #ca[D]Teď chodí babička #ca[A]naší ulicí,\
-  #ca[A]za ní cupe dědeček #ca[D]s bílou čepicí.\
-  #ca[D]O dědečkovi se ví, #ca[A]že byl admirál,\
-  #ca[A]že pil když byl námořníkem #ca[D]a že pije dál.
-]
-
-#chorus[
-  #ca[D]Nosí kalhoty #ca[A]dole široký,\
-  #ca[A]vlněný svetr přes #ca[D]suchý boky,\
-  #ca[D]Když zapadá večer za #ca[A]hory sluníčko,\
-  #ca[A]Ona čeká na něho a #ca[D]plete mu tričko.
+#chorus(ref: <kalhoty>)[
+  #c[D]Nosí kalhoty #c[A]dole široký,\
+  #c[A]vlněný svetr přes #c[D]suchý boky,\
+  #c[D]Když zapadá večer za #c[A]hory sluníčko,\
+  #c[A]Ona čeká na něho a #c[D]plete mu tričko.
 ]
 

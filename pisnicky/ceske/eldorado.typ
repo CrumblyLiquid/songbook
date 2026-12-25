@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Eldorádo],
   author: [Waldemar Matuška],
-  font_size: 0.99em,
+  font_size: (desktop: 0.99em),
   doc,
 )
 
@@ -23,9 +23,9 @@
 ]
 
 // TODO: Scoped transposition
-#transpose_state.update(c => c + 2)
+#transpose_offset(2)[
 #verse[
-  #c[Ami]Báchorce #c[G]té uvě#c[Ami]ří, #s[Ami]dávno #c[G]už jen někte#c[Ami]ří,\
+  #c[Ami]Báchorce #c[G]té uvě#c[Ami]ří, #c[Ami]dávno #c[G]už jen někte#c[Ami]ří,\
   #c[Ami]spíš než #c[C]zlatonosný #c[D]štít, #c[F]nám dnes #c[C]rozum káže #c[G]jít.#c[E]
 ]
 
@@ -45,5 +45,5 @@
 #chorus[
   Jít a hledat Eldorádo... (2x)
 ]
-#transpose_state.update(c => c - 2)
+]
 

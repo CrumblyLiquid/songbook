@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Antidepresivní rybička],
@@ -19,26 +16,26 @@
 #chorus[
   A ona #c[C]plave z orgánu #c[G]do orgánu\
   žere #c[Ami]plevel kte#c[D]rej po ránu\
-  #c[C]omotáva mozek a #c[G]kotníky na konci peles#c[Ami]ti #s[D]hu!
+  #c[C]omotáva mozek a #c[G]kotníky na konci peles#c[Ami]ti #c[D]hu!
 ]
 
 #chorus[
-  A ona #ca[C]plave z modřiny #ca[G]do modřiny\
-  a #ca[Ami]vygumuje je #ca[D]uplně všechny\
-  a #ca[C]tvoje vnitřní orgány #ca[G]tolerují tvoje rebelst#ca[Ami]ví #sa[D]hu!
+  A ona #c[C]plave z modřiny #c[G]do modřiny\
+  a #c[Ami]vygumuje je #c[D]uplně všechny\
+  a #c[C]tvoje vnitřní orgány #c[G]tolerují tvoje rebelst#c[Ami]ví #c[D]hu!
 ]
 
 #verse[
-  Veze si #ca[C]antidepre#ca[Emi]sivní rybič#ca[F]ku\
-  #ca[C]městem, co má #ca[Emi]velkou spoustu #ca[F]pastí\
-  fa#ca[C]lešný městský #ca[Emi]strážník ba#ca[F]ry a zloději kol\
-  a #ca[C]nebo prostě #ca[Emi]každý koho #ca[F]si -- ty -- vymyslíš.
+  Veze si #c[C]antidepre#c[Emi]sivní rybič#c[F]ku\
+  #c[C]městem, co má #c[Emi]velkou spoustu #c[F]pastí\
+  fa#c[C]lešný městský #c[Emi]strážník ba#c[F]ry a zloději kol\
+  a #c[C]nebo prostě #c[Emi]každý koho #c[F]si -- ty -- vymyslíš.
 ]
 
 #chorus[
-  Ona je #ca[C]rebel, kouří i #ca[G]na zastávce.\
-  Jí to #ca[Ami]chutná #ca[D]v týhle válce\
-  a #ca[C]její vnitřní orgány #ca[G]tolerují její rebelst#ca[Ami]ví.
+  Ona je #c[C]rebel, kouří i #c[G]na zastávce.\
+  Jí to #c[Ami]chutná #c[D]v týhle válce\
+  a #c[C]její vnitřní orgány #c[G]tolerují její rebelst#c[Ami]ví.
 ]<antidepresivni-rybicka-rebel>
 
 #chorus(ref: <antidepresivni-rybicka-rebel>)[
@@ -46,9 +43,9 @@
 ]
 
 #chorus[
-  A potom #ca[C]přijde DJ #ca[G]PUNK,\
-  bude to #ca[Ami]nejlepší herec a #ca[D]další\
-  a #ca[C]celej under#ca[G]ground i ryba #ca[Ami]pod monopolem. #ca[D]
+  A potom #c[C]přijde DJ #c[G]PUNK,\
+  bude to #c[Ami]nejlepší herec a #c[D]další\
+  a #c[C]celej under#c[G]ground i ryba #c[Ami]pod monopolem. #c[D]
 ]<antidepresivni-rybicka-djpunk>
 
 #chorus(ref: <antidepresivni-rybicka-djpunk>)[

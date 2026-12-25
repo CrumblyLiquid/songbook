@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Každý ví, že nad kouzla není (2018)],
-  font_size: 0.89em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.89em),
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Těšínská],
@@ -9,9 +9,9 @@
 // TODO: Pozice akordů F E Ami
 #verse[
   #c[Ami]Kdybych se narodil #c[Dmi]před sto lety
-  #c[F]v #c[E]tomhle #c[Ami]městě,#c[Dmi F E Ami][~]~\
+  #c[F]v #c[E]tomhle #c[Ami]městě,#c[Dmi F E Ami]\
   #c[Ami]u Larischů na zahradě #c[Dmi]trhal bych květy
-  #c[F]své #c[E]ne#c[Ami]věstě,#c[Dmi F E Ami][~]~\
+  #c[F]své #c[E]ne#c[Ami]věstě,#c[Dmi F E Ami]\
   #c[C]moje nevěsta by #c[Dmi]byla dcera ševcova\
   #c[F]z domu Kamiňskich #c[C]odněkud ze Lvova,\
   #c[Ami]kochal bym ja i #c[Dmi]pieščil,

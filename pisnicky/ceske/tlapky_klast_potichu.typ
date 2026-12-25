@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #let both(body) = underline(offset: 0.15em, stroke: (dash: "dashed"), body)
 
@@ -17,7 +14,7 @@
   doc,
 )
 
-#section(prefix: "I", suffix: ":")[
+#section(marker: (prefix: "I", suffix: ":", style: text.with(weight: "bold")))[
   #c[D] Už jsi #c[G]velice odvážná...#c[D] A to je #c[G]dobře! #c[D G D G]\
 ]
 
@@ -33,16 +30,16 @@
 ]
 
 #verse[
-  #ca[D]Ráno až #ca[G]vylezeš
-  _(_#ca[D]_Ráno až _#ca[G]_vylezu)_
-  #ca[D]z pelíš#ca[G]ku,\
-  #ca[Emi]blechy si #ca[A]vydrbej
-  _(_#ca[Emi]_blechy si _#ca[A]_vydrbu)_
-  #ca[Emi]z kožíš#ca[A]ku.\
-  #ca[Hmi]Protože #ca[E]kočičí #ca[Hmi]holčič#ca[E]ka\
-  #ca[H]musí být #ca[E]rozkošná #ca[H]šelmič#ca[A]ka.\
+  #c[D]Ráno až #c[G]vylezeš
+  _(_#c[D]_Ráno až _#c[G]_vylezu)_
+  #c[D]z pelíš#c[G]ku,\
+  #c[Emi]blechy si #c[A]vydrbej
+  _(_#c[Emi]_blechy si _#c[A]_vydrbu)_
+  #c[Emi]z kožíš#c[A]ku.\
+  #c[Hmi]Protože #c[E]kočičí #c[Hmi]holčič#c[E]ka\
+  #c[H]musí být #c[E]rozkošná #c[H]šelmič#c[A]ka.\
   #c[D]#both[Musí být ]#c[G]#both[rozkošná].#c[D G]..
-  #s[F\#mi]#both[šelmič]#c[H]#both[ka]...
+  #c[F\#mi]#both[šelmič]#c[H]#both[ka]...
 ]
 
 #solo[
@@ -54,25 +51,25 @@
 ]
 
 #verse[
-  #ca[D]_Tlapky klást _#ca[G]_potichu_
-  (#ca[D]Tlapky klást #ca[G]potichu)
-  #ca[D]_ležér_#ca[G]_ně,_\
-  #ca[Emi]_ty kluku _#ca[A]_kočičí_
-  (#ca[Emi A][\~ pískání \~])
-  #ca[Emi]_nežer _#ca[A]_mě_.\
-  #ca[Hmi]_Takhle se _#ca[E]_kocourek _#ca[Hmi]_necho_#ca[E]_vá,_\
-  #ca[H]_vypadáš _#ca[E]_jak balík _#ca[H]_z venko_#ca[A]_va._\
+  #c[D]_Tlapky klást _#c[G]_potichu_
+  (#c[D]Tlapky klást #c[G]potichu)
+  #c[D]_ležér_#c[G]_ně,_\
+  #c[Emi]_ty kluku _#c[A]_kočičí_
+  (#c[Emi A][\~ pískání \~])
+  #c[Emi]_nežer _#c[A]_mě_.\
+  #c[Hmi]_Takhle se _#c[E]_kocourek _#c[Hmi]_necho_#c[E]_vá,_\
+  #c[H]_vypadáš _#c[E]_jak balík _#c[H]_z venko_#c[A]_va._\
 ]
 
 #verse[
-  #ca[D]_Ráno až _#ca[G]_vylezeš_
-  (#ca[D]Ráno až #ca[G]vylezu)
-  #ca[D]_z pelíš_#ca[G]_ku,_\
-  #ca[Emi]_blechy si _#ca[A]_vydrbej_
-  (#ca[Emi]blechy si #ca[A]vydrbu)
-  #ca[Emi]_z kožíš_#ca[A]_ku._\
-  #ca[Hmi]_Protože _#ca[E]_kočičí _#ca[Hmi]_mladý _#ca[E]_pán_\
-  #ca[H]_musí být _#ca[E]_šarmantní _#ca[H]_ele_#ca[A]_gán._\
-  #ca[D]#both[Musí být ]#ca[G]#both[šarmantní].#ca[D G]..~ #ca[F\#mi]#both[ele]#ca[H]#both[gán]...
+  #c[D]_Ráno až _#c[G]_vylezeš_
+  (#c[D]Ráno až #c[G]vylezu)
+  #c[D]_z pelíš_#c[G]_ku,_\
+  #c[Emi]_blechy si _#c[A]_vydrbej_
+  (#c[Emi]blechy si #c[A]vydrbu)
+  #c[Emi]_z kožíš_#c[A]_ku._\
+  #c[Hmi]_Protože _#c[E]_kočičí _#c[Hmi]_mladý _#c[E]_pán_\
+  #c[H]_musí být _#c[E]_šarmantní _#c[H]_ele_#c[A]_gán._\
+  #c[D]#both[Musí být ]#c[G]#both[šarmantní].#c[D G]..~ #c[F\#mi]#both[ele]#c[H]#both[gán]...
 ]
 

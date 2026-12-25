@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Třešně zrály],
@@ -14,7 +14,7 @@
 ]
 #chorus[
   #c[C]Jó, třešně #c[Ami]zrály, #c[Dmi]zrovna #c[G7]třešně #c[C]zrály,\
-  #c[C]sladký #c[E7]třešně #c[Ami]zrá#w[F]ly, a #c[Dmi]jak to #c[G7]bylo #c[C]dál?#c[(G7)]
+  #c[C]sladký #c[E7]třešně #c[Ami]zrá#c[F]ly, a #c[Dmi]jak to #c[G7]bylo #c[C]dál?#c[(G7)]
 ]
 #verse[
   Tam, jak je ta skála, ta velká bílá skála,\

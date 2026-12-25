@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Ferda jede na kole],
@@ -15,37 +15,37 @@
 ]
 
 #verse[
-  #ca[D]Svalilo se s heknutím, #ca[A]zakvičelo leknutím,\
-  #ca[D]Ferda jede na kole, #ca[A]Ferda jede #ca[D]pryč.\
-  #ca[D]Prase to je těžký, #ca[A]zvlášť, když spadne z vejšky,\
-  #ca[D]Ferda jede na kole, #ca[A]veze na něm #ca[D]rýč.
+  #c[D]Svalilo se s heknutím, #c[A]zakvičelo leknutím,\
+  #c[D]Ferda jede na kole, #c[A]Ferda jede #c[D]pryč.\
+  #c[D]Prase to je těžký, #c[A]zvlášť, když spadne z vejšky,\
+  #c[D]Ferda jede na kole, #c[A]veze na něm #c[D]rýč.
 ]
 
 #verse[
-  #ca[D]Kdo to prase postaví, #ca[A]když je strašně špinavý,\
-  #ca[D]Ferda jede na kole, #ca[A]Ferda jede #ca[D]pryč.\
-  #ca[D]Postaví ho zase, #ca[A]ňáký jiný prase,\
-  #ca[D]Ferda jede na kole, #ca[A]veze na něm #ca[D]rýč.
+  #c[D]Kdo to prase postaví, #c[A]když je strašně špinavý,\
+  #c[D]Ferda jede na kole, #c[A]Ferda jede #c[D]pryč.\
+  #c[D]Postaví ho zase, #c[A]ňáký jiný prase,\
+  #c[D]Ferda jede na kole, #c[A]veze na něm #c[D]rýč.
 ]
 
 #verse[
-  #ca[D]Až to prase bude stát, #ca[A]můžem se ho otázat,\
-  #ca[D]Ferda jede na kole, #ca[A]Ferda jede #ca[D]pryč.\
-  #ca[D]Co se vlastně semlelo, #ca[A]že se prase skácelo,\
-  #ca[D]Ferda jede na kole, #ca[A]veze na něm #ca[D]rýč.
+  #c[D]Až to prase bude stát, #c[A]můžem se ho otázat,\
+  #c[D]Ferda jede na kole, #c[A]Ferda jede #c[D]pryč.\
+  #c[D]Co se vlastně semlelo, #c[A]že se prase skácelo,\
+  #c[D]Ferda jede na kole, #c[A]veze na něm #c[D]rýč.
 ]
 
 #verse[
-  #ca[D]Prase, to nic neřeklo, #ca[A]kviklo a pak uteklo,\
-  #ca[D]Ferda jede na kole, #ca[A]Ferda jede #ca[D]pryč.\
-  #ca[D]Tím pádem je prakticky, #ca[A]ztracené už navždycky,\
-  #ca[D]Ferda jede na kole, #ca[A]veze na něm #ca[D]rýč.
+  #c[D]Prase, to nic neřeklo, #c[A]kviklo a pak uteklo,\
+  #c[D]Ferda jede na kole, #c[A]Ferda jede #c[D]pryč.\
+  #c[D]Tím pádem je prakticky, #c[A]ztracené už navždycky,\
+  #c[D]Ferda jede na kole, #c[A]veze na něm #c[D]rýč.
 ]
 
 #verse[
-  #ca[D]No a nyní závěrem, #ca[A]k hlavnímu se doberem,\
-  #ca[D]Ferda jede na kole, #ca[A]Ferda jede #ca[D]pryč.\
-  #ca[D]Není těžký do louže, #ca[A]spadnout a to protože,\
-  #ca[D]Ferda jede na kole, #ca[A]veze na něm #ca[D]rýč.
+  #c[D]No a nyní závěrem, #c[A]k hlavnímu se doberem,\
+  #c[D]Ferda jede na kole, #c[A]Ferda jede #c[D]pryč.\
+  #c[D]Není těžký do louže, #c[A]spadnout a to protože,\
+  #c[D]Ferda jede na kole, #c[A]veze na něm #c[D]rýč.
 ]
 

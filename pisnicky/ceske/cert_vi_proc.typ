@@ -1,12 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Čert ví proč],
   author: [Zuzana Navarová],
-  font_size: 0.90em,
+  font_size: (desktop: 0.90em),
   doc,
 )
 
@@ -24,12 +21,12 @@
 ]
 
 #verse[
-  Kdo vždycky #ca[C]pro nic a #ca[Fmaj7]za nic ztropí #ca[C]povyk,#ca[Fmaj7]\
-  kdo pořád #ca[C]mluví a #ca[Fmaj7]nic nevy#ca[C]sloví.#ca[Fmaj7]\
-  Kdo za dvě #ca[G]zlatky vyměnil by #ca[F]duši,\
-  kdo hlavu #ca[B]má jen na nošení #ca[F]uší.\
-  A #ca[G]přitom #ca[C]v nebi chtěl by housle #ca[F]hrát,\
-  ten #ca[Ami]bude v pekle #ca[G]bubno#ca[F]vat.
+  Kdo vždycky #c[C]pro nic a #c[Fmaj7]za nic ztropí #c[C]povyk,#c[Fmaj7]\
+  kdo pořád #c[C]mluví a #c[Fmaj7]nic nevy#c[C]sloví.#c[Fmaj7]\
+  Kdo za dvě #c[G]zlatky vyměnil by #c[F]duši,\
+  kdo hlavu #c[B]má jen na nošení #c[F]uší.\
+  A #c[G]přitom #c[C]v nebi chtěl by housle #c[F]hrát,\
+  ten #c[Ami]bude v pekle #c[G]bubno#c[F]vat.
 ]
 
 
@@ -41,12 +38,12 @@
 ]
 
 #verse[
-  Kdo ze všech #ca[C]dveří, #ca[Fmaj7]poníženě cou#ca[C]vá,#ca[Fmaj7]\
-  kdo kozí #ca[C]nohu #ca[Fmaj7]pod peřinu scho#ca[C]val.#ca[Fmaj7]\
-  Kdo v hlavě #ca[G]nemá a má pořád #ca[F]v gatích,\
-  kdo se #ca[B]Ti směje, když jsi srdce #ca[F]ztratil.\
-  A #ca[G]přitom #ca[C]v nebi chtěl by housle #ca[F]hrát\
-  ten #ca[Ami]bude v pekle #ca[G]bubno#ca[F]vat.
+  Kdo ze všech #c[C]dveří, #c[Fmaj7]poníženě cou#c[C]vá,#c[Fmaj7]\
+  kdo kozí #c[C]nohu #c[Fmaj7]pod peřinu scho#c[C]val.#c[Fmaj7]\
+  Kdo v hlavě #c[G]nemá a má pořád #c[F]v gatích,\
+  kdo se #c[B]Ti směje, když jsi srdce #c[F]ztratil.\
+  A #c[G]přitom #c[C]v nebi chtěl by housle #c[F]hrát\
+  ten #c[Ami]bude v pekle #c[G]bubno#c[F]vat.
 ]
 
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Námořnická],
@@ -14,7 +14,7 @@
 ]
 
 #chorus[
-  #c[F\#mi]Za modrým #c[Hmi7]obzorem #c[F\#mi]dva mysy #c[Hmi7][naděje]~\
+  #c[F\#mi]Za modrým #c[Hmi7]obzorem #c[F\#mi]dva mysy #c[Hmi7][naděje]\
   #c[E]lákají odvážné #c[A7]kluky.\
   #c[D]Snad právě na něho #c[G]štěstí se usměje,\
   #c[D]cíl má už #c[A7]na dosah #c[D]ruky.

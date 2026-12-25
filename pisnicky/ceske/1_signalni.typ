@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [\1. signální],
@@ -43,7 +40,7 @@
 
 // TODO: Nějak rozumně tady udělat akordy?
 #chorus[
-  #rep(repeat: 4)[Ná, na, na, ná, na, na, ná, na, na, ná, na, na]
+  #rep(4)[Ná, na, na, ná, na, na, ná, na, na, ná, na, na]
 
   Jaký si to uděláš, takový to máš,\
   jaký si to uděláš, takový to máš.

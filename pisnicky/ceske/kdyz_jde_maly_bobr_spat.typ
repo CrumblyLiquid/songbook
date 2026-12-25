@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Když jde malý bobr spát],
@@ -15,17 +12,14 @@
   //   A E D E, A E D A, E_
   // ],
   url: "https://www.youtube.com/watch?v=3XFpfZ51kJA",
-  font_size: 0.9em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.9em),
+  line_spacing: (desktop: 0.5em),
   transpose: 8,
   capo: 4,
   doc,
 )
 
-#let nchorus = chorus.with(
-  numbered: true,
-  numbering: "1",
-)
+#let nchorus = chorus
 
 #verse[
   #c[C\#]Když jde malý bobr #c[G\#]spát, bobr #c[F\#]spát, bobr #c[G\#]spát\

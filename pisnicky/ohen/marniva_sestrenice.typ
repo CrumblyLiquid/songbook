@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Marnivá sestřenice],
@@ -10,7 +10,7 @@
   #c[G]Měla vlasy samou loknu, #c[D7]jéjéjé,\
   #c[D7]ráno přistoupila k oknu, #c[G]jéjéjé,\
   #c[G]vlasy samou #c[G7]loknu měla #c[C]a na nic víc #c[Cmi]nemyslela,\
-  #c[G]a na nic víc #c[E7]nemyslela, #c[A7]jé#w[D7]jé#w[G]jé.
+  #c[G]a na nic víc #c[E7]nemyslela, #c[A7]jé#c[D7]jé#c[G]jé.
 ]
 
 #verse[

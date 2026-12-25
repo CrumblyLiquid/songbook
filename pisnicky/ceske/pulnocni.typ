@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Půlnoční],
@@ -18,8 +18,8 @@
 ]
 
 #verse[
-  #ca[D]Ježíš na kříži ztrápený, občas se usmě#ca[G A]je.\
-  #ca[D]Na ty co v zázrak uvěří, na ty co zpíva#ca[G A]jí.
+  #c[D]Ježíš na kříži ztrápený, občas se usmě#c[G A]je.\
+  #c[D]Na ty co v zázrak uvěří, na ty co zpíva#c[G A]jí.
 ]
 
 #bridge[
@@ -36,8 +36,8 @@
 ]
 
 #verse[
-  #ca[D]Stojím v prázdném kostele, hvězdy nade #ca[G A]mnou.\
-  #ca[D]Z kříže zbyl jenom stín, ale přesto sly#ca[G A]ším.
+  #c[D]Stojím v prázdném kostele, hvězdy nade #c[G A]mnou.\
+  #c[D]Z kříže zbyl jenom stín, ale přesto sly#c[G A]ším.
 ]
 
 #bridge[
@@ -45,10 +45,10 @@
 ]
 
 #chorus[
-  Beránku #ca[D A]náš na nebe#ca[Hmi G]sích,\
-  stůj při #ca[D A]nás, až přijde #ca[C2]tma.\
-  Beránku #ca[D A]náš na nebe#ca[Hmi G]sích,\
-  neopouštěj #ca[D A]nás, až začnem se #ca[C2]bá-á-át, bá-á-át.
+  Beránku #c[D A]náš na nebe#c[Hmi G]sích,\
+  stůj při #c[D A]nás, až přijde #c[C2]tma.\
+  Beránku #c[D A]náš na nebe#c[Hmi G]sích,\
+  neopouštěj #c[D A]nás, až začnem se #c[C2]bá-á-át, bá-á-át.
 ]
 
 #bridge[

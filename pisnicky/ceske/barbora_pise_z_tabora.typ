@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Barbora píše z tábora],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
-  font_size: 0.95em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.95em),
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
@@ -30,9 +30,9 @@
   Proč jsem se #c[Emi]nenarodila #c[A]o pár let #c[D]dřív?\
   #c[Hmi]Dneska bych #c[Emi]krásně chodila #c[A]se Štefanem, co #c[D]řiká si Stýv.\
   #c[D7]Proč jste mě #c[Emi]prostě neměli
-  #c[A]o pár let #c[Dsus2]dří#w[D]ve?\
+  #c[A]o pár let #c[Dsus2]dří#c[D]ve?\
   #c[Hmi]Řekla bych: "#c[Emi]Nebuď nesmělý,
-  #c[Asus2]lí#w[A]bej mě #c[Dsus4]Stý#w[D]ve."
+  #c[Asus2]lí#c[A]bej mě #c[Dsus4]Stý#c[D]ve."
 ]
 
 #verse[

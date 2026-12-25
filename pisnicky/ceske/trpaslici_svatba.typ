@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Trpasličí svatba],
@@ -14,10 +14,10 @@
 ]<v-lese-jo-v-lese>
 
 #verse[
-  #ca[C]Malou má ženu, #ca[F]malinka#ca[C]tou,\
-  #ca[C]s malým věnem, #ca[D]malou cha#ca[G]tou.\
-  #ca[C]Už jim choděj' #ca[F]telegrám#ca[E]ky,\
-  #ca[F]už jim hrajou #ca[C]Mendelssohna #ca[F]na var#ca[G]hán#ca[C]ky.
+  #c[C]Malou má ženu, #c[F]malinka#c[C]tou,\
+  #c[C]s malým věnem, #c[D]malou cha#c[G]tou.\
+  #c[C]Už jim choděj' #c[F]telegrám#c[E]ky,\
+  #c[F]už jim hrajou #c[C]Mendelssohna #c[F]na var#c[G]hán#c[C]ky.
 ]
 
 #chorus[
@@ -28,17 +28,17 @@
 ]
 
 #verse[
-  #ca[C]Mají tam lásku, #ca[F]jako trá#ca[C]mek,\
-  #ca[C]pláče tchýňka, #ca[D]pláče tchá#ca[G]nek,\
-  #ca[C]štěstíčko přejou #ca[F]mladí, sta#ca[E]ří,\
-  #ca[F]v papinově #ca[C]hrníčku se #ca[F]maso #ca[G]va#ca[C]ří.
+  #c[C]Mají tam lásku, #c[F]jako trá#c[C]mek,\
+  #c[C]pláče tchýňka, #c[D]pláče tchá#c[G]nek,\
+  #c[C]štěstíčko přejou #c[F]mladí, sta#c[E]ří,\
+  #c[F]v papinově #c[C]hrníčku se #c[F]maso #c[G]va#c[C]ří.
 ]
 
 #verse[
-  #ca[C]Pijou tam pivo #ca[F]popovic#ca[C]ký,\
-  #ca[C]Šmudla se polil, #ca[D]jako vždy#ca[G]cky,\
-  #ca[C]Kejchal kejchá na #ca[F]Profou#ca[E]se,\
-  #ca[F]jedí hrášek #ca[C]s uzeným a #ca[F]nafouk#ca[G]nou #ca[C]se.
+  #c[C]Pijou tam pivo #c[F]popovic#c[C]ký,\
+  #c[C]Šmudla se polil, #c[D]jako vždy#c[G]cky,\
+  #c[C]Kejchal kejchá na #c[F]Profou#c[E]se,\
+  #c[F]jedí hrášek #c[C]s uzeným a #c[F]nafouk#c[G]nou #c[C]se.
 ]
 
 #chorus[

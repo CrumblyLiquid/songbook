@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Skřítkové, zedníci],
@@ -12,8 +12,8 @@
 ]
 
 #verse[
-  #rep[#ca[C]Skřítkové #ca[F]ze skal a #ca[C]skřítkové #ca[G]z lesa.]\
-  #rep[#ca[C]Pila ať #ca[C7]pracuje, #ca[F]sekera #ca[G]tesá.]
+  #rep[#c[C]Skřítkové #c[F]ze skal a #c[C]skřítkové #c[G]z lesa.]\
+  #rep[#c[C]Pila ať #c[C7]pracuje, #c[F]sekera #c[G]tesá.]
 ]
 
 #chorus[
@@ -39,13 +39,13 @@
 ]
 
 #verse[
-  #rep[#ca[C]Skřítkové, #ca[F]zedníci #ca[C]zanechte #ca[G]spánku.]\
-  #rep[#ca[C]Vezměte #ca[C7]kladívko, #ca[F]lžíci a #ca[G]fanku.]
+  #rep[#c[C]Skřítkové, #c[F]zedníci #c[C]zanechte #c[G]spánku.]\
+  #rep[#c[C]Vezměte #c[C7]kladívko, #c[F]lžíci a #c[G]fanku.]
 ]
 
 #verse[
-  #rep[#ca[C]Písek se #ca[F]červená, #ca[C]vápno se #ca[G]bělá.]\
-  #rep[#ca[C]Brána je #ca[C7]zřícená, #ca[F]ať stojí #ca[G]celá.]
+  #rep[#c[C]Písek se #c[F]červená, #c[C]vápno se #c[G]bělá.]\
+  #rep[#c[C]Brána je #c[C7]zřícená, #c[F]ať stojí #c[G]celá.]
 ]
 
 #chorus[

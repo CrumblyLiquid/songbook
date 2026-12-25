@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Čtyři slunce],
@@ -15,8 +12,8 @@
 ]
 
 #verse[
-  #c[Emi]Čtyři #c[C]slunce #c[G]svítěj #c[D]pro rad#c[Emi]ost,~~~ #s[C G D]\
-  #c[Emi]vlnov#c[C]ka se #c[G]zvedne, #c[D]když má d#c[Emi]ost.#s[C G D]\
+  #c[Emi]Čtyři #c[C]slunce #c[G]svítěj #c[D]pro rad#c[Emi]ost, #c[C G D]\
+  #c[Emi]vlnov#c[C]ka se #c[G]zvedne, #c[D]když má d#c[Emi]ost.#c[C G D]\
   A #c[Emi]Čtyři slunce s#c[C]vítěj,\
   #c[Ami]lidem pod nima #c[D]není zima.\
   Jsi j#c[Emi]ako malý #c[C]dítě.\
@@ -34,12 +31,12 @@
 ]
 
 #verse[
-  #ca[Emi]Čtyři #ca[C]slunce #ca[G]svítěj #ca[D]pro rad#ca[Emi]ost,#sa[C G D]\
-  #ca[Emi]Přejdu #ca[C]řeku, #ca[G]vede #ca[D]přes ní #ca[Emi]most#sa[C G D]\
-  A #ca[Emi]Čtyři slunce s#ca[C]vítěj,\
-  #ca[Ami]lidem pod nima #ca[D]není zima.\
-  Jsi j#ca[Emi]ako malý #ca[C]dítě.\
-  a #ca[Ami]můžes začít #ca[D]zase znova.
+  #c[Emi]Čtyři #c[C]slunce #c[G]svítěj #c[D]pro rad#c[Emi]ost,#c[C G D]\
+  #c[Emi]Přejdu #c[C]řeku, #c[G]vede #c[D]přes ní #c[Emi]most#c[C G D]\
+  A #c[Emi]Čtyři slunce s#c[C]vítěj,\
+  #c[Ami]lidem pod nima #c[D]není zima.\
+  Jsi j#c[Emi]ako malý #c[C]dítě.\
+  a #c[Ami]můžes začít #c[D]zase znova.
 ]
 
 #chorus[
@@ -60,6 +57,6 @@
 ]
 
 #verse[
-  #ca[Emi]Čtyři #ca[C]slunce #ca[G]svítěj #ca[D]pro rad#ca[Emi]ost,#sa[C G]\
-  #ca[Emi]vlnov#ca[C]ka se #ca[G]zvedne, #ca[D]když má d#ca[Emi]ost.#sa[C G]
+  #c[Emi]Čtyři #c[C]slunce #c[G]svítěj #c[D]pro rad#c[Emi]ost,#c[C G]\
+  #c[Emi]vlnov#c[C]ka se #c[G]zvedne, #c[D]když má d#c[Emi]ost.#c[C G]
 ]

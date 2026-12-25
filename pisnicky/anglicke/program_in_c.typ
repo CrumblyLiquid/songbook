@@ -1,13 +1,13 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
-  title: [Program in C],
-  author: [Some jaded programmer on Twitter],
+  title: "Program in C",
+  author: "Some jaded programmer on Twitter",
+  url: "https://www.youtube.com/watch?v=bQchpOrl-PM",
   capo: 3,
   doc,
 )
 
-// https://www.youtube.com/watch?v=bQchpOrl-PM\
 #section[
   _Ariel, listen to me. OO languages? It's a mess.\
   Programming in C is better than anything they've got over there!_

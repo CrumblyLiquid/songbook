@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [All My Loving],
@@ -25,9 +25,9 @@
 ]
 
 #chorus[
-  All my #c[C\#mi]lovin' (Ooh), \ch{Caug}I will send to #c[E]you\
+  #snip[All my #c[C\#mi]lovin'] (Ooh), \ch{Caug}I will send to #c[E]you\
   All my #c[C\#mi]lovin' (Ooh), \ch{Caug}darlin', I'll be #c[E]true
-]
+]<all-my-loving>
 
 #verse[
   Close your eyes and I'll kiss you\
@@ -38,11 +38,6 @@
   And I'll send all my lovin' to you
 ]
 
-#chorus[
-  All my lovin'...
-]
+#chorus(ref: <all-my-loving>)
 
-#chorus[
-  All my lovin'...
-]
-
+#chorus(ref: <all-my-loving>)

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Sbohem, galánečko],
@@ -7,11 +7,11 @@
 )
 
 #verse[
-  #c[C]Sbohem, galá#c[Ami]nečko, #c[Dmi]já už musím #c[G~]jí#w[C]ti,#s[D7]\
-  #c[G]Sbohem, galá#c[Emi]nečko, #c[Ami]já už musím #c[D~]jí#w[G]ti,#s[G4sus]\
+  #c[C]Sbohem, galá#c[Ami]nečko, #c[Dmi]já už musím #c[G]jí#c[C]ti,#c[D7]\
+  #c[G]Sbohem, galá#c[Emi]nečko, #c[Ami]já už musím #c[D]jí#c[G]ti,#c[G4sus]\
   #rep[
-    #c[Dmi]kyselé ví#c[G]nečko, #c[C]kyselé ví#c[Dmi]ne#w[G]čko,\
-    #c[C]podalas' mně #c[Dmi]k #s[G]pi#w[C]tí.
+    #c[Dmi]kyselé ví#c[G]nečko, #c[C]kyselé ví#c[Dmi]ne#c[G]čko,\
+    #c[C]podalas' mně #c[Dmi]k #c[G]pi#c[C]tí.
   ]
 ]
 #verse[

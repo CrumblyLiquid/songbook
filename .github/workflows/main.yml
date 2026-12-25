@@ -16,19 +16,17 @@ jobs:
         with:
           zip-packages-file: requirements.json
       - name: Compile
-        run: |
-          typst compile standard.typ zpevnik.pdf
-          typst compile alternative.typ zpevnik-alt.pdf
+        run: ./build
       - name: Upload
         uses: actions/upload-artifact@v6
         with:
           name: zpevnik
-          path: zpevnik.pdf
+          path: out/*.pdf
       - name: Create or Update Draft Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release upload latest zpevnik.pdf zpevnik-alt.pdf --clobber || \
-          gh release create latest zpevnik.pdf zpevnik-alt.pdf \
+          gh release upload latest out/*.pdf --clobber || \
+          gh release create latest out/*.pdf \
             --title "Pracovní verze" \
             --notes "Toto je nejnovější pracovní verze zpěvníku."

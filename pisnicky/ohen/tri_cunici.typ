@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Tři čuníci],
@@ -8,8 +8,8 @@
 
 #verse[
   #c[C]V řadě za sebou tři čuníci jdou,\
-  #c[C]ťápají si v blátě cestou-neces#c[Ami][tou,]~\
-  #c[Dmi]kufry nemají, cestu nezna#c[G][jí,]~\
+  #c[C]ťápají si v blátě cestou-neces#c[Ami][tou,]\
+  #c[Dmi]kufry nemají, cestu nezna#c[G][jí,]\
   #c[Dmi]vyšli prostě do světa a #c[G]vesele si zpívají: uí uí uí...
 ]
 #verse[

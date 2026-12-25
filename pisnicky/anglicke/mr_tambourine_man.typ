@@ -1,19 +1,19 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Mr. Tambourine Man],
   author: [Bob Dylan],
-  line_spacing: 0.5em,
-  font_size: 0.89em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.89em),
   doc,
 )
 
 #chorus[
-  #c[G]Hey, Mr. #c[A]Tambourine Man, #c[D]play a song for #c[G]me\
+  #snip[#c[G]Hey, Mr. #c[A]Tambourine Man], #c[D]play a song for #c[G]me\
   I'm not #c[D]sleepy and there #c[G]is no place I'm #c[A]going to#c[Asus4 A]\
   #c[G]Hey, Mr. #c[A]Tambourine Man, #c[D]play a song for #c[G]me\
   In the #c[D]jingle jangle #c[G]morning I'll come #c[A]following #c[D]you#c[Dsus4 D Dsus2 D]
-]
+]<mr-tambourine-man>
 
 #verse[
   Though I #c[G]know that evening's #c[A]empire has #c[D]returned into #c[G]sand\
@@ -24,9 +24,7 @@
   And the ancient empty street's too dead for dreaming
 ]
 
-#chorus[
-  Hey, Mr. Tambourine Man...
-]
+#chorus(ref: <mr-tambourine-man>)
 
 #verse[
   Take me on a trip upon your magic swirling ship\
@@ -36,9 +34,7 @@
   Cast your dancing spell my way, I promise to go under it
 ]
 
-#chorus[
-  Hey, Mr. Tambourine Man...
-]
+#chorus(ref: <mr-tambourine-man>)
 
 #verse[
   Though you might hear laughing, spinning, swinging madly across the sun\
@@ -49,9 +45,7 @@
   It's just a shadow you're seeing that he's chasing
 ]
 
-#chorus[
-  Hey, Mr. Tambourine Man...
-]
+#chorus(ref: <mr-tambourine-man>)
 
 #bridge[
   And #c[G]take me disap#c[A]pearing through the #c[D]smoke rings of my #c[G]mind\
@@ -70,7 +64,5 @@
   Let me forget about today until tomorrow
 ]
 
-#chorus[
-  Hey, Mr. Tambourine Man...
-]
+#chorus(ref: <mr-tambourine-man>)
 

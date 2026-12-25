@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Jelen],
@@ -26,10 +23,10 @@
 ]
 
 #verse[
-  #ca[Dmi]Voda teče k moři, #ca[C]po kamenech skáče,#ca[Dmi]\
-  #ca[Dmi]jednou hráze boří, #ca[C]jindy tiše pláče.#ca[Dmi]\
-  #ca[Dmi]Někdy mám ten pocit, #ca[C]i když roky plynou.#ca[Dmi]\
-  #ca[Dmi]Že vidím tvůj odraz, #ca[C]dole pod hladinou.#ca[G]
+  #c[Dmi]Voda teče k moři, #c[C]po kamenech skáče,#c[Dmi]\
+  #c[Dmi]jednou hráze boří, #c[C]jindy tiše pláče.#c[Dmi]\
+  #c[Dmi]Někdy mám ten pocit, #c[C]i když roky plynou.#c[Dmi]\
+  #c[Dmi]Že vidím tvůj odraz, #c[C]dole pod hladinou.#c[G]
 ]
 
 #chorus[
@@ -37,14 +34,14 @@
 ]
 
 #verse[
-  #ca[Dmi]Na jaře se vrací, #ca[C]listí od podzima.#ca[Dmi]\
-  #ca[Dmi]Čas se někam ztrácí, #ca[C]brzo bude zima.#ca[Dmi]\
-  #ca[Dmi]Svět přikryje ticho, #ca[C]tečka za příbě#ca[Dmi]hem.\
-  #ca[Dmi]Kdo pozná, čí kosti, #ca[C]zapadaly sně#ca[G]hem.
+  #c[Dmi]Na jaře se vrací, #c[C]listí od podzima.#c[Dmi]\
+  #c[Dmi]Čas se někam ztrácí, #c[C]brzo bude zima.#c[Dmi]\
+  #c[Dmi]Svět přikryje ticho, #c[C]tečka za příbě#c[Dmi]hem.\
+  #c[Dmi]Kdo pozná, čí kosti, #c[C]zapadaly sně#c[G]hem.
 ]
 
 #chorus[
-  #transpose_state.update(2)
+  #transpose_offset(2)[
   #c[Dmi]Zabil jsem v lese #c[C]jele#c[F]na, #c[F]bez nenávisti, #c[C]bez jmé#c[Dmi]na,\
   #c[Dmi]když přišel dolů k #c[C]řece #c[F]pít, #c[F]krev teče do vody, #c[C]v srdci #c[Dmi]klid.
-]
+]]

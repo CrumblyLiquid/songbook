@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Černá díra],
@@ -15,31 +15,31 @@
 ]
 
 #verse[
-  #ca[G]Máme doma #ca[D]ve sklepě #ca[C]malou černou #ca[G]díru,\
-  #ca[G]na co přijde, #ca[D]sežere, #ca[C]v ničem nezná #ca[D]mí#ca[G]ru,\
-  #ca[Emi]nechoď, babi, #ca[C]pro uhlí, #ca[A]sežere i #ca[D]tebe,\
-  #ca[G]už tě nikdy #ca[D]nenajdou #ca[C]příslušníci #ca[D]V#wa[G]B.
+  #c[G]Máme doma #c[D]ve sklepě #c[C]malou černou #c[G]díru,\
+  #c[G]na co přijde, #c[D]sežere, #c[C]v ničem nezná #c[D]mí#c[G]ru,\
+  #c[Emi]nechoď, babi, #c[C]pro uhlí, #c[A]sežere i #c[D]tebe,\
+  #c[G]už tě nikdy #c[D]nenajdou #c[C]příslušníci #c[D]V#c[G]B.
 ]
 
 #verse[
-  #ca[G]Přišli vědci #ca[D]zdaleka, #ca[C]přišli vědci #ca[G]zblízka,\
-  #ca[G]babička je #ca[D]nervózní #ca[C]a nás, děti, #ca[D]tří#ca[G]ská,\
-  #ca[Emi]sama musí #ca[C]poklízet, #ca[A]běhat kolem #ca[D]plotny,\
-  #ca[G]a děda je #ca[D]ve sklepě #ca[C]nekonečně #ca[D]hmot#ca[G]ný.
+  #c[G]Přišli vědci #c[D]zdaleka, #c[C]přišli vědci #c[G]zblízka,\
+  #c[G]babička je #c[D]nervózní #c[C]a nás, děti, #c[D]tří#c[G]ská,\
+  #c[Emi]sama musí #c[C]poklízet, #c[A]běhat kolem #c[D]plotny,\
+  #c[G]a děda je #c[D]ve sklepě #c[C]nekonečně #c[D]hmot#c[G]ný.
 ]
 
 #verse[
-  #ca[G]Hele, babi, #ca[D]nezoufej, #ca[C]moje žena #ca[G]vaří\
-  a #ca[G]jídlo se jí #ca[D]většinou #ca[C]nikdy nepo#ca[D]da#ca[G]ří,\
-  #ca[Emi]půjdu díru #ca[C]nakrmit #ca[A]zbytky od #ca[D]oběda,\
-  #ca[G]díra všechno #ca[D]vyvrhne, #ca[C]i našeho #ca[D]dě#ca[G]da.
+  #c[G]Hele, babi, #c[D]nezoufej, #c[C]moje žena #c[G]vaří\
+  a #c[G]jídlo se jí #c[D]většinou #c[C]nikdy nepo#c[D]da#c[G]ří,\
+  #c[Emi]půjdu díru #c[C]nakrmit #c[A]zbytky od #c[D]oběda,\
+  #c[G]díra všechno #c[D]vyvrhne, #c[C]i našeho #c[D]dě#c[G]da.
 ]
 
 #verse[
-  #ca[G]Tak jsem díru #ca[D]nakrmil #ca[C]zbytky od o#ca[G]běda,\
-  #ca[G]díra všechno #ca[D]vyvrhla, #ca[C]i našeho #ca[D]dě#ca[G]da,\
-  #ca[Emi]potom jsem ji #ca[C]rozkrájel #ca[A]motorovou #ca[D]pilou,\
-  #ca[G]opět člověk #ca[D]zvítězil #ca[C]nad neznámou #ca[D]si#ca[G]lou.
+  #c[G]Tak jsem díru #c[D]nakrmil #c[C]zbytky od o#c[G]běda,\
+  #c[G]díra všechno #c[D]vyvrhla, #c[C]i našeho #c[D]dě#c[G]da,\
+  #c[Emi]potom jsem ji #c[C]rozkrájel #c[A]motorovou #c[D]pilou,\
+  #c[G]opět člověk #c[D]zvítězil #c[C]nad neznámou #c[D]si#c[G]lou.
 ]
 
 #verse[

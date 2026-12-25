@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Mravenčí ukolébavka],
@@ -11,7 +8,7 @@
 
 #verse[
   #c[C]Slunce šlo #c[G]spát #c[F]za hromádku #c[G]klád\
-  #c[C]na nebi #c[F]hvězdy klí#c[G][čí.]~\
+  #c[C]na nebi #c[F]hvězdy klí#c[G][čí.]\
   #c[C]Už nepra#c[G]cuj, #c[F]mravenečku #c[G]můj,\
   #c[C]schovej se #c[F]do je#c[G]hli#c[C]čí.
 ]

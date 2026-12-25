@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Red Dwarf Theme],
@@ -19,9 +19,9 @@
 ]
 
 #chorus[
-  #c[C]Fun, #c[C7]fun, #c[Asus4 A]fun, ...\
-  In the #c[Dmi]sun, #s[Fmi]sun, #c[G]sun.
-]
+  #snip[#c[C]Fun, #c[C7]fun, #c[Asus4 A]fun], ...\
+  In the #c[Dmi]sun, #c[Fmi]sun, #c[G]sun.
+]<red-dwarf>
 
 #verse[
   I want to lie,\
@@ -35,10 +35,6 @@
   Nibbling at my toes,
 ]
 
-#chorus[
-  Fun, fun, fun...
-]
+#chorus(ref: <red-dwarf>)
 
-#chorus[
-  Fun, fun, fun...
-]
+#chorus(ref: <red-dwarf>)

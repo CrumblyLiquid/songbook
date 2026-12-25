@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Viva La Vida],
   author: [Coldplay],
-  font_size: 0.92em,
+  font_size: (desktop: 0.92em),
   doc,
 )
 
@@ -44,7 +44,7 @@
 ]
 
 #chorus[
-  I hear Jerusalem bells a-ringin',
+  #snip[I hear Jerusalem bells a-ringin'],
   Roman Cavalry choirs are singing.\
   Be my mirror, my sword and shield,
   my missionaries in a foreign field.\
@@ -52,20 +52,10 @@
   I know Saint Peter won't call my name.\
   Never an honest word,
   but that was when I ruled the world.
-]
+]<peter-wont-call-my-name>
 
 #bridge[
   Oh-oh-oh, oh-oh, oh...
 ]
 
-#chorus[
-  I hear Jerusalem bells a-ringin',
-  Roman Cavalry choirs are singing.\
-  Be my mirror, my sword and shield,
-  my missionaries in a foreign field.\
-  For some reason, I can't explain,
-  I know Saint Peter won't call my name.\
-  Never an honest word,
-  but that was when I ruled the world.
-]
-
+#chorus(ref: <peter-wont-call-my-name>)

@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Riptide],
   author: [Vance Joy],
-  line_spacing: 0.55em,
-  font_size: 0.95em,
+  line_spacing: (desktop: 0.55em),
+  font_size: (desktop: 0.90em),
   doc,
 )
 
@@ -23,11 +23,11 @@
 ]
 
 #chorus[
-  #c[Ami]Lady, #c[G]running down to the #c[C]riptide, taken away\
+  #snip[#c[Ami]Lady, #c[G]running down to the #c[C]riptide], taken away\
   To the #c[Ami]dark side, #c[G]I wanna be your #c[C]left hand man\
   I #c[Ami]love you #c[G]when you're singing that #c[C]song, and I got a lump\
   In my #c[Ami]throat, 'cause #c[G]you're gonna sing the wo#c[C]rds wrong
-]
+]<riptide>
 
 #verse[
   Here's this movie that I think you'll like\
@@ -40,9 +40,7 @@
   Ooh, ooh, ooh...
 ]
 
-#chorus[
-  Lady, running down to the riptide...
-]
+#chorus(ref: <riptide>)
 
 #bridge[
   #c[Ami]I just wanna, I just wanna #c[G]know\
@@ -56,7 +54,8 @@
   Closest thing to Michelle Pfeiffer that you've ever seen, oh
 ]
 
-#chorus[
-  #rep(repeat: 3)[Lady, running down to the riptide...]
-]
+#chorus(ref: <riptide>)
 
+#chorus(ref: <riptide>)
+
+#chorus(ref: <riptide>)

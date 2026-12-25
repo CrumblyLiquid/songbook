@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Pohádka],
   author: [Karel Plíhal],
-  font_size: 0.94em,
+  font_size: (desktop: 0.94em),
   doc,
 )
 

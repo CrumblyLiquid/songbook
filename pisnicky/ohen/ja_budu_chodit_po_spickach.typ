@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Já budu chodit po špičkách],
@@ -12,25 +12,21 @@
 ]
 
 #chorus[
-  #c[Emi]Já budu chodit #c[A]po špičkách, #c[Emi]snad tě tím nevzbu#c[A]dím,\
+  #snip[#c[Emi]Já budu chodit #c[A]po špičkách], #c[Emi]snad tě tím nevzbu#c[A]dím,\
   #c[Emi]ááá, až slunce #c[A]vyjde v tmách, #c[G]polibkem tě #c[A]probudím.
-]
+]<ja-budu-chodit-po-spickach>
 
 #verse[
-  #ca[D]Jdi si lehnout, #ca[G]ať už spíš, #ca[Emi]ať z toho snu #ca[A]něco máš,\
-  #ca[D]ráno, až se #ca[G]probudíš, #ca[Emi]polibek mi #ca[A]taky dáš.
+  #c[D]Jdi si lehnout, #c[G]ať už spíš, #c[Emi]ať z toho snu #c[A]něco máš,\
+  #c[D]ráno, až se #c[G]probudíš, #c[Emi]polibek mi #c[A]taky dáš.
 ]
 
-#chorus[
-  Já budu chodit...
-]
+#chorus(ref: <ja-budu-chodit-po-spickach>)
 
 #verse[
-  #ca[D]Rozhoď vlasy #ca[G]na polštář #ca[Emi]a sni o mně #ca[A]krásnej sen,\
-  #ca[D]nebo ráno #ca[G]nepoznáš, #ca[Emi]že je tady #ca[A]nový den.
+  #c[D]Rozhoď vlasy #c[G]na polštář #c[Emi]a sni o mně #c[A]krásnej sen,\
+  #c[D]nebo ráno #c[G]nepoznáš, #c[Emi]že je tady #c[A]nový den.
 ]
 
-#chorus[
-  Já budu chodit...
-]
+#chorus(ref: <ja-budu-chodit-po-spickach>)
 

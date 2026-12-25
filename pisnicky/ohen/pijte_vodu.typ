@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Pijte vodu],
@@ -25,10 +25,10 @@
 ]
 
 #verse[
-  #ca[C]V rodině u Becherů\
-  #ca[C]becherovku pijou přímo #ca[G]ze džbe#ca[C]rů,\
-  #ca[C]proto všichni Becheři\
-  mají #ca[C]trable s játrama a #ca[G]páte#ca[C]ří.
+  #c[C]V rodině u Becherů\
+  #c[C]becherovku pijou přímo #c[G]ze džbe#c[C]rů,\
+  #c[C]proto všichni Becheři\
+  mají #c[C]trable s játrama a #c[G]páte#c[C]ří.
 ]
 
 #chorus[
@@ -36,10 +36,10 @@
 ]
 
 #verse[
-  #ca[C]Pil som vodku značky Gorbačov\
-  potom #ca[C]povedal som všeličo a #ca[G]vola#ca[C]čo,\
-  #ca[C]vyfásol som za to tri roky,\
-  teraz #ca[C]pijem chlórované #ca[G]pato#ca[C]ky.
+  #c[C]Pil som vodku značky Gorbačov\
+  potom #c[C]povedal som všeličo a #c[G]vola#c[C]čo,\
+  #c[C]vyfásol som za to tri roky,\
+  teraz #c[C]pijem chlórované #c[G]pato#c[C]ky.
 ]
 
 #chorus[
@@ -47,10 +47,10 @@
 ]
 
 #verse[
-  #ca[C]Jestes my chlopci z Warszawy,\
-  chodime #ca[C]pociagem za robotou do #ca[G]Ostra#ca[C]vy,\
-  #ca[C]štery litry vodky i mnužstvo piv,\
-  #ca[C]bardzo fajny #ca[G]kolek#ca[C]tiv.
+  #c[C]Jestes my chlopci z Warszawy,\
+  chodime #c[C]pociagem za robotou do #c[G]Ostra#c[C]vy,\
+  #c[C]štery litry vodky i mnužstvo piv,\
+  #c[C]bardzo fajny #c[G]kolek#c[C]tiv.
 ]
 
 #chorus[
@@ -58,10 +58,10 @@
 ]
 
 #verse[
-  #ca[C]Jedna paní v Americe\
-  #ca[C]ztrapnila se #ca[G]převeli#ca[C]ce,\
-  #ca[C]vypila, na ex rum,\
-  #ca[C]poblila jim #ca[G]Bílý #ca[C]dům.
+  #c[C]Jedna paní v Americe\
+  #c[C]ztrapnila se #c[G]převeli#c[C]ce,\
+  #c[C]vypila, na ex rum,\
+  #c[C]poblila jim #c[G]Bílý #c[C]dům.
 ]
 
 #chorus[

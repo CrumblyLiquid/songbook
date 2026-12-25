@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Drak od Bílé skály],
@@ -8,12 +8,12 @@
 )
 
 #chorus[
-  #c[G]Drak od bílé #c[Hmi]skály byl #c[C]kdysi moří #c[G]král,\
+  #snip[#c[G]Drak od bílé #c[Hmi]skály] byl #c[C]kdysi moří #c[G]král,\
   však #c[C]posledních pár #c[G]stole#c[Emi]tí ten #c[A7]drak by si jen #c[D7]hrál,\
   #c[G]drak od bílé #c[Hmi]skály #c[C]je jen dvouhla#c[G]vý,\
   však #c[C]hry zná všechny, #c[G]co jich #c[Emi]je,
   neb #c[A7]víc hlav #c[D7]více #c[G]ví.
-]
+]<drak-od-bile-skaly>
 
 #verse[
   #c[G]Tam k té bílé #c[Hmi]skále #c[C]jednou zbloudil #c[G]kluk,\
@@ -24,20 +24,16 @@
   #c[C]lodě vlajky #c[G]skláně#c[Emi]ly, když #c[A7]drak jim #c[D7]pozdrav #c[G]dal.
 ]
 
-#chorus[
-  Drak od bílé skály...
-]
+#chorus(ref: <drak-od-bile-skaly>)
 
 #verse[
-  #ca[G]Drak ten žije #ca[Hmi]stále, ale #ca[C]chlapci stárnou #ca[G]dál,\
-  #ca[C]hračky, šavle, #ca[G]sítě, #ca[Emi]míč u#ca[A7]stoupí jiným #ca[D7]hrám,\
-  #ca[G]léta běží #ca[Hmi]dále, kluk už #ca[C]nechodí si #ca[G]hrát,\
-  #ca[C]na cestách pak #ca[G]drako#ca[Emi]vi #sa[A7]chybí kama#ca[D7]rád.\
-  Až #ca[G]půjdeš k bílé #ca[Hmi]skále, kde #ca[C]drak čeká léta #ca[G]už,\
-  #ca[C]řekni: "Draku, #ca[G]pojď si #ca[Emi]hrát", ať #ca[A7]kluk jsi, #ca[D7]i když #ca[G]muž.
+  #c[G]Drak ten žije #c[Hmi]stále, ale #c[C]chlapci stárnou #c[G]dál,\
+  #c[C]hračky, šavle, #c[G]sítě, #c[Emi]míč u#c[A7]stoupí jiným #c[D7]hrám,\
+  #c[G]léta běží #c[Hmi]dále, kluk už #c[C]nechodí si #c[G]hrát,\
+  #c[C]na cestách pak #c[G]drako#c[Emi]vi #c[A7]chybí kama#c[D7]rád.\
+  Až #c[G]půjdeš k bílé #c[Hmi]skále, kde #c[C]drak čeká léta #c[G]už,\
+  #c[C]řekni: "Draku, #c[G]pojď si #c[Emi]hrát", ať #c[A7]kluk jsi, #c[D7]i když #c[G]muž.
 ]
 
-#chorus[
-  Drak od bílé skály...
-]
+#chorus(ref: <drak-od-bile-skaly>)
 

@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Someone Like You],
   author: [Adele],
   capo: 2,
-  font_size: 0.9em,
+  font_size: (desktop: 0.9em),
   doc,
 )
 
@@ -27,11 +27,11 @@
 ]
 
 #chorus[
-  #c[G]Never mind, I'll #c[D]find someone like #c[Emi C]you,#h(1em)
+  #snip[#c[G]Never mind, I'll #c[D]find someone like #c[Emi C]you],
   I wish #c[G]nothing but the #c[D]best for #c[Emi]you, #c[C]too\
   "Don't for#c[G]get me," I #c[D]beg, I'll re#c[Emi]member you #c[C]said\
-  #rep["Sometimes it #c[G]lasts in love, but #c[D]sometimes it hurts in#c[Emi]st#w[C]ead"]
-]
+  #rep["Sometimes it #c[G]lasts in love, but #c[D]sometimes it hurts in#c[Emi]st#c[C]ead"]
+]<never-mind>
 
 #verse[
   You know how the time flies,
@@ -47,11 +47,9 @@
   and that you'd be reminded that for me, it isn't over
 ]
 
-#chorus[
-  Never mind, I'll find someone like you\
-  I wish nothing but the best for you, too\
-  "Don't forget me, " I beg\
-  I remember you said\
+#chorus(ref: <never-mind>)[
+  Never mind, I'll find someone like you...
+
   "Sometimes it lasts in love, but sometimes it hurts instead"
 ]
 
@@ -61,19 +59,14 @@
   #c[C]Who would have known how bitter#c[Ami]sweet #c[G]this would #c[C]taste?#c[D]
 ]
 
-#chorus[
-  Never mind, I'll find someone like you,
-  I wish nothing but the best for you\
-  "Don't forget me, " I beg,
-  I remember you said\
+#chorus(ref: <never-mind>)[
+  Never mind, I'll find someone like you...
+
   "Sometimes it lasts in love, but sometimes it hurts instead"
 ]
 
-#chorus[
-  Never mind, I'll find someone like you,
-  I wish nothing but the best for you, too\
-  "Don't forget me, " I beg,
-  I remember you said\
+#chorus(ref: <never-mind>)[
+  Never mind, I'll find someone like you...
+
   #rep["Sometimes it lasts in love, but sometimes it hurts instead"]
 ]
-

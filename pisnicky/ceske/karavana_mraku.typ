@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Karavana mraků],
   author: [Karel Kryl],
   url: "https://www.youtube.com/watch?v=K-wVTb8ukbY",
-  line_spacing: 0.5em,
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
@@ -21,7 +21,7 @@
   #rep[
     jen kousek #c[Emi]jít, jen #c[A7]chvíli, #c[Hmi]do soumraku,#c[Emi]\
     až tam, kde #c[Hmi]svítí město, město #c[F\#]bělavý.#c[Hmi]
-  ], #s[A7]jééé
+  ], #c[A7]jééé
 ]
 
 #verse[

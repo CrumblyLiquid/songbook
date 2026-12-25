@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Blízko Little Big Hornu],
@@ -15,42 +15,36 @@
 ]
 
 #chorus[
-  #c[A]Říkal to Jim Bridger: já měl jsem v noci #c[E7]sen,\
+  #snip[#c[A]Říkal to Jim Bridger]: já měl jsem v noci #c[E7]sen,\
   pod #c[E7]sedmou kavalerií jak krví rudne #c[A]zem,\
   kmen #c[A]Siouxů je statečný a dobře svůj kraj #c[D]zná,\
   proč #c[E7]Custer neposlouchá ta #c[A]slova varov#c[Ami]ná?
-]
+]<bridger>
 
 #verse[
-  Tam #ca[Ami]blízko Little Big Hornu šedivou prérií\
-  táh#ca[Ami]ne generál Custer s sedmou #ca[Dmi]kavalerií,\
-  mar#ca[Ami]ně mu stopař Bridger radí: #ca[Dmi]zpátky povel dej,\
-  je#ca[Ami]dinou možnost ještě máš, život si zacho#ca[A]vej.
+  Tam #c[Ami]blízko Little Big Hornu šedivou prérií\
+  táh#c[Ami]ne generál Custer s sedmou #c[Dmi]kavalerií,\
+  mar#c[Ami]ně mu stopař Bridger radí: #c[Dmi]zpátky povel dej,\
+  je#c[Ami]dinou možnost ještě máš, život si zacho#c[A]vej.
 ]
 
-#chorus[
-  Říkal to Jim Bridger…
-]
+#chorus(ref: <bridger>)
 
 #verse[
-  Tam #ca[Ami]blízko Little Big Hornu se vznáší smrti stín,\
-  pa#ca[Ami]dají jezdci z koní, vý#ca[Dmi]střely z karabin,\
-  #ca[Ami]límce modrejch kabátů bar#ca[Dmi]ví krev červená,\
-  kmen #ca[Ami]Siouxů je statečný a dobře svůj kraj #ca[A]zná.
+  Tam #c[Ami]blízko Little Big Hornu se vznáší smrti stín,\
+  pa#c[Ami]dají jezdci z koní, vý#c[Dmi]střely z karabin,\
+  #c[Ami]límce modrejch kabátů bar#c[Dmi]ví krev červená,\
+  kmen #c[Ami]Siouxů je statečný a dobře svůj kraj #c[A]zná.
 ]
 
-#chorus[
-  Říkal to Jim Bridger…
-]
+#chorus(ref: <bridger>)
 
 #verse[
-  Pak #ca[Ami]všechno ztichlo a jen tamtam duní nad krajem,\
-  v ob#ca[Ami]laku prachu mizí Siou#ca[Dmi]xů vítězný kmen,\
-  #ca[Ami]cáry vlajky hvězdnatý po #ca[Dmi]kopcích vítr vál,\
-  tam #ca[Ami]uprostřed svých vojáků leží i gene#ca[A]rál.
+  Pak #c[Ami]všechno ztichlo a jen tamtam duní nad krajem,\
+  v ob#c[Ami]laku prachu mizí Siou#c[Dmi]xů vítězný kmen,\
+  #c[Ami]cáry vlajky hvězdnatý po #c[Dmi]kopcích vítr vál,\
+  tam #c[Ami]uprostřed svých vojáků leží i gene#c[A]rál.
 ]
 
-#chorus[
-  Říkal to Jim Bridger…
-]
+#chorus(ref: <bridger>)
 

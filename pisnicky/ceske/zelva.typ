@@ -1,28 +1,26 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Želva],
   author: [Olympic],
+  transpose: -5,
   doc,
 )
 
 #verse[
-  #c[G]Né moc s#c[C]nadno se #c[G]želva #c[C]po dně hon#c[G]í#s[C G C]\
+  #c[G]Né moc s#c[C]nadno se #c[G]želva #c[C]po dně hon#c[G]í#c[C G C]\
   #c[G]Velmi #c[C]radno je #c[G]plavat #c[C]na dno za ní#c[G C G]\
   Potom #c[D]počkej, až se zeptá\
   Na to, #c[Emi]co tě v mozku lehtá\
-  #c[G]Nic se #c[C]neboj a #c[G]vem si #c[C]něco od #c[G]ní#s[C G C]
+  #c[G]Nic se #c[C]neboj a #c[G]vem si #c[C]něco od #c[G]ní#c[C G C]
 ]
 
 #verse[
-  #ca[G]Abych #ca[C]zabil dvě #ca[G]mouchy #ca[C]jednou ra#ca[G]nou#ca[C G C]\
-  #ca[G]Želví #ca[C]nervy od #ca[G]želvy s#ca[C]chovám stra#ca[G]nou#ca[C G]\
-  Jednu #ca[D]káď tam dám pro sebe\
-  A pak #ca[Emi]aspoň pět pro tebe\
-  #ca[G]Víš má #ca[C]drahá a #ca[G]zbytek #ca[C]je pod va#ca[G]nou#ca[C G C]
+  #c[G]Abych #c[C]zabil dvě #c[G]mouchy #c[C]jednou ra#c[G]nou#c[C G C]\
+  #c[G]Želví #c[C]nervy od #c[G]želvy s#c[C]chovám stra#c[G]nou#c[C G]\
+  Jednu #c[D]káď tam dám pro sebe\
+  A pak #c[Emi]aspoň pět pro tebe\
+  #c[G]Víš má #c[C]drahá a #c[G]zbytek #c[C]je pod va#c[G]nou#c[C G C]
 ]
 
 #chorus[
@@ -37,9 +35,9 @@
 ]
 
 #verse[
-  #ca[G]Né moc #ca[C]lehce se #ca[G]želva #ca[C]po dně hon#ca[G]í#ca[C G C]\
-  #ca[G]Ten kdo #ca[C]nechce, tak #ca[G]brzy sl#ca[C]zy ro#ca[G]ní#ca[C G]\
-  Jeho #ca[D]úsměv se vytratí\
-  A to #ca[Emi]se mu nevyplatí\
-  #ca[G]Má se #ca[C]nebát že#ca[G]lev a #ca[C]spousty vod#ca[G]ní#ca[C G C]
+  #c[G]Né moc #c[C]lehce se #c[G]želva #c[C]po dně hon#c[G]í#c[C G C]\
+  #c[G]Ten kdo #c[C]nechce, tak #c[G]brzy sl#c[C]zy ro#c[G]ní#c[C G]\
+  Jeho #c[D]úsměv se vytratí\
+  A to #c[Emi]se mu nevyplatí\
+  #c[G]Má se #c[C]nebát že#c[G]lev a #c[C]spousty vod#c[G]ní#c[C G C]
 ]

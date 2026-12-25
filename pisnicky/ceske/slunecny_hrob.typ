@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Slunečný hrob],
@@ -19,9 +19,9 @@
 ]
 
 #verse[
-  #c[E]Zdá se #c[F\#mi][mi] #c[G\#mi]je to #s[F\#mi]moc let\
+  #c[E]Zdá se #c[F\#mi][mi] #c[G\#mi]je to #c[F\#mi]moc let\
   #c[E]já byl #c[F\#mi][kluk,] #c[G\#mi]kterej #c[F\#mi]chtěl\
-  #c[E]Znáti #c[F\#mi]svět #s[G\#mi]s tebou #c[F\#mi]jsem si #c[E]hrál.
+  #c[E]Znáti #c[F\#mi]svět #c[G\#mi]s tebou #c[F\#mi]jsem si #c[E]hrál.
 ]
 
 #verse[
@@ -31,8 +31,8 @@
 ]
 
 #chorus[
-  #c[C\#mi]Su#w[D\#mi]chá #s[A]hlína #c[G\#mi]ta#w[F\#mi]dy\
-  #c[C\#mi]Bez #s[D\#mi]kví#w[A]tí, bez #c[G\#mi]vo#w[F\#mi]dy\
+  #c[C\#mi]Su#c[D\#mi]chá #c[A]hlína #c[G\#mi]ta#c[F\#mi]dy\
+  #c[C\#mi]Bez #c[D\#mi]kví#c[A]tí, bez #c[G\#mi]vo#c[F\#mi]dy\
   #c[G\#mi]Já na ní #c[F\#mi]poklekám, #c[G\#mi]vzpomínkou poc#c[H]ta se vzdává
 ]
 

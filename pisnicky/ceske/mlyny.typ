@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Mlýny],
@@ -14,7 +11,7 @@
   #c[G]Slyším mlýnský kámen, jak se otáčí,\
   já #c[C]slyším mlýnský #c[C7]kámen, jak se otá#c[G]čí,\
   já #c[G]slyším mlýnský kámen, #c[H7]jak se otá#c[Emi]čí,\
-  #c[C~]o#w[D~~]tá#w[G]čí, otá#c[D]čí, otá#c[C]čí...#c[G]
+  #c[C]o#c[D]tá#c[G]čí, otá#c[D]čí, otá#c[C]čí...#c[G]
 ]
 
 #chorus[

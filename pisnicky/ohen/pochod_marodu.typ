@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Pochod marodů],
@@ -14,7 +11,7 @@
 #verse[
   Kra#c[Dmi]bička cigaret a #c[F]do kafe #c[C]rum, #c[B]rum, #c[Dmi]rum,\
   dvě #c[Dmi]vodky a fernet a teď, #c[F]doktore, #c[C]čum, #c[B]čum, #c[Dmi]čum,\
-  chra#c[Gmi]pot v hrud#c[B]ním ko#c[Dmi]ši, no #c[Gmi]to je #s[B]záži#c[A]tek,\
+  chra#c[Gmi]pot v hrud#c[B]ním ko#c[Dmi]ši, no #c[Gmi]to je #c[B]záži#c[A]tek,\
   #c[Dmi]my jsme kámoši řidi#c[F]čů sani#c[C]tek, -#c[B]tek, -#c[Dmi]tek.
 ]
 #verse[
@@ -29,7 +26,7 @@
   #c[Dmi]neuróza, #c[F]skleróza, #c[C]ohnutá #c[F]záda,\
   #c[Gmi]paraden#c[Dmi]tóza, no #c[A]to je pa#c[Dmi]ráda!\
   Jsme #c[Gmi]slabí na tě#c[Dmi]le, ale #c[C]silní na du#c[F]chu,\
-  #c[Gmi]žijem vese#c[Dmi]le, #s[A]juchuchuchu#c[Dmi]chu!
+  #c[Gmi]žijem vese#c[Dmi]le, #c[A]juchuchuchu#c[Dmi]chu!
 ]
 #verse[
   Už kolem nás chodí pepka mrtvice, -ce, -ce,\

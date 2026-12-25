@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Zatímco se koupeš],
@@ -20,13 +17,13 @@
 ]
 
 #verse[
-  Už v tom vážně #ca[Hmi]plavu #ca[D] za stěnou z umakartu\
-  #ca[G] piju druhou #ca[A7]kávu a #ca[D]kouřím třetí Spartu\
-  #ca[C\#dim] a za velmi #ca[Hmi]tenkou stěnou #ca[Hdim] slyším jak se #ca[A7]mydlíš pěnou
+  Už v tom vážně #c[Hmi]plavu #c[D] za stěnou z umakartu\
+  #c[G] piju druhou #c[A7]kávu a #c[D]kouřím třetí Spartu\
+  #c[C\#dim] a za velmi #c[Hmi]tenkou stěnou #c[Hdim] slyším jak se #c[A7]mydlíš pěnou
 ]
 
 #chorus[
-  Nechej vodu #c[D]vodou#c[Emi] jen #s[G]ať si klidně #c[D]teče\
+  Nechej vodu #c[D]vodou#c[Emi] jen #c[G]ať si klidně #c[D]teče\
   chápej že #c[Emi]touha je touha a #c[G]čas se pomalu #c[D]vleče\
   cigareta #c[Emi]hasne káva #c[G]stydne krev se #c[D]pění\
   bylo by to #c[Emi]krásné kdyby srdce bylo #c[G]klidné ale ono #c[D]není\
@@ -34,9 +31,9 @@
 ]
 
 #verse[
-  #ca[A7]Zatímco se #ca[Hmi]koupeš #ca[D] umýváš si záda\
-  #ca[G] svět se se mnou #ca[A7]houpe všechno mi z rukou #ca[D]padá\
-  #ca[C\#dim] a až budeš #ca[Hmi]stát na prahu #ca[Hdim] všechny peníze dal bych #ca[A7]za odvahu
+  #c[A7]Zatímco se #c[Hmi]koupeš #c[D] umýváš si záda\
+  #c[G] svět se se mnou #c[A7]houpe všechno mi z rukou #c[D]padá\
+  #c[C\#dim] a až budeš #c[Hmi]stát na prahu #c[Hdim] všechny peníze dal bych #c[A7]za odvahu
 ]
 
 #chorus[
@@ -44,8 +41,8 @@
 ]
 
 #chorus[
-  Hmm #ca[Emi]hmm\
-  #ca[A7]nebylo a #ca[D]není\
-  Hmm #ca[Emi]hmm\
-  #ca[A7]zatímco se #ca[D]koupeš
+  Hmm #c[Emi]hmm\
+  #c[A7]nebylo a #c[D]není\
+  Hmm #c[Emi]hmm\
+  #c[A7]zatímco se #c[D]koupeš
 ]

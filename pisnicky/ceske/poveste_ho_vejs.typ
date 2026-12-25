@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Pověste ho vejš],
@@ -10,11 +7,7 @@
   doc,
 )
 
-#let nchorus = chorus.with(
-  numbered: true,
-  numbering: "1",
-  // ribbon: (paint: navy, dash: (array: (8pt, 3pt, "dot", 3pt), phase: 0pt)),
-)
+#let nchorus = chorus
 
 #section[
   _Na dnešek jsem měl divnej sen: slunce pálilo\
@@ -47,8 +40,8 @@
 ]<r2>
 
 #verse[
-  Pově#ca[Emi]ste ho za tu banku, v který #ca[G]zruinoval svůj #ca[D]vklad,\
-  za to, že #ca[Ami]nikdy nevy#ca[Emi]držel na #ca[D]jednom místě #ca[Emi]stát.
+  Pově#c[Emi]ste ho za tu banku, v který #c[G]zruinoval svůj #c[D]vklad,\
+  za to, že #c[Ami]nikdy nevy#c[Emi]držel na #c[D]jednom místě #c[Emi]stát.
 ]
 
 #nchorus(ref: <r2>)[
@@ -60,13 +53,13 @@
 ]
 
 #verse[
-  Pově#ca[Emi]ste ho za tu jistou, který #ca[G]nesplnil svůj #ca[D]slib,\
-  že byl #ca[Ami]zarputilým opti#ca[Emi]mistou, a tak #ca[D]dělal spoustu #ca[Emi]chyb.
+  Pově#c[Emi]ste ho za tu jistou, který #c[G]nesplnil svůj #c[D]slib,\
+  že byl #c[Ami]zarputilým opti#c[Emi]mistou, a tak #c[D]dělal spoustu #c[Emi]chyb.
 ]
 
 #verse[
-  Pově#ca[Emi]ste ho, že se koukal a že hodně #ca[G]jed a hodně #ca[D]pil,\
-  že dal #ca[Ami]přednost jarním #ca[Emi]loukám a pak se #ca[C]oženil a pak se #ca[H]usadil a #ca[Emi]žil.
+  Pově#c[Emi]ste ho, že se koukal a že hodně #c[G]jed a hodně #c[D]pil,\
+  že dal #c[Ami]přednost jarním #c[Emi]loukám a pak se #c[C]oženil a pak se #c[H]usadil a #c[Emi]žil.
 ]
 
 #nchorus(ref: <r2>)[

@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Jericho],
@@ -37,10 +34,10 @@
 ]
 
 #verse[
-  Můžeš si #ca[D]lhát, na oko zlatá brá#ca[A]na,\
-  ale když vemeš #ca[Emi]za kliku, z #ca[G]brány je #ca[D]giloti#ca[A]na.\
-  Jsi Rachab má #ca[D]zlá, nevěstka uchráně#ca[A]ná,\
-  na nejhlubším místě teď #ca[Emi]bolí mě, tvá #ca[G]poslední #ca[D]dobrá rá#ca[A]na.
+  Můžeš si #c[D]lhát, na oko zlatá brá#c[A]na,\
+  ale když vemeš #c[Emi]za kliku, z #c[G]brány je #c[D]giloti#c[A]na.\
+  Jsi Rachab má #c[D]zlá, nevěstka uchráně#c[A]ná,\
+  na nejhlubším místě teď #c[Emi]bolí mě, tvá #c[G]poslední #c[D]dobrá rá#c[A]na.
 ]
 
 #chorus[

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Gorale],
@@ -17,29 +17,29 @@
 ]
 
 #verse[
-  #ca[D]Za lasami #ca[G]za gorami #ca[A]za dolina#ca[D]mi,\
-  #ca[D]pobiłi się #ca[G]dwaj gorale #ca[A]ciupaga#ca[D]mi.\
+  #c[D]Za lasami #c[G]za gorami #c[A]za dolina#c[D]mi,\
+  #c[D]pobiłi się #c[G]dwaj gorale #c[A]ciupaga#c[D]mi.\
   #rep[
-    #ca[D]Hej gora#ca[G]le, #ca[A]nie bijta #ca[D]się,\
-    #ca[D]ma goralka #ca[G]dwoje oczu #ca[A]podzielita #ca[D]się.
+    #c[D]Hej gora#c[G]le, #c[A]nie bijta #c[D]się,\
+    #c[D]ma goralka #c[G]dwoje oczu #c[A]podzielita #c[D]się.
   ]
 ]
 
 #verse[
-  #ca[D]Za lasami #ca[G]za gorami #ca[A]za dolina#ca[D]mi,\
-  #ca[D]pobiłi się #ca[G]dwaj gorale #ca[A]ciupaga#ca[D]mi.\
+  #c[D]Za lasami #c[G]za gorami #c[A]za dolina#c[D]mi,\
+  #c[D]pobiłi się #c[G]dwaj gorale #c[A]ciupaga#c[D]mi.\
   #rep[
-    #ca[D]Hej gora#ca[G]le, #ca[A]nie bijta #ca[D]się,\
-    #ca[D]ma goralka #ca[G]wielke serce #ca[A]podzielita #ca[D]się.
+    #c[D]Hej gora#c[G]le, #c[A]nie bijta #c[D]się,\
+    #c[D]ma goralka #c[G]wielke serce #c[A]podzielita #c[D]się.
   ]
 ]
 
 #verse[
-  #ca[D]Za lasami #ca[G]za gorami #ca[A]za dolina#ca[D]mi,\
-  #ca[D]pobiłi się #ca[G]dwaj gorale #ca[A]ciupaga#ca[D]mi.\
+  #c[D]Za lasami #c[G]za gorami #c[A]za dolina#c[D]mi,\
+  #c[D]pobiłi się #c[G]dwaj gorale #c[A]ciupaga#c[D]mi.\
   #rep[
-    #ca[D]Hej gora#ca[G]le, #ca[A]nie bijta #ca[D]się,\
-    #ca[D]ma goralka #ca[G]z przodu z tyłu #ca[A]podzielita #ca[D]się.
+    #c[D]Hej gora#c[G]le, #c[A]nie bijta #c[D]się,\
+    #c[D]ma goralka #c[G]z przodu z tyłu #c[A]podzielita #c[D]się.
   ]
 ]
 

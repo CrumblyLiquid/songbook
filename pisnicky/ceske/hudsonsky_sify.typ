@@ -1,12 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Hudsonský šífy],
   author: [Wabi Daněk],
-  line_spacing: 0.5em,
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
@@ -14,7 +11,7 @@
   Ten, kdo #c[Ami]nezná hukot vody lopat#c[C]kama vířený,\
   jako #c[G]já, jó jako #c[Ami]já,\
   kdo Hud#c[Ami]sonský slapy nezná sírou #c[G]pekla sířený,\
-  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #s[G]jo ho #c[Ami]ho.
+  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #c[G]jo ho #c[Ami]ho.
 ]
 
 #verse[
@@ -26,7 +23,7 @@
 
 #chorus[
   Tak #c[F]ahoj, páru tam #c[Ami]hoď, ať #c[G]do pekla se dříve dohra#c[Ami]bem,\
-  #c[G]jo ho #c[Ami]ho, #s[G]jo ho #c[Ami]ho.
+  #c[G]jo ho #c[Ami]ho, #c[G]jo ho #c[Ami]ho.
 ]
 
 #verse[

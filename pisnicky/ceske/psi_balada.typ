@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Psí balada],
@@ -19,9 +16,9 @@
 
 #verse[
   #c[Dmi]Známá #c[B]volala mi, #c[C]že jede na #c[F]do#c[A]vču,\
-  #c[Dmi]a že #s[B]jestli jí prej #c[C]nepohlídám #c[Dmi]psa.\
+  #c[Dmi]a že #c[B]jestli jí prej #c[C]nepohlídám #c[Dmi]psa.\
   #c[Dmi]Tak jsem #c[B]řekla, že si #c[C]o psech něco #c[F]pro#c[A]čtu,\
-  #c[Dmi]a už #s[B]do diáře #c[C]psala jsem si #c[Dmi]psa.
+  #c[Dmi]a už #c[B]do diáře #c[C]psala jsem si #c[Dmi]psa.
 
   #c[Dmi]Odvezla jsem si ho na byt\
   #c[F7]s cílem toho psa nezabít,\
@@ -36,16 +33,16 @@
 ]
 
 #verse[
-  #ca[Dmi]Nic se #ca[B]neděje, jo #ca[C]to se prostě #ca[F]stá#ca[A]vá,\
-  #ca[Dmi]byl fakt #ca[B]starej, není #ca[C]divit se če#ca[Dmi]mu.\
-  #ca[Dmi]Dovez #ca[B]ho k nám domů, #ca[C]ať tam nezů#ca[F]stá#ca[A]vá,\
-  #ca[Dmi]Funus #ca[B]důstojnej pak #ca[C]vystrojíme #ca[Dmi]mu.
+  #c[Dmi]Nic se #c[B]neděje, jo #c[C]to se prostě #c[F]stá#c[A]vá,\
+  #c[Dmi]byl fakt #c[B]starej, není #c[C]divit se če#c[Dmi]mu.\
+  #c[Dmi]Dovez #c[B]ho k nám domů, #c[C]ať tam nezů#c[F]stá#c[A]vá,\
+  #c[Dmi]Funus #c[B]důstojnej pak #c[C]vystrojíme #c[Dmi]mu.
 
-  #ca[Dmi]Pak mi známá zavěsila,\
-  #ca[F7]aniž by mi vysvětlila,\
-  #ca[B]jak psa přes půl Prahy přemís#ca[G/H]tit.\
-  #ca[F/C]A tak s kufrem příručním\
-  #ca[A/Cis]a s mrtvolou v něm jedu metrem.
+  #c[Dmi]Pak mi známá zavěsila,\
+  #c[F7]aniž by mi vysvětlila,\
+  #c[B]jak psa přes půl Prahy přemís#c[G/H]tit.\
+  #c[F/C]A tak s kufrem příručním\
+  #c[A/Cis]a s mrtvolou v něm jedu metrem.
 ]
 
 #chorus[
@@ -53,22 +50,22 @@
 ]
 
 #verse[
-  #ca[Dmi]Vážně #ca[B]připadala #ca[C]jsem si jako #ca[F]zlo#ca[A]duch,\
-  #ca[Dmi]co by #ca[B]od Greenpeace měl #ca[C]dostat po tla#ca[Dmi]mě.\
-  #ca[Dmi]A když #ca[B]tlačila jsem #ca[C]ten kufr do #ca[F]scho#ca[A]dů,\
-  #ca[Dmi]ňákej #ca[B]kolemjdoucí #ca[C]kluk se zeptal #ca[Dmi]mě:
+  #c[Dmi]Vážně #c[B]připadala #c[C]jsem si jako #c[F]zlo#c[A]duch,\
+  #c[Dmi]co by #c[B]od Greenpeace měl #c[C]dostat po tla#c[Dmi]mě.\
+  #c[Dmi]A když #c[B]tlačila jsem #c[C]ten kufr do #c[F]scho#c[A]dů,\
+  #c[Dmi]ňákej #c[B]kolemjdoucí #c[C]kluk se zeptal #c[Dmi]mě:
 
-  "#ca[Dmi]Nechcete s tím slečno pomoct?"\
-  "#ca[F7]Tak coby ne, děkuju moc."\
-  #ca[B]Řekla jsem a kufr poda#ca[G/H]la.\
-  "#ca[F/C]Vy se teda nataháte,\
-  #ca[A/Cis]to je tíha, co v tom máte?"
+  "#c[Dmi]Nechcete s tím slečno pomoct?"\
+  "#c[F7]Tak coby ne, děkuju moc."\
+  #c[B]Řekla jsem a kufr poda#c[G/H]la.\
+  "#c[F/C]Vy se teda nataháte,\
+  #c[A/Cis]to je tíha, co v tom máte?"
 
-  "#ca[Dmi]Ále, ňáký počítače\
-  #ca[F7]do práce si musím vláčet."\
-  #ca[B]-- tak neřeknu, že mám v kufru #ca[G/H]psa?!\
-  #ca[F/C]A dřív než bys řekl "noha",\
-  #ca[A/Cis]kluk i s kufrem vzal mi roha.
+  "#c[Dmi]Ále, ňáký počítače\
+  #c[F7]do práce si musím vláčet."\
+  #c[B]-- tak neřeknu, že mám v kufru #c[G/H]psa?!\
+  #c[F/C]A dřív než bys řekl "noha",\
+  #c[A/Cis]kluk i s kufrem vzal mi roha.
 ]
 
 #chorus[

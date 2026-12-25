@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Jasná zpráva],
@@ -13,36 +13,32 @@
 ]
 
 #verse[
-  #ca[G]Dík tobě se vidím zvenčí,\
-  #ca[Emi]připadám si #ca[C]starší menší #ca[D]sám,\
-  #ca[Ami]kam se kouknu, #ca[C]kousek tebe #ca[G]mám.
+  #c[G]Dík tobě se vidím zvenčí,\
+  #c[Emi]připadám si #c[C]starší menší #c[D]sám,\
+  #c[Ami]kam se kouknu, #c[C]kousek tebe #c[G]mám.
 ]
 
 #chorus[
-  #c[Emi]Pěnu s vůní #c[Hmi]jablečnou, #c[Emi]vyvanulý #c[Hmi]sprej,\
+  #snip[#c[Emi]Pěnu s vůní #c[Hmi]jablečnou], #c[Emi]vyvanulý #c[Hmi]sprej,\
   #c[Emi]telefon, cos #c[G]ustřihla mu #c[D]šňůru,\
   #c[Emi]knížku krásně #c[Hmi]zbytečnou, #c[Emi]co má lživý #c[Hmi][děj,]\
   #c[Emi]píše se v ní, #c[G]jak se lítá #c[D]vzhůru,\
   lítá #c[Ami]vzhůru, ve dvou #c[D]vzhůru.
-]
+]<jasna-zprava>
 
 #verse[
-  #ca[G]Odešlas mi před úsvitem,\
-  #ca[Emi]mám snad bloudit #ca[C]vlastním bytem #ca[D]sám,\
-  #ca[Ami]kam se kouknu, #ca[C]kousek tebe #ca[G]mám.
+  #c[G]Odešlas mi před úsvitem,\
+  #c[Emi]mám snad bloudit #c[C]vlastním bytem #c[D]sám,\
+  #c[Ami]kam se kouknu, #c[C]kousek tebe #c[G]mám.
 ]
 
-#chorus[
-  Pěnu s vůní jablečnou...
-]
+#chorus(ref: <jasna-zprava>)
 
 #verse[
-  #ca[G]Skončili jsme jasná zpráva,\
-  #ca[Emi]není komu #ca[C]z okna mávat #ca[D]víc,\
-  #ca[Ami]jasná zpráva, #ca[C]rub, co nemá #ca[G]líc.
+  #c[G]Skončili jsme jasná zpráva,\
+  #c[Emi]není komu #c[C]z okna mávat #c[D]víc,\
+  #c[Ami]jasná zpráva, #c[C]rub, co nemá #c[G]líc.
 ]
 
-#chorus[
-  Pěnu s vůní jablečnou...
-]
+#chorus(ref: <jasna-zprava>)
 

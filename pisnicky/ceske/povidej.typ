@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Povídej],
@@ -13,9 +13,9 @@
 ]
 
 #verse[
-  #ca[G]Povídej nechal tě #ca[D]být, vždyť měl tě tak #ca[G]rád.\
-  #ca[G]Nebo's ho nechala #ca[D]jít, když šel s jinou #ca[G]spát\
-  #ca[G]tak jako #ca[Hmi]mně, to už je #ca[C]dávno, tak poví#ca[G]dej, #ca[D7]hej poví#ca[G]dej
+  #c[G]Povídej nechal tě #c[D]být, vždyť měl tě tak #c[G]rád.\
+  #c[G]Nebo's ho nechala #c[D]jít, když šel s jinou #c[G]spát\
+  #c[G]tak jako #c[Hmi]mně, to už je #c[C]dávno, tak poví#c[G]dej, #c[D7]hej poví#c[G]dej
 ]
 
 #bridge[
@@ -23,16 +23,16 @@
 ]
 
 #chorus[
-  Poví#w[Hmi]dej, #s[G]jestli se ti po mně #c[A]stýská,\
+  Poví#c[Hmi]dej, #c[G]jestli se ti po mně #c[A]stýská,\
   #c[C] Když jdeš večer #c[G]spát,\
   #c[G]Jestli když večer se #c[A]blýská,\
   #c[C] Nepřestala ses #c[G]bát.
 ]
 
 #verse[
-  #ca[G]Povídej, ne já se #ca[D]nevrátím, jdi domů #ca[G]spát.\
-  #ca[G]Svou lásku ti vypla#ca[D]tím, víc nemůžu #ca[G]dát\
-  #ca[G]Jak jsem dal #ca[Hmi]dřív, to už je #ca[C]dávno tak poví#ca[G]dej, #ca[D7]hej poví#ca[G]dej.\
-  Poví#ca[Hmi]dej, poví#ca[C]dej, poví#ca[G]dej...
+  #c[G]Povídej, ne já se #c[D]nevrátím, jdi domů #c[G]spát.\
+  #c[G]Svou lásku ti vypla#c[D]tím, víc nemůžu #c[G]dát\
+  #c[G]Jak jsem dal #c[Hmi]dřív, to už je #c[C]dávno tak poví#c[G]dej, #c[D7]hej poví#c[G]dej.\
+  Poví#c[Hmi]dej, poví#c[C]dej, poví#c[G]dej...
 ]
 

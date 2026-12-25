@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [A té Rehradice],
@@ -11,30 +8,27 @@
 )
 
 #verse[
-  #c[Ami]A té Rehradice #c[G]na pěkný ro#c[C]vině,\
-  #c[D]teče tam vo#c[Emi]děnka #c[Ami]dole po #c[(D)]dě#w[G]dině,\
+  #snip[#c[Ami]A té Rehradice #c[G]na pěkný ro#c[C]vině],\
+  #c[D]teče tam vo#c[Emi]děnka #c[Ami]dole po #c[(D)]dě#c[G]dině,\
   #c[Dmi]je pěk#c[Emi]ná, je #c[Ami]čistá.
+]<a-te-rehradice>
+
+#verse[
+  #c[Ami]A po tej voděnce #c[G]drobný rebe #c[C]skáčó,\
+  #c[D]pověz ně má #c[Emi]milá, #c[Ami]proč tvý vo#c[(D)]či #c[G]pláčó\
+  #c[Dmi]tak smut#c[Emi]ně, ža#c[Ami]lostně.
 ]
 
 #verse[
-  #ca[Ami]A po tej voděnce #ca[G]drobný rebe #ca[C]skáčó,\
-  #ca[D]pověz ně má #ca[Emi]milá, #ca[Ami]proč tvý vo#ca[(D)]či #ca[G]pláčó\
-  #ca[Dmi]tak smut#ca[Emi]ně, ža#ca[Ami]lostně.
+  #c[Ami]Pláčou oni, pláčou #c[G]šohajó pro #c[C]tebe,\
+  #c[D]že sme sa dos#c[Emi]tali #c[Ami]daleko #c[(D)]vod #c[G]sebe,\
+  #c[Dmi]dale#c[Emi]ko vod #c[Ami]sebe.
 ]
 
 #verse[
-  #ca[Ami]Pláčou oni, pláčou #ca[G]šohajó pro #ca[C]tebe,\
-  #ca[D]že sme sa dos#ca[Emi]tali #ca[Ami]daleko #ca[(D)]vod #ca[G]sebe,\
-  #ca[Dmi]dale#ca[Emi]ko vod #ca[Ami]sebe.
+  #c[Ami]Co by neplakaly, #c[G]když hlavěnka #c[C]bolí\
+  #c[D]musijó za#c[Emi]plakat #c[Ami]kvóli šo#c[(D)]ha#c[G]jovi,\
+  #c[Dmi]kvóli #c[Emi]šoha#c[Ami]jovi
 ]
 
-#verse[
-  #ca[Ami]Co by neplakaly, #ca[G]když hlavěnka #ca[C]bolí\
-  #ca[D]musijó za#ca[Emi]plakat #ca[Ami]kvóli šo#ca[(D)]ha#ca[G]jovi,\
-  #ca[Dmi]kvóli #ca[Emi]šoha#ca[Ami]jovi
-]
-
-#verse[
-  \= 1.
-]
-
+#verse(ref: <a-te-rehradice>)

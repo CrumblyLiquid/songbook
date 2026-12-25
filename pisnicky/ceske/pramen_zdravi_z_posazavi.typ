@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Pramen zdraví z Posázaví],
@@ -12,8 +12,8 @@
 ]
 
 #verse[
-  Chcete-#ca[C]li prospěti dítě#ca[Ami]ti bledému,\
-  #ca[F]kupte mu #ca[G]pramen zdraví #ca[C]z Posázaví#ca[G].
+  Chcete-#c[C]li prospěti dítě#c[Ami]ti bledému,\
+  #c[F]kupte mu #c[G]pramen zdraví #c[C]z Posázaví#c[G].
 ]
 
 #verse[

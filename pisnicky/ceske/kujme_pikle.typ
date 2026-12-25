@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Kujme pikle],
@@ -12,32 +9,32 @@
 
 
 #verse[
-  #c[Emi]Kujme #c[Ami/F\#]pikle, #s[Emi/A]kujme #s[Ami/F\#]pikle\
-  #c[Emi]obvyk#c[Emi/A]lé i #s[Ami/F\#]neob#w[H7]vyklé.\
-  #c[Emi]Kujme #c[Ami/F\#]pikle, #s[Emi/A]pikle #s[Ami/F\#]kujme,\
-  #c[Emi]snad se #c[Emi/A]pikle s #s[Ami/F\#]piklí #s[H7]ujme.\
+  #c[Emi]Kujme #c[Ami/F\#]pikle, #c[Emi/A]kujme #c[Ami/F\#]pikle\
+  #c[Emi]obvyk#c[Emi/A]lé i #c[Ami/F\#]neob#c[H7]vyklé.\
+  #c[Emi]Kujme #c[Ami/F\#]pikle, #c[Emi/A]pikle #c[Ami/F\#]kujme,\
+  #c[Emi]snad se #c[Emi/A]pikle s #c[Ami/F\#]piklí #c[H7]ujme.\
   #c[Ami/F\#]Budeme pik#c[Emi]liti\
-  #c[Ami/F\#]za královské #c[Ami7/F\#]ti#w[H7]ti#w[Emi]ti.#s[H7]
+  #c[Ami/F\#]za královské #c[Ami7/F\#]ti#c[H7]ti#c[Emi]ti.#c[H7]
 ]
 
 #verse[
-  #ca[Emi]Kujme #ca[Ami/F\#]pikle, #sa[Emi/A]kujme #sa[Ami/F\#]pikle\
-  #ca[Emi]správné #ca[Emi/A]pikle, #sa[Ami/F\#]lidi #wa[H7]zvikle.\
-  #ca[Emi]Kujme #ca[Ami/F\#]pikle, #sa[Emi/A]pikle #sa[Ami/F\#]kujme,\
-  #ca[Emi]speku#wa[Emi/A]lujme #sa[Ami/F\#]intri#wa[H7]kujme.\
-  #ca[Ami/F\#]Lepšího nic #ca[Emi]není\
-  #ca[Ami/F\#]nad pořádný #ca[Ami7/F\#]pik-#wa[H7]le-#wa[Emi]ní.#sa[H7]
+  #c[Emi]Kujme #c[Ami/F\#]pikle, #c[Emi/A]kujme #c[Ami/F\#]pikle\
+  #c[Emi]správné #c[Emi/A]pikle, #c[Ami/F\#]lidi #c[H7]zvikle.\
+  #c[Emi]Kujme #c[Ami/F\#]pikle, #c[Emi/A]pikle #c[Ami/F\#]kujme,\
+  #c[Emi]speku#c[Emi/A]lujme #c[Ami/F\#]intri#c[H7]kujme.\
+  #c[Ami/F\#]Lepšího nic #c[Emi]není\
+  #c[Ami/F\#]nad pořádný #c[Ami7/F\#]pik-#c[H7]le-#c[Emi]ní.#c[H7]
 ]
 
 
 #verse[
   // TODO: Manual spacer that can be toggled together with chords
-  #ca[Emi]Hledá #ca[Ami/F\#]vězně, #sa[Emi/A]však my #sa[Ami/F\#]víme\
-  #ca[Emi]a my #ca[Emi/A]jí to #sa[Ami/F\#]překa#wa[H7]zíme.\
-  #ca[Emi]V tom vám #ca[Ami/F\#]musím #sa[Emi/A]odpo#wa[Ami/F\#]rovat,\
-  #ca[Emi]my to #sa[Emi/A]budem #sa[Ami/F\#]podpo#wa[H7]rovat.\
+  #c[Emi]Hledá #c[Ami/F\#]vězně, #c[Emi/A]však my #c[Ami/F\#]víme\
+  #c[Emi]a my #c[Emi/A]jí to #c[Ami/F\#]překa#c[H7]zíme.\
+  #c[Emi]V tom vám #c[Ami/F\#]musím #c[Emi/A]odpo#c[Ami/F\#]rovat,\
+  #c[Emi]my to #c[Emi/A]budem #c[Ami/F\#]podpo#c[H7]rovat.\
 
-  #rep(repeat: 3)[
+  #rep(3)[
     #c[Ami]Vlákáme jí #c[Emi]do sítí a #c[H7]budem dále #c[Emi]pik-li-ti
   ]
 ]

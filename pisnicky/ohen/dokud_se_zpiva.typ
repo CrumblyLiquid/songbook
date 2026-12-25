@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dokud se zpívá],
@@ -12,49 +12,49 @@
   #c[Emi Dmi7 G]\
   #c[C]včera jsem #c[Emi]nespal a #c[Dmi7]ani dnes #c[F]nespoči#c[C]nu,
   #c[Emi Dmi7 G]\
-  #c[F]svatý Me#c[G]dard, můj pa#c[C]tron, ťuká si na če#c[Ami]lo, #s[G]\
+  #c[F]svatý Me#c[G]dard, můj pa#c[C]tron, ťuká si na če#c[Ami]lo, #c[G]\
   ale #c[F]dokud se #c[G]zpívá, #c[F]ještě se #c[G]neumře#c[C]lo,
-  #c[Emi]#s[Dmi7]hó#s[G]hó.
+  #c[Emi]#c[Dmi7]hó#c[G]hó.
 ]
 
 #verse[
-  #ca[C]Ve stánku #ca[Emi]koupím si #ca[Dmi7]housku a #ca[F]slané tyč#ca[C]ky,
-  #ca[Emi Dmi7 G]\
-  #ca[C]srdce mám #ca[Emi]pro lásku #ca[Dmi7]a hlavu #ca[F]pro písnič#ca[C]ky,
-  #ca[Emi Dmi7 G]\
-  #ca[F]ze školy #ca[G]dobře vím, #ca[C]co by se dělat mě#ca[Ami]lo, #ca[G]\
-  ale #ca[F]dokud se #ca[G]zpívá, #ca[F]ještě se #ca[G]neumře#ca[C]lo,
-  #ca[Emi][~] #sa[Dmi7]hó#sa[G]hó.
+  #c[C]Ve stánku #c[Emi]koupím si #c[Dmi7]housku a #c[F]slané tyč#c[C]ky,
+  #c[Emi Dmi7 G]\
+  #c[C]srdce mám #c[Emi]pro lásku #c[Dmi7]a hlavu #c[F]pro písnič#c[C]ky,
+  #c[Emi Dmi7 G]\
+  #c[F]ze školy #c[G]dobře vím, #c[C]co by se dělat mě#c[Ami]lo, #c[G]\
+  ale #c[F]dokud se #c[G]zpívá, #c[F]ještě se #c[G]neumře#c[C]lo,
+  #c[Emi] #c[Dmi7]hó#c[G]hó.
 ]
 
 #verse[
-  #ca[C]Do alba #ca[Emi]jízdenek #ca[Dmi7]lepím si #ca[F]další jed#ca[C]nu,
-  #ca[Emi Dmi7 G]\
-  #ca[C]vyjel jsem #ca[Emi]před chvílí, #ca[Dmi7]konec je #ca[F]v nedohled#ca[C]nu,
-  #ca[Emi Dmi7 G]\
-  #ca[F]za oknem #ca[G]míhá se #ca[C]život jak lepore#ca[Ami]lo, #ca[G]\
-  ale #ca[F]dokud se #ca[G]zpívá, #ca[F]ještě se #ca[G]neumře#ca[C]lo,
-  #ca[Emi][~] #sa[Dmi7]hó#sa[G]hó.
+  #c[C]Do alba #c[Emi]jízdenek #c[Dmi7]lepím si #c[F]další jed#c[C]nu,
+  #c[Emi Dmi7 G]\
+  #c[C]vyjel jsem #c[Emi]před chvílí, #c[Dmi7]konec je #c[F]v nedohled#c[C]nu,
+  #c[Emi Dmi7 G]\
+  #c[F]za oknem #c[G]míhá se #c[C]život jak lepore#c[Ami]lo, #c[G]\
+  ale #c[F]dokud se #c[G]zpívá, #c[F]ještě se #c[G]neumře#c[C]lo,
+  #c[Emi] #c[Dmi7]hó#c[G]hó.
 ]
 
 #verse[
-  #ca[C]Stokrát jsem #ca[Emi]prohloupil #ca[Dmi7]a stokrát #ca[F]platil dra#ca[C]ze,
-  #ca[Emi Dmi7 G]\
-  #ca[C]houpe to, #ca[Emi]houpe to #ca[Dmi7]na housen#ca[F]kové drá#ca[C]ze,
-  #ca[Emi Dmi7 G]\
-  #ca[F]i kdyby #ca[G]supi se #ca[C]slítali na mé tě#ca[Ami]lo, #ca[G]\
-  tak #ca[F]dokud se #ca[G]zpívá, #ca[F]ještě se #ca[G]neumře#ca[C]lo,
-  #ca[Emi][~] #sa[Dmi7]hó#sa[G]hó.
+  #c[C]Stokrát jsem #c[Emi]prohloupil #c[Dmi7]a stokrát #c[F]platil dra#c[C]ze,
+  #c[Emi Dmi7 G]\
+  #c[C]houpe to, #c[Emi]houpe to #c[Dmi7]na housen#c[F]kové drá#c[C]ze,
+  #c[Emi Dmi7 G]\
+  #c[F]i kdyby #c[G]supi se #c[C]slítali na mé tě#c[Ami]lo, #c[G]\
+  tak #c[F]dokud se #c[G]zpívá, #c[F]ještě se #c[G]neumře#c[C]lo,
+  #c[Emi] #c[Dmi7]hó#c[G]hó.
 ]
 
 #verse[
-  #ca[C]Z Těšína #ca[Emi]vyjíždí #ca[Dmi7]vlaky až #ca[F]na kraj svě#ca[C]ta,
-  #ca[Emi Dmi7 G]\
-  #ca[C]zvedl jsem #ca[Emi]telefon a #ca[Dmi7]ptám se: "#ca[F]Lidi, jste #ca[C]tam?"
-  #ca[Emi Dmi7 G]\
-  #ca[F]z veliké #ca[G]dálky do #ca[C]uší mi zazně#ca[Ami]lo, #ca[G]\
-  že #ca[F]dokud se #ca[G]zpívá, #ca[F]ještě se #ca[G]neumře#ca[C]lo,
-  #ca[Emi][~] #sa[Dmi7]hó#sa[G]hó\
-  že #ca[F]dokud se #ca[G]zpívá, #ca[F]ještě se #ca[G]neumře#ca[C]lo.
+  #c[C]Z Těšína #c[Emi]vyjíždí #c[Dmi7]vlaky až #c[F]na kraj svě#c[C]ta,
+  #c[Emi Dmi7 G]\
+  #c[C]zvedl jsem #c[Emi]telefon a #c[Dmi7]ptám se: "#c[F]Lidi, jste #c[C]tam?"
+  #c[Emi Dmi7 G]\
+  #c[F]z veliké #c[G]dálky do #c[C]uší mi zazně#c[Ami]lo, #c[G]\
+  že #c[F]dokud se #c[G]zpívá, #c[F]ještě se #c[G]neumře#c[C]lo,
+  #c[Emi] #c[Dmi7]hó#c[G]hó\
+  že #c[F]dokud se #c[G]zpívá, #c[F]ještě se #c[G]neumře#c[C]lo.
 ]
 

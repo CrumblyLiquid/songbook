@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dej mi víc své lásky],
@@ -15,27 +15,24 @@
 ]
 
 #verse[
-  #ca[Ami]Dám si dvoje housle pod bradu, a#ca[C]ů,\
-  v #ca[Ami]bílé plachtě chodím poza#ca[G]du, a#ca[E]ů,\
-  #ca[Ami]úplně melancholicky, #ca[D]s citem pro věc #ca[Dmi]jako vždycky\
-  #ca[Ami]vyrábím tu #ca[E]hradní záha#ca[Ami][du,] a#sa[G]ů.
+  #c[Ami]Dám si dvoje housle pod bradu, a#c[C]ů,\
+  v #c[Ami]bílé plachtě chodím poza#c[G]du, a#c[E]ů,\
+  #c[Ami]úplně melancholicky, #c[D]s citem pro věc #c[Dmi]jako vždycky\
+  #c[Ami]vyrábím tu #c[E]hradní záha#c[Ami][du,] a#c[G]ů.
 ]
 
 #chorus[
-  #c[C]Má drahá, dej mi víc, #c[E]má drahá, dej mi víc,\
+  #snip[#c[C]Má drahá, dej mi víc], #c[E]má drahá, dej mi víc,\
   #c[Ami]má drahá, #c[F]dej mi víc své #c[C]lásky, #c[G]aů,\
   #c[C]já nechci skoro nic, #c[E]já nechci skoro nic,\
   #c[Ami]já chci jen #c[F]pohladit tvé #c[C]vlásky, #c[E]aů.
-]
+]<ma-draha>
 
 #verse[
-  #ca[Ami]Nejlepší z těch divnejch nápadů, a#ca[C]ů,\
-  mi #ca[Ami]dokonale zvednul nála#ca[G]du, a#ca[E]ů,\
-  #ca[Ami]natrhám ti sedmikrásky, #ca[D]tebe celou s #ca[Dmi]tvými vlásky\
-  #ca[Ami]zamknu si na #ca[E]sedm zápa#ca[Ami][dů,] a#ca[G]ů.
+  #c[Ami]Nejlepší z těch divnejch nápadů, a#c[C]ů,\
+  mi #c[Ami]dokonale zvednul nála#c[G]du, a#c[E]ů,\
+  #c[Ami]natrhám ti sedmikrásky, #c[D]tebe celou s #c[Dmi]tvými vlásky\
+  #c[Ami]zamknu si na #c[E]sedm zápa#c[Ami][dů,] a#c[G]ů.
 ]
 
-#chorus[
-  Má drahá, dej mi víc...
-]
-
+#chorus(ref: <ma-draha>)

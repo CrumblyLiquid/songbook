@@ -1,14 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Co z tebe bude],
   author: [Pokáč],
   capo: 3,
-  line_spacing: 0.6em,
-  font_size: 0.95em,
+  line_spacing: (desktop: 0.6em),
+  font_size: (desktop: 0.95em),
   doc,
 )
 

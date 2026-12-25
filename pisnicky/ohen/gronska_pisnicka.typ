@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Grónská písnička],
@@ -16,47 +16,47 @@
 ]
 
 #verse[
-  #ca[D]Mají se #ca[Emi]bezvadně, #ca[A]vyspí se #ca[D]moc,\
-  #ca[D]půl roku #ca[Emi]trvá tam #ca[A]polární #ca[D]noc,\
+  #c[D]Mají se #c[Emi]bezvadně, #c[A]vyspí se #c[D]moc,\
+  #c[D]půl roku #c[Emi]trvá tam #c[A]polární #c[D]noc,\
   #rep[
-    #ca[D]na jaře #ca[Emi]vzbudí se a #ca[G]vyběhnou #ca[D]ven,\
-    #ca[D]půl roku #ca[Emi]trvá tam #ca[A]polární #ca[D]den.
+    #c[D]na jaře #c[Emi]vzbudí se a #c[G]vyběhnou #c[D]ven,\
+    #c[D]půl roku #c[Emi]trvá tam #c[A]polární #c[D]den.
   ]
 ]
 
 #verse[
-  #ca[D]Když sněhu #ca[Emi]napadne #ca[A]nad kotní#ca[D]ky,\
-  #ca[D]hrávají #ca[Emi]s medvědy #ca[A]na četní#ca[D]ky,\
+  #c[D]Když sněhu #c[Emi]napadne #c[A]nad kotní#c[D]ky,\
+  #c[D]hrávají #c[Emi]s medvědy #c[A]na četní#c[D]ky,\
   #rep[
-    #ca[D]medvědi #ca[Emi]těžko jsou #ca[G]k poraže#ca[D]ní,\
-    neboť #ca[D]medvědy #ca[Emi]ve sněhu #ca[A]vidět ne#ca[D]ní.
+    #c[D]medvědi #c[Emi]těžko jsou #c[G]k poraže#c[D]ní,\
+    neboť #c[D]medvědy #c[Emi]ve sněhu #c[A]vidět ne#c[D]ní.
   ]
 ]
 
 #verse[
-  #ca[D]Pokaždé #ca[Emi]ve středu, #ca[A]přesně ve #ca[D]dvě\
-  #ca[D]zaklepe #ca[Emi]na íglů #ca[A]hlavní med#ca[D]věd:\
+  #c[D]Pokaždé #c[Emi]ve středu, #c[A]přesně ve #c[D]dvě\
+  #c[D]zaklepe #c[Emi]na íglů #c[A]hlavní med#c[D]věd:\
   #rep[
-    "#ca[D]Dobrý den, #ca[Emi]mohu dál #ca[G]na vteři#ca[D]nu?\
-    #ca[D]Nesu vám #ca[Emi]trochu ryb #ca[A]na svači#ca[D]nu."
+    "#c[D]Dobrý den, #c[Emi]mohu dál #c[G]na vteři#c[D]nu?\
+    #c[D]Nesu vám #c[Emi]trochu ryb #c[A]na svači#c[D]nu."
   ]
 ]
 
 #verse[
-  #ca[D]V kotlíku #ca[Emi]bublá čaj, #ca[A]kamna hře#ca[D]jí,\
-  #ca[D]psi venku #ca[Emi]hlídají #ca[A]před zlodě#ca[D]ji,\
+  #c[D]V kotlíku #c[Emi]bublá čaj, #c[A]kamna hře#c[D]jí,\
+  #c[D]psi venku #c[Emi]hlídají #c[A]před zlodě#c[D]ji,\
   #rep[
-    #ca[D]smíchem se #ca[Emi]otřásá #ca[G]celé íg#ca[D]lů,\
-    neboť #ca[D]medvěd jim #ca[Emi]předvádí #ca[A]spoustu fíg#ca[D]lů.
+    #c[D]smíchem se #c[Emi]otřásá #c[G]celé íg#c[D]lů,\
+    neboť #c[D]medvěd jim #c[Emi]předvádí #c[A]spoustu fíg#c[D]lů.
   ]
 ]
 
 #verse[
-  #ca[D]Tak žijou #ca[Emi]vesele #ca[A]na seve#ca[D]ru,\
-  #ca[D]srandu si #ca[Emi]dělají #ca[A]z teplomě#ca[D]rů,\
+  #c[D]Tak žijou #c[Emi]vesele #c[A]na seve#c[D]ru,\
+  #c[D]srandu si #c[Emi]dělají #c[A]z teplomě#c[D]rů,\
   #rep[
-    #ca[D]my bychom #ca[Emi]umrzli, jim #ca[G]není zi#ca[D]ma,\
-    #ca[D]neboť jsou #ca[Emi]doma a #ca[A]mezi svý#ca[D]ma.
+    #c[D]my bychom #c[Emi]umrzli, jim #c[G]není zi#c[D]ma,\
+    #c[D]neboť jsou #c[Emi]doma a #c[A]mezi svý#c[D]ma.
   ]
 ]
 

@@ -1,10 +1,8 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Rolling in the Deep],
   author: [Adele],
-  line_spacing: 0.5em,
-  font_size: 0.80em,
   doc,
 )
 
@@ -29,11 +27,11 @@
 ]
 
 #chorus[
-  We could've had it #c[Ami]all (You're gonna wish you #c[G]never had met me)\
+  #snip[We could've had it #c[Ami]all] (You're gonna wish you #c[G]never had met me)\
   Rolling in the #c[F]deep (Tears are gonna fall, #c[F]rolling in the deep)\
   You #c[G]had my heart #c[Ami]inside of your #c[G]hand (You're gonna wish you never had met me)\
   And you #c[F]played it to the #c[F]beat (Tears are gonna fall, rolling in the #c[G]deep)
-]
+]<we-couldve-had-it-all>
 
 #verse[
   Baby, I have no story to be told\
@@ -42,6 +40,9 @@
   Make a home down there, as mine sure won't be shared
 ]
 
+#for_variant((desktop: colbreak()))
+#v(2em)
+
 #prechorus[
   (You're gonna wish you never had met me) The scars of your love remind me of us\
   (Tears are gonna fall, rolling in the deep) They keep me thinkin' that we almost had it all\
@@ -49,9 +50,9 @@
   (Tears are gonna fall, rolling in the deep) I can't help feeling
 ]
 
-#chorus[
-  #rep[We could've had it all...]
-]
+#chorus(ref: <we-couldve-had-it-all>)
+
+#chorus(ref: <we-couldve-had-it-all>)
 
 #bridge[
   Throw your soul through every open door (Ooh woah, oh)\
@@ -67,7 +68,6 @@
   It all, it all, it all (Tears are gonna fall, rolling in the deep)
 ]
 
-#chorus[
-  #rep[We could've had it all...]
-]
+#chorus(ref: <we-couldve-had-it-all>)
 
+#chorus(ref: <we-couldve-had-it-all>)

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Noe],
@@ -7,7 +7,7 @@
 )
 
 #verse[
-  #c[A]V rádiu hlásí, že přijdou horší časy, #c[F\#mi]ledovce #c[E]budou #c[A]tát.#c[E][~]~\
+  #c[A]V rádiu hlásí, že přijdou horší časy, #c[F\#mi]ledovce #c[E]budou #c[A]tát.#c[E]\
   #c[A]Zvednou se moře a na nejvyšší hoře #c[F\#mi]dřevěná #c[E]loď bude #c[A]stát.\
   #c[E]No je to #c[F\#mi]vážně k zlosti, #c[D]že už jsme #c[A]v tom,\
   #c[E]veškeré #c[F\#mi]podrobnosti #c[D]www.#c[A]potopa.#c[E]com.\

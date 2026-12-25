@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Jožin z bažin],
@@ -10,7 +10,7 @@
   #c[Ami]Jedu takhle tábořit #c[E]Škodou 100 na #c[Ami]Oravu,\
   #c[Ami]spěchám proto, riskuji, #c[E]projíždím přes #c[Ami]Moravu.\
   #c[G7]Řádí tam to #c[C]strašidlo, #c[G7]vystupuje #c[C]z baž#c[E]in,\
-  #c[Ami]žere hlavně Pražáky, #c[E]jmenuje se #c[Ami]Jo#w[G7]žin.
+  #c[Ami]žere hlavně Pražáky, #c[E]jmenuje se #c[Ami]Jo#c[G7]žin.
 ]
 
 #chorus[

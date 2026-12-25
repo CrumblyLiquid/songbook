@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dvě malá křídla],
@@ -31,7 +31,7 @@
 
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   [
     #verse[
       Jen lékař napsal krátkou\

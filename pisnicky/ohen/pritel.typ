@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Přítel],
@@ -31,7 +31,7 @@
 #[
   #set text(size: 0.9em)
   #grid(
-    columns: 2,
+    columns: for_variant((desktop: 2, mobile: 1)),
     verse[
       Jestlipak vzpomínáš si ještě na tu noc,\
       jich bylo pět a tys' mi přišel na pomoc,\
@@ -54,7 +54,7 @@
 #[
   #set text(size: 0.9em)
   #grid(
-    columns: 2,
+    columns: for_variant((desktop: 2, mobile: 1)),
     verse[
       Jestlipak vzpomínáš si ještě na ten rok,\
       každá naše píseň měla nejmíň třicet slok\
@@ -77,7 +77,7 @@
 #[
   #set text(size: 0.9em)
   #grid(
-    columns: 2,
+    columns: for_variant((desktop: 2, mobile: 1)),
     verse[
       Jestlipak vzpomínáš si na to, jakýs' byl,\
       jenom mi netvrď, že tě život naučil,\

@@ -1,14 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Chci zas v tobě spát],
   author: [Lucie],
   capo: 1,
-  line_spacing: 0.5em,
-  font_size: 0.90em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.90em),
   doc,
 )
 

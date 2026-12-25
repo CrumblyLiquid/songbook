@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [V dobrém jsme se sešli],
@@ -22,12 +19,12 @@
 ]
 
 #verse[
-  #ca[G]Spolu pijem #ca[D]jíme,\
-  #ca[G]nic se #ca[C]neva#ca[D]dí#wa[G]me,
-  #ca[C]po#ca[G]spo#ca[D]lu.\
+  #c[G]Spolu pijem #c[D]jíme,\
+  #c[G]nic se #c[C]neva#c[D]dí#c[G]me,
+  #c[C]po#c[G]spo#c[D]lu.\
   #rep[
-    #ca[G]Proč bychom se hádali,\
-    #ca[C]když jsme se tak #ca[D]shledali,
-    #ca[G]po#ca[D]spo#ca[G]lu.
+    #c[G]Proč bychom se hádali,\
+    #c[C]když jsme se tak #c[D]shledali,
+    #c[G]po#c[D]spo#c[G]lu.
   ]
 ]

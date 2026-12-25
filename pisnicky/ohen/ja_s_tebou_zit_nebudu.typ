@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Já s tebou žít nebudu],
@@ -14,40 +14,38 @@
 ]
 
 #chorus[
-  #c[G]Co my dva z lásky vlastně #c[H]máme,\
+  #snip[#c[G]Co my dva z lásky vlastně #c[H]máme],\
   #c[Ami]hlubokou šachtou padá #c[H7]zdviž, já říkám "kiš-kiš",\
   #c[Emi]navrch má vždycky těžký #c[F\#]kámen\
   #c[H7]a my jsme v koncích čím dál #c[Emi H7]blíž,\
   #rep[#c[Emi]a me tu ha nadži vava #c[Ami]jaj dari dari #c[H7]daj.]
-]
+]<rikam-kiskis>
 
 #verse[
-  #ca[Emi]Zejtra tě potkám za svým #ca[F\#]stínem,\
-  #ca[H7]neznámí známí v tramva#ca[Emi H7]ji,\
-  #ca[Emi]v cukrárně kávu s harle#ca[F\#]kýnem,\
-  #ca[H7]hořká a sladká splýva#ca[Emi H7]jí.
+  #c[Emi]Zejtra tě potkám za svým #c[F\#]stínem,\
+  #c[H7]neznámí známí v tramva#c[Emi H7]ji,\
+  #c[Emi]v cukrárně kávu s harle#c[F\#]kýnem,\
+  #c[H7]hořká a sladká splýva#c[Emi H7]jí.
 ]
 
-#chorus[
-  Co my dva z lásky vlastně máme…
-]
+#chorus(ref: <rikam-kiskis>)
 
 #verse[
-  #ca[Emi]Bylas' jak poslední hlt #ca[F\#]vína,\
-  #ca[H7]zbývá jen účet zapla#ca[Emi H7]tit a jít,\
-  #ca[Emi]za nehty výčitky a #ca[F\#]špína\
-  #ca[H7]a trapný průchod bana#ca[Emi H7]lit.
+  #c[Emi]Bylas' jak poslední hlt #c[F\#]vína,\
+  #c[H7]zbývá jen účet zapla#c[Emi H7]tit a jít,\
+  #c[Emi]za nehty výčitky a #c[F\#]špína\
+  #c[H7]a trapný průchod bana#c[Emi H7]lit.
 ]
 
-#chorus[
-  #ca[G]Co my tři z lásky vlastně #ca[H]máme,\
-  #ca[Ami]hlubokou šachtou padá #ca[H7]zdviž, co čumíš, kiš-kiš,\
-  #ca[Emi]navrch má vždycky těžký #ca[F\#]kámen\
-  #ca[H7]a my jsme v koncích čím dál #ca[Emi H7]blíž,\
-  #rep[#ca[Emi]a me tu ha nadži vava #ca[Ami]jaj dari dari #ca[H7]daj.]\
+#chorus(ref: <rikam-kiskis>)[
+  #c[G]Co my tři z lásky vlastně #c[H]máme,\
+  #c[Ami]hlubokou šachtou padá #c[H7]zdviž, co čumíš, kiš-kiš,\
+  #c[Emi]navrch má vždycky těžký #c[F\#]kámen\
+  #c[H7]a my jsme v koncích čím dál #c[Emi H7]blíž,\
+  #rep[#c[Emi]a me tu ha nadži vava #c[Ami]jaj dari dari #c[H7]daj.]\
   #rep[
-    #ca[Emi]Navrch má vždycky těžký #ca[F\#]kámen\
-    #ca[H7]a my jsme v koncích čím dál #ca[Emi H7]blíž...
+    #c[Emi]Navrch má vždycky těžký #c[F\#]kámen\
+    #c[H7]a my jsme v koncích čím dál #c[Emi H7]blíž...
   ]
 ]
 

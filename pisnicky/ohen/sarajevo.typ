@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Sarajevo],
@@ -14,7 +14,7 @@
 ]
 #chorus[
   #c[Emi]Ještě hoří oheň a #c[Ami]praská dřevo,
-  #c[D7/F\#]ale už je čas jít #c[G H7][spát,]~\
+  #c[D7/F\#]ale už je čas jít #c[G H7][spát,]\
   #c[Emi]tamhle za kopcem je #c[Ami]Sarajevo,\
   tam #c[H7]budeme se zítra ráno #c[Emi]brát.
 ]

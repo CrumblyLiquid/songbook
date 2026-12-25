@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Rande],
@@ -18,10 +15,10 @@
 ]
 
 #verse[
-  #ca[F6]Víš, já poprvé #ca[B]byl na rande s Eliškou, co\
-  #ca[Dmi]na střední jel po ní první #ca[C]poslední, a\
-  #ca[F6]víš jak to dopadlo? #ca[B]To mi nikdo nevěří –\
-  já #ca[Dmi]z nervozity #ca[B]poblil ji už #ca[C]u dve#ca[F]ří. (A šel domů.)\
+  #c[F6]Víš, já poprvé #c[B]byl na rande s Eliškou, co\
+  #c[Dmi]na střední jel po ní první #c[C]poslední, a\
+  #c[F6]víš jak to dopadlo? #c[B]To mi nikdo nevěří –\
+  já #c[Dmi]z nervozity #c[B]poblil ji už #c[C]u dve#c[F]ří. (A šel domů.)\
 ]
 
 #chorus[
@@ -29,10 +26,10 @@
 ]
 
 #verse[
-  #ca[F6]Rande s Alicí #ca[B]v pivnici přes ulici šlo\
-  #ca[Dmi]v pohodě, dokud jsme byli #ca[C]o vodě. Pak\
-  #ca[F6]začly lítat tequily, prej #ca[B]abychom se sblížili, pak\
-  #ca[Dmi]probudil jsem #ca[B]se jen ve svý #ca[C]koši#ca[F]li. (U Billy.)
+  #c[F6]Rande s Alicí #c[B]v pivnici přes ulici šlo\
+  #c[Dmi]v pohodě, dokud jsme byli #c[C]o vodě. Pak\
+  #c[F6]začly lítat tequily, prej #c[B]abychom se sblížili, pak\
+  #c[Dmi]probudil jsem #c[B]se jen ve svý #c[C]koši#c[F]li. (U Billy.)
 ]
 
 #chorus[
@@ -51,10 +48,10 @@
 ]
 
 #verse[
-  #ca[F6]Víš, já naposled #ca[B]byl na rande s Terezou, a\
-  #ca[Dmi]její rodiče na oběd #ca[C]prej mě zvou, tak\
-  #ca[F6]matce knír jsem pochválil a #ca[B]drahej ubrus podpálil a\
-  #ca[Dmi]záchodovým #ca[B]okýnkem se #ca[C]oddál#ca[F]il. (#ca[C]Takže vlastně ještě jedno z lepších rande.)
+  #c[F6]Víš, já naposled #c[B]byl na rande s Terezou, a\
+  #c[Dmi]její rodiče na oběd #c[C]prej mě zvou, tak\
+  #c[F6]matce knír jsem pochválil a #c[B]drahej ubrus podpálil a\
+  #c[Dmi]záchodovým #c[B]okýnkem se #c[C]oddál#c[F]il. (#c[C]Takže vlastně ještě jedno z lepších rande.)
 ]
 
 #chorus[

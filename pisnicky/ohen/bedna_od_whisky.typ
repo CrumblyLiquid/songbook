@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Bedna od whisky],
@@ -18,45 +15,41 @@
 ]
 
 #chorus[
-  Tak #c[A]kopni do tý #c[D]bedny, ať #c[E]panstvo neče#c[A]ká,\
+  #snip[Tak #c[A]kopni do tý #c[D]bedny], ať #c[E]panstvo neče#c[A]ká,\
   jsou #c[A]dlouhý schody #c[D]do nebe a #c[E]štreka dale#c[A]ká,\
   do #c[A]nebeskýho #c[D]baru, já #c[E]sucho v krku #c[A]mám,\
   tak #c[A]kopni do tý #c[D]bedny, ať #c[E]na cestu se #c[Ami]dám.
-]
+]<kopni-do-ty-bedny>
 
 #verse[
-  #ca[Ami]Mít tak všechny #ca[C]bedny od #ca[Ami]whisky vypi#ca[E]tý,\
-  #ca[Ami]postavil bych #ca[C]malej dům na #ca[Ami]louce #ca[E]ukry#ca[Ami]tý,\
-  #ca[Ami]postavil bych #ca[C]malej dům a #ca[Ami]z vokna koukal #ca[E]ven\
-  a #ca[Ami]chlastal bych tam #ca[C]s Bilem a #ca[Ami]chlastal #ca[E]by tam #ca[A]Ben.
+  #c[Ami]Mít tak všechny #c[C]bedny od #c[Ami]whisky vypi#c[E]tý,\
+  #c[Ami]postavil bych #c[C]malej dům na #c[Ami]louce #c[E]ukry#c[Ami]tý,\
+  #c[Ami]postavil bych #c[C]malej dům a #c[Ami]z vokna koukal #c[E]ven\
+  a #c[Ami]chlastal bych tam #c[C]s Bilem a #c[Ami]chlastal #c[E]by tam #c[A]Ben.
 ]
 
-#chorus[
-  Tak kopni do tý bedny...
-]
+#chorus(ref: <kopni-do-ty-bedny>)
 
 #verse[
-  #ca[Ami]Kdyby jsi se, #ca[C]hochu, jen #ca[Ami]pořád nechtěl #ca[E]rvát,\
-  #ca[Ami]nemusel jsi #ca[C]dneska na #ca[Ami]týhle #ca[E]bedně #ca[Ami]stát,\
-  #ca[Ami]moh' jsi někde v #ca[C]suchu tu #ca[Ami]svoji whisku #ca[E]pít,\
-  #ca[Ami]nemusel jsi #ca[C]dneska na #ca[Ami]krku #ca[E]laso #ca[A]mít.
+  #c[Ami]Kdyby jsi se, #c[C]hochu, jen #c[Ami]pořád nechtěl #c[E]rvát,\
+  #c[Ami]nemusel jsi #c[C]dneska na #c[Ami]týhle #c[E]bedně #c[Ami]stát,\
+  #c[Ami]moh' jsi někde v #c[C]suchu tu #c[Ami]svoji whisku #c[E]pít,\
+  #c[Ami]nemusel jsi #c[C]dneska na #c[Ami]krku #c[E]laso #c[A]mít.
 ]
 
-#chorus[
-  Tak kopni do tý bedny...
-]
+#chorus(ref: <kopni-do-ty-bedny>)
 
 #verse[
-  Až #ca[Ami]kopneš do tý #ca[C]bedny, jak #ca[Ami]se to dělá#ca[E]vá,\
-  #ca[Ami]do krku mi #ca[C]zůstane jen #ca[Ami]dírka #ca[E]mrňa#ca[Ami]vá,\
-  #ca[Ami]jenom dírka #ca[C]mrňavá a #ca[Ami]k smrti jenom #ca[E]krok,\
-  #ca[Ami]má to smutnej #ca[C]konec, a #ca[Ami]whisky #ca[E]ani #ca[A]lok.
+  Až #c[Ami]kopneš do tý #c[C]bedny, jak #c[Ami]se to dělá#c[E]vá,\
+  #c[Ami]do krku mi #c[C]zůstane jen #c[Ami]dírka #c[E]mrňa#c[Ami]vá,\
+  #c[Ami]jenom dírka #c[C]mrňavá a #c[Ami]k smrti jenom #c[E]krok,\
+  #c[Ami]má to smutnej #c[C]konec, a #c[Ami]whisky #c[E]ani #c[A]lok.
 ]
 
-#chorus[
-  Tak #ca[A]kopni do tý #ca[D]bedny, ať #ca[E]panstvo neče#ca[A]ká,\
-  jsou #ca[A]dlouhý schody #ca[D]do nebe a #ca[E]štreka dale#ca[A]ká\
-  do #ca[A]nebeskýho #ca[D]báru, já #ca[E]sucho v krku #ca[A]mám,\
-  tak #ca[A]kopni do tý #ca[D]bedny!
+#chorus(ref: <kopni-do-ty-bedny>)[
+  Tak #c[A]kopni do tý #c[D]bedny, ať #c[E]panstvo neče#c[A]ká,\
+  jsou #c[A]dlouhý schody #c[D]do nebe a #c[E]štreka dale#c[A]ká\
+  do #c[A]nebeskýho #c[D]báru, já #c[E]sucho v krku #c[A]mám,\
+  tak #c[A]kopni do tý #c[D]bedny!
 ]
 

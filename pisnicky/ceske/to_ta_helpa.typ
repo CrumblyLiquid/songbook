@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [To tá Heľpa],
@@ -10,8 +7,8 @@
 )
 
 #verse[
-  #c[Ami]To ta #c[D]Heľpa #c[Ami]to ta #s[D]Heľpa
-  #c[Ami]to je #s[E]pekné #c[Ami]mesto\
+  #c[Ami]To ta #c[D]Heľpa #c[Ami]to ta #c[D]Heľpa
+  #c[Ami]to je #c[E]pekné #c[Ami]mesto\
   #c[Ami]a v tej #c[D]Heľpe #c[Ami]a v tej #c[D]Heľpe
   #c[Ami]švárnych #c[E]chlapcov #c[Ami]je sto.
 ]
@@ -25,13 +22,13 @@
   ]
 ]
 #verse[
-  #ca[Ami]Za Ja#ca[D]níčkom #ca[Ami]za Pa#ca[D]líčkom #ca[Ami]krok by #ca[E]nespra#ca[Ami]vila,\
-  #ca[Ami]za Ďu#ca[D]ríčkom #ca[Ami]za Mi#ca[D]šíčkom #ca[Ami]Dunaj #ca[E]presko#ca[Ami]čila.
+  #c[Ami]Za Ja#c[D]níčkom #c[Ami]za Pa#c[D]líčkom #c[Ami]krok by #c[E]nespra#c[Ami]vila,\
+  #c[Ami]za Ďu#c[D]ríčkom #c[Ami]za Mi#c[D]šíčkom #c[Ami]Dunaj #c[E]presko#c[Ami]čila.
 ]
 #chorus[
   #rep[
-    #ca[F]Dunaj Dunaj #ca[C]Dunaj Dunaj #ca[G]aj to širé #ca[C]po#ca[E]le,\
-    #ca[Ami]ľen za #ca[D]jedným #ca[Ami]ľen za #ca[D]jedným #ca[Ami]poče#wa[E]šenie #ca[Ami]moje.
+    #c[F]Dunaj Dunaj #c[C]Dunaj Dunaj #c[G]aj to širé #c[C]po#c[E]le,\
+    #c[Ami]ľen za #c[D]jedným #c[Ami]ľen za #c[D]jedným #c[Ami]poče#c[E]šenie #c[Ami]moje.
   ]
 ]
 

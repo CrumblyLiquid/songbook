@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Hříšná těla, křídla motýlí],
   author: [Aneta Langerová],
-  line_spacing: 0.5em,
-  font_size: 0.9em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 
@@ -41,9 +41,9 @@
 
 // TODO: Fix offset
 #verse[
-  #c[C\#]Až vyroste strom#c[D\#mi], #s[E]až udeří do něj blesk a hrom\
+  #c[C\#]Až vyroste strom#c[D\#mi], #c[E]až udeří do něj blesk a hrom\
   #c[H]Hmmm, noc se #c[F\#]válí\
-  #c[C\#]Až vyroste strom#c[D\#mi], #s[E]a udeří do něj blesk a hrom\
+  #c[C\#]Až vyroste strom#c[D\#mi], #c[E]a udeří do něj blesk a hrom\
   #c[F\#]Narovná, rozdělí, podělí\
   Poskládáš úterý ke kusům nedělí a půjdeš #c[H F\# G\#mi E]dál
 ]

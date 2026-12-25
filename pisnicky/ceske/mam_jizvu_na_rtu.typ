@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Mám jizvu na rtu],
   author: [Jaromír Nohavica],
-  line_spacing: 0.5em,
-  font_size: 0.9em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 
@@ -22,7 +22,7 @@
 #set text(size: 0.88em)
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   row-gutter: 2em,
   verse[
     Sako mám od popílku, na kravatě saze,\

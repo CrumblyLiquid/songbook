@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Lásko],
@@ -24,18 +21,18 @@
 #chorus[
   #c[Ami]Lásko, #c[G]zavři se do pokoje,\
   #c[Ami]lásko, #c[G]válka je holka moje,\
-  #c[Ami]s ní se #c[G/H~~]milu#w[Ami]ji, když #c[G/H]noci si #c[Ami]krátím.#c[E]\
+  #c[Ami]s ní se #c[G/H]milu#c[Ami]ji, když #c[G/H]noci si #c[Ami]krátím.#c[E]\
   #c[Ami]Lásko, #c[G]slunce máš na vějíři,\
   #c[Ami]lásko, #c[G]dvě třešně na talíři,\
-  #c[Ami]ty ti #w[G/H~~]daru#w[Ami]ji, až #c[G]jednou se #c[Ami]vrátím.#c[E]
+  #c[Ami]ty ti #c[G/H]daru#c[Ami]ji, až #c[G]jednou se #c[Ami]vrátím.#c[E]
 ]<lasko>
 
 
 #verse[
-  #ca[Ami]Dvacet let necelých, odznáček na baretu,\
-  #ca[E7]s úsměvem dospělých vytáhnem #ca[Dmi]cigaretu,\
-  #ca[Dmi]v opasku u boku nabitou parabelu,\
-  #ca[C]zpíváme do kroku #ca[E]pár metrů od bordelu.
+  #c[Ami]Dvacet let necelých, odznáček na baretu,\
+  #c[E7]s úsměvem dospělých vytáhnem #c[Dmi]cigaretu,\
+  #c[Dmi]v opasku u boku nabitou parabelu,\
+  #c[C]zpíváme do kroku #c[E]pár metrů od bordelu.
 ]
 
 
@@ -45,10 +42,10 @@
 
 
 #verse[
-  #ca[Ami]Pár zbytků pro krysy a taška na patrony,\
-  #ca[E7]latrína s nápisy, jež nejsou pro #ca[Dmi]matróny,\
-  #ca[Dmi]není čas na spaní, smrtka nám drtí palce,\
-  #ca[C]nežli se zchlastaní #ca[E]svalíme na kavalce.
+  #c[Ami]Pár zbytků pro krysy a taška na patrony,\
+  #c[E7]latrína s nápisy, jež nejsou pro #c[Dmi]matróny,\
+  #c[Dmi]není čas na spaní, smrtka nám drtí palce,\
+  #c[C]nežli se zchlastaní #c[E]svalíme na kavalce.
 ]
 
 #chorus(ref: <lasko>)[

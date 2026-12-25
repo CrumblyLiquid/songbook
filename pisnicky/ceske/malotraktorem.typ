@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Malotraktorem],
@@ -20,10 +17,10 @@
 
 #verse[
   #rep[
-    #ca[D]Pojď mi naproti, lesem ne lesem,\
-    #ca[G]pojď si mě vyfotit, #ca[Gmi]jak tam na traktoru #ca[D]jsem
+    #c[D]Pojď mi naproti, lesem ne lesem,\
+    #c[G]pojď si mě vyfotit, #c[Gmi]jak tam na traktoru #c[D]jsem
   ]\
-  #ca[D]jak jsem roztřesen.#ca[G B]
+  #c[D]jak jsem roztřesen.#c[G B]
 ]
 
 #bridge[
@@ -42,10 +39,10 @@
 
 #verse[
   #rep[
-    #ca[D]Cestou necestou, polem ne polem,\
-    #ca[G]jedu za Tebou, #ca[Gmi]létem kabriole#ca[D]tem
+    #c[D]Cestou necestou, polem ne polem,\
+    #c[G]jedu za Tebou, #c[Gmi]létem kabriole#c[D]tem
   ]\
-  #ca[D]malotraktorem.#ca[G B]
+  #c[D]malotraktorem.#c[G B]
 ]
 
 #bridge[
@@ -60,8 +57,8 @@
   #c[D]Doufám, že mě pochopíš,\
   že mě usly#c[Emi7]šíš, že mě potěšíš, #c[Gmi]mít budeš #c[D]ráda.\
   #c[D]Doufám, že mě pocho#c[Gmi]píš a budeš #c[D]mít #c[G]ráda #c[Gmi]\
-  #rep(repeat: 3)[
-    a budeš #c[D]mít #c[G]ráda #c[Gmi][~]
+  #rep(3)[
+    a budeš #c[D]mít #c[G]ráda #c[Gmi]
   ]#c[D]
 ]
 

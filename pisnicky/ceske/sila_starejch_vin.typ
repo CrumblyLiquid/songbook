@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Síla starejch vín],
@@ -26,10 +23,10 @@
 ]
 
 #verse[
-  #ca[Emi]Každej ctí asi #ca[C]jinej zákon a kdo #ca[D]ví, co nám odvahu dává.\
-  #ca[Emi]Každej má asi #ca[C]jinej kód a ty #ca[D]sám zřejmě všechno víš líp.\
-  #ca[Emi]Jak když přesadíš #ca[C]starej strom, taky to #ca[D]nebude velká sláva.\
-  #ca[Emi]Cos chtěl máš, stejně #ca[C]dojdeš k pozná#ca[D]ní.
+  #c[Emi]Každej ctí asi #c[C]jinej zákon a kdo #c[D]ví, co nám odvahu dává.\
+  #c[Emi]Každej má asi #c[C]jinej kód a ty #c[D]sám zřejmě všechno víš líp.\
+  #c[Emi]Jak když přesadíš #c[C]starej strom, taky to #c[D]nebude velká sláva.\
+  #c[Emi]Cos chtěl máš, stejně #c[C]dojdeš k pozná#c[D]ní.
 ]
 
 #chorus[

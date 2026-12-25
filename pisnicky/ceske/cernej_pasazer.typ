@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Černej pasažér],
@@ -19,7 +16,7 @@
 
 #bridge[
   #rep[
-    #c[Dmi]--, #s[C5]--, #s[F]--, - - - - - --, - - - - - #c[Dmi]--, --, --.
+    #c[Dmi]--, #c[C5]--, #c[F]--, - - - - - --, - - - - - #c[Dmi]--, --, --.
   ]
 ]
 
@@ -39,7 +36,7 @@
 
 #bridge[
   #rep[
-    #c[Dmi]Ná, #s[C5]ná, #c[F]ná, na na na na na ná, na na na na na #c[Dmi]ná, ná, ná.
+    #c[Dmi]Ná, #c[C5]ná, #c[F]ná, na na na na na ná, na na na na na #c[Dmi]ná, ná, ná.
   ]
 ]
 
@@ -59,7 +56,7 @@
 
 #bridge[
   #rep[
-    #c[Dmi]Á, #s[C5]á, #s[F]á, a a a a a á, a a a a a #c[Dmi]á, á, á.
+    #c[Dmi]Á, #c[C5]á, #c[F]á, a a a a a á, a a a a a #c[Dmi]á, á, á.
   ]
 ]
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Kometa],
@@ -30,7 +30,7 @@
 ]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   verse[
     Na hvězdném nádraží cinkají vagóny,\
     pan Kepler rozepsal nebeské zákony,\
@@ -51,7 +51,7 @@
 
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   verse[
     Spatřil jsem kometu, byla jak reliéf\
     zpod rukou umělce, který už nežije,\

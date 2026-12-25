@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Aberdeen],
@@ -19,7 +19,7 @@
   To that #c[Ami]cool summer breeze\
   And those #c[C]old ever#c[G]greens\
   The #c[C]only place to #c[G]rest my weary #c[Ami]bones
-]
+]<aberdeen>
 
 #verse[
   Soon I will go and free my heart\
@@ -28,16 +28,14 @@
   To lay down all my sorrows
 ]
 
-#chorus[
-  Oh Aberdeen...
-]
+#chorus(ref: <aberdeen>)
 
 #bridge[
   #c[Ami]Hmm-#c[C]hmm-#c[G]hmm\
   #c[C]Hmm-#c[G]hmm-#c[Ami]hmm
 ]
 
-#chorus[
+#chorus(ref: <aberdeen>)[
   #c[Ami]Oh Aberdeen, you've been #c[C]calling to #c[G]me\
   #c[C]Calling me to #c[G]make my way back #c[Ami]home
 ]

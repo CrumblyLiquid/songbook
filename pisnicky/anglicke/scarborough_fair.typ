@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Scarborough Fair],
@@ -9,8 +9,8 @@
 #verse[
   #c[Emi]Are you going to #c[D]Scarborough #c[Emi]Fair?\
   #c[G]Parsley, #c[Emi]sage, rose#c[G]mary, #c[A]and #c[Emi]thyme\
-  Remember #c[G]me to one #c[F\#mi]who #s[Emi]lives #c[D]there\
-  Sh#c[Emi]e once #c[D]was #c[Emi]a #s[D]true #c[Emi]love #c[D]of #c[Emi]mine
+  Remember #c[G]me to one #c[F\#mi]who #c[Emi]lives #c[D]there\
+  Sh#c[Emi]e once #c[D]was #c[Emi]a #c[D]true #c[Emi]love #c[D]of #c[Emi]mine
 ]
 
 #verse[

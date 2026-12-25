@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Červená řeka],
@@ -15,30 +15,30 @@
 ]
 
 #verse[
-  Vím, že #ca[D]lásku jak #ca[D7]trám lehce #ca[G]slíbí,\
-  já ho #ca[D]znám, srdce #ca[H7]má děra#ca[E7]vý, #ca[A7]\
-  ale #ca[D]já ho chci #ca[D7]mít, mně se #ca[G]líbí,\
-  bez něj #ca[D]žít už mě #ca[A7]dál neba#ca[D]ví.
+  Vím, že #c[D]lásku jak #c[D7]trám lehce #c[G]slíbí,\
+  já ho #c[D]znám, srdce #c[H7]má děra#c[E7]vý, #c[A7]\
+  ale #c[D]já ho chci #c[D7]mít, mně se #c[G]líbí,\
+  bez něj #c[D]žít už mě #c[A7]dál neba#c[D]ví.
 ]
 
 #verse[
-  Často k #ca[D]nám jezdí#ca[D7]vá s kytkou #ca[G]růží,\
-  nejhez#ca[D]čí z kovbo#ca[H7]jů v oko#ca[E7]lí, #ca[A7]\
-  vestu #ca[D]má uši#ca[D7]tou z hadích #ca[G]kůží,\
-  bitej #ca[D]pás, na něm #ca[A7]pár pisto#ca[D]lí.
+  Často k #c[D]nám jezdí#c[D7]vá s kytkou #c[G]růží,\
+  nejhez#c[D]čí z kovbo#c[H7]jů v oko#c[E7]lí, #c[A7]\
+  vestu #c[D]má uši#c[D7]tou z hadích #c[G]kůží,\
+  bitej #c[D]pás, na něm #c[A7]pár pisto#c[D]lí.
 ]
 
 #verse[
-  Hned se #ca[D]ptá, jak se #ca[D7]mám, jak se #ca[G]daří,\
-  kdy mu #ca[D]prý už to #ca[H7]svý srdce #ca[E7]dám, #ca[A7]\
-  ale #ca[D]já odpo#ca[D7]vím, že čas #ca[G]maří,\
-  srdce #ca[D]blíž Červe#ca[A7]ný řeky #ca[D]mám.
+  Hned se #c[D]ptá, jak se #c[D7]mám, jak se #c[G]daří,\
+  kdy mu #c[D]prý už to #c[H7]svý srdce #c[E7]dám, #c[A7]\
+  ale #c[D]já odpo#c[D7]vím, že čas #c[G]maří,\
+  srdce #c[D]blíž Červe#c[A7]ný řeky #c[D]mám.
 ]
 
 #verse[
-  Když je #ca[D]tma a jdu #ca[D7]spát, noc je #ca[G]černá,\
-  hlavu #ca[D]mám bola#ca[H7]vou závra#ca[E7]tí, #ca[A7]\
-  ale #ca[D]já přesto #ca[D7]dál budu #ca[G]věrná,\
-  dokud #ca[D]sám se zas #ca[A7]k nám nevrá#ca[D]tí.
+  Když je #c[D]tma a jdu #c[D7]spát, noc je #c[G]černá,\
+  hlavu #c[D]mám bola#c[H7]vou závra#c[E7]tí, #c[A7]\
+  ale #c[D]já přesto #c[D7]dál budu #c[G]věrná,\
+  dokud #c[D]sám se zas #c[A7]k nám nevrá#c[D]tí.
 ]
 

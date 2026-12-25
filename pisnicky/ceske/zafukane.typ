@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Zafúkané],
@@ -8,7 +8,7 @@
 
 #verse[
   #c[Ami]Větr sněh #c[A2]zanésl #c[Ami]z hor do po#c[A2]lí,
-  #s[Ami]já idu #c[C]přes kopce, #c[G]přes údo#c[Ami]lí,\
+  #c[Ami]já idu #c[C]přes kopce, #c[G]přes údo#c[Ami]lí,\
   #c[C]idu k Tvej #c[G]dědině zatúla#c[C]nej,
   #c[F]cestičky #c[C]sněhem sú #c[E]zafúka#c[Ami A2 Ami]né.
 ]

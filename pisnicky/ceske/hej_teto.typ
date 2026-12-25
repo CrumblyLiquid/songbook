@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Hej teto!],
@@ -7,7 +7,7 @@
 )
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   row-gutter: 2em,
   verse[
     Měl jsem #c[Ami]hlídat tetě #c[C]křečka,\
@@ -16,7 +16,7 @@
   ],
 
   verse[
-    #c[~]Ale křečka uhlídati\
+    #c[]Ale křečka uhlídati\
     nelze jen tak lehce,\
     obzvlášť když se vám moc nechce.
   ],
@@ -45,7 +45,7 @@
 ]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   row-gutter: 1em,
   verse[
     Tak jsem kouknul, co mě tlačí,\

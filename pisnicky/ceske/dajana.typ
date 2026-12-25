@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dajána],
@@ -13,7 +10,7 @@
   #c[G]Lidé o ní #c[Emi]říkají, #c[C]že je v lásce #c[D7]nestálá,\
   #c[G]ona zatím #c[Emi]potají #c[C]jediného v #c[D7]mysli má.\
   #c[G]Na toho, kdo #c[Emi]klid jí vzal, #c[C]dnem i nocí #c[D7]čeká dál,\
-  #c[G]krás#w[Emi]ná, #s[C]bláho#w[D7]vá Da#c[G]jána.#c[Emi C D7]
+  #c[G]krás#c[Emi]ná, #c[C]bláho#c[D7]vá Da#c[G]jána.#c[Emi C D7]
 ]
 
 

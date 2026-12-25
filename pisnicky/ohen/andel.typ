@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Anděl],
@@ -18,31 +15,27 @@
 ]
 
 #chorus[
-  #c[G]A proto, #c[Emi]prosím, věř mi, #c[G]chtěl jsem ho #c[D7]žádat,\
+  #snip[#c[G]A proto, #c[Emi]prosím, věř mi], #c[G]chtěl jsem ho #c[D7]žádat,\
   #c[G]aby mi #c[Emi]mezi dveřmi #c[G]pomohl #c[D7]hádat,\
-  #c[G]co mě čeká.#c[Emi].. #s[D7]a nemi#c[G]ne,\
-  #c[G]co mě čeká.#c[Emi].. #s[D7]a nemi#c[G]ne.
-]
+  #c[G]co mě čeká.#c[Emi].. #c[D7]a nemi#c[G]ne,\
+  #c[G]co mě čeká.#c[Emi].. #c[D7]a nemi#c[G]ne.
+]<andel>
 
 #verse[
-  #ca[G]Pak hlída#ca[Emi]li jsme oblohu, #ca[G]pozoru#ca[D7]jíce ptáky,\
-  #ca[G]debatu#ca[Emi]jíce o Bohu #ca[G]a hraní na #ca[D7]vojáky,\
-  #ca[G]do tváře #ca[Emi]jsem mu neviděl, #ca[G]pokoušel #ca[D7]se ji schovat,\
-  #ca[G]to asi #ca[Emi]ptákům záviděl, #ca[G]že mohou #ca[D7]poletovat.
+  #c[G]Pak hlída#c[Emi]li jsme oblohu, #c[G]pozoru#c[D7]jíce ptáky,\
+  #c[G]debatu#c[Emi]jíce o Bohu #c[G]a hraní na #c[D7]vojáky,\
+  #c[G]do tváře #c[Emi]jsem mu neviděl, #c[G]pokoušel #c[D7]se ji schovat,\
+  #c[G]to asi #c[Emi]ptákům záviděl, #c[G]že mohou #c[D7]poletovat.
 ]
 
-#chorus[
-  A proto, prosím, věř mi...
-]
+#chorus(ref: <andel>)
 
 #verse[
-  #ca[G]Když novin#ca[Emi]ky mi sděloval #ca[G]u okna #ca[D7]do ložnice,\
-  #ca[G]já křídla #ca[Emi]jsem mu ukoval #ca[G]z mosazný #ca[D7]nábojnice,\
-  #ca[G]a tak jsem #ca[Emi]pozbyl anděla, #ca[G]on oknem #ca[D7]odletěl mi,\
-  #ca[G]však přítel #ca[Emi]prý mi udělá #ca[G]novýho #ca[D7]z mojí helmy.
+  #c[G]Když novin#c[Emi]ky mi sděloval #c[G]u okna #c[D7]do ložnice,\
+  #c[G]já křídla #c[Emi]jsem mu ukoval #c[G]z mosazný #c[D7]nábojnice,\
+  #c[G]a tak jsem #c[Emi]pozbyl anděla, #c[G]on oknem #c[D7]odletěl mi,\
+  #c[G]však přítel #c[Emi]prý mi udělá #c[G]novýho #c[D7]z mojí helmy.
 ]
 
-#chorus[
-  A proto, prosím, věř mi...
-]
+#chorus(ref: <andel>)
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [I'll Be There for You],
@@ -15,13 +15,13 @@
 ]
 
 #chorus[
-  #c[A]I'll be #c[D]there for #c[E]you
+  #snip[#c[A]I'll be #c[D]there for #c[E]you]
   (When the rain starts to pour)\
   #c[A]I'll be #c[D]there for #c[E]you
   (Like I've been there before)\
   #c[A]I'll be #c[D]there for #c[E]you
   ('Cause you're there for me #c[G]too)#c[A]
-]
+]<ill-be-there-for-you>
 
 #set par(spacing: 1em)
 
@@ -33,9 +33,7 @@
   You down to your knees that
 ]
 
-#chorus[
-  I'll be there for you...
-]
+#chorus(ref: <ill-be-there-for-you>)
 
 #bridge[
   #c[D]No one could ever know me, no one could ever see me\
@@ -51,7 +49,5 @@
   Or even your year
 ]
 
-#chorus[
-  I'll be there for you...
-]
+#chorus(ref: <ill-be-there-for-you>)
 

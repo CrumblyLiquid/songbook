@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dva havrani],
@@ -11,7 +8,7 @@
 )
 
 #verse[
-  Když jsem se z #c[Dmi]pole #s[C]vrace#c[Dmi]la,\
+  Když jsem se z #c[Dmi]pole #c[C]vrace#c[Dmi]la,\
   dva havrany jsem #c[C]slyše#c[Dmi]la,\
   jak jeden #c[F]druhého se #c[C]ptá:\
   #rep[#c[Dmi]kdo dneska veče#c[C]ři nám #c[Dmi]dá?]

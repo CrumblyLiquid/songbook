@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Lilly Wonka (2024)],
@@ -9,35 +9,35 @@
   #c[G]Lilly Wonka, Lilly Wonka, tvůrce #c[G]dobrých #c[C]čoko#c[G]lád,\
   #c[G]Lilly Wonka, Lilly Wonka, jemu #c[G]poctu #c[C]chceme #c[G]vzdát,\
   na #c[C]tábor sem k nám #c[G]zavítal a #c[C]obdiv denně #c[G]sklízí,\
-  přes #c[C]sladkosti je #c[G]odborník a ú#c[A]spěch mu #rep(repeat: 3)[není #c[D]cizí.]
+  přes #c[C]sladkosti je #c[G]odborník a ú#c[A]spěch mu #rep(3)[není #c[D]cizí.]
 ]
 
 #verse[
   Lilly Wonka, Lilly Wonka, čokoládu dobře zná,\
   Lilly Wonka, Lilly Wonka, dokonalý resept má,\
   u Polomáčenkových čokoládu rádi měli,\
-  ochutnali a teď chtějí namočit #rep(repeat: 3)[se celí.]
+  ochutnali a teď chtějí namočit #rep(3)[se celí.]
 ]
 
 #verse[
   Lilly Wonka, Lilly Wonka, Dupetkovy k sobě vzal,\
   Lilly Wonka, Lilly Wonka, nikdy nezalitoval,\
   když Dupetky do čokolády spolu namočili,\
-  o spolupráci do budoucna hnedka #rep(repeat: 3)[jasno měli.]
+  o spolupráci do budoucna hnedka #rep(3)[jasno měli.]
 ]
 
 #verse[
   Lilly Wonka, Lilly Wonka, továrnou provází dál,\
   Lilly Wonka, Lilly Wonka, k ochutnávkám všechny zval,\
   když Oplatkovi Wonkovy oplatky okusili,\
-  hned jeho tajnou recepturu ukrást #rep(repeat: 3)[mu zkusili.]
+  hned jeho tajnou recepturu ukrást #rep(3)[mu zkusili.]
 ]
 
 #verse[
   Lilly Wonka, Lilly Wonka, Perníkovy sleduje,\
   Lilly Wonka, Lilly Wonka, své úspěchy jmenuje,\
   když ho však seznámili s kořením perníkovým,\
-  otevřel svou mysl i příchutím #rep(repeat: 3)[zcela novým.]
+  otevřel svou mysl i příchutím #rep(3)[zcela novým.]
 ]
 
 #verse[

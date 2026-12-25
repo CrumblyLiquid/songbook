@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Bláznova ukolébavka],
@@ -15,20 +15,17 @@
 ]
 
 #chorus[
-  #c[D]Máš, má ovečko, #c[A]dávno spát,\
+  #snip[#c[D]Máš, má ovečko, #c[A]dávno spát],\
   a #c[G]můžeš hřát, ty mě #c[E]můžeš hřát,\
   vždyť #c[D]přijdou se #c[G]ptát, zítra zas #c[D]přijdou se #c[G]ptát,\
   jestli ty v #c[D]mých předsta#c[G]vách už #c[D]mizíš.
-]
+]<mas-ma-ovecko>
 
 #verse[
-  #ca[D]Máš, má ovečko, #ca[A]dávno spát, už #ca[G]máme půlnoc #ca[D]temnou,\
-  #ca[D]zítra budou nám #ca[A]bláznů lát, že #ca[G]ráda snídáš #ca[D]se mnou,\
-  proč #ca[A]měl bych jim lhát, že #ca[G]jsem tady sám,\
-  když #ca[A]tebe mám rád, když #ca[G]tebe tu #ca[A]mám.
+  #c[D]Máš, má ovečko, #c[A]dávno spát, už #c[G]máme půlnoc #c[D]temnou,\
+  #c[D]zítra budou nám #c[A]bláznů lát, že #c[G]ráda snídáš #c[D]se mnou,\
+  proč #c[A]měl bych jim lhát, že #c[G]jsem tady sám,\
+  když #c[A]tebe mám rád, když #c[G]tebe tu #c[A]mám.
 ]
 
-#chorus[
-  Máš, má ovečko, dávno spát...
-]
-
+#chorus(ref: <mas-ma-ovecko>)

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Zabili, zabili],
@@ -7,7 +7,7 @@
 )
 
 #verse[
-  #c[D]Zabili, #c[G]zabili #c[Emi]chlapa z Kolo#c[G]čavy,#c[D][~]~\
+  #c[D]Zabili, #c[G]zabili #c[Emi]chlapa z Kolo#c[G]čavy,#c[D]\
   #c[D]řekněte #c[G]hrobaři, #c[Emi]kde je pocho#c[G]vaný.#c[D]
 ]
 #chorus[

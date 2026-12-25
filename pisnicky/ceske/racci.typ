@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Racci],
@@ -17,33 +14,33 @@
 ]
 
 #verse[
-  #ca[Emi]Noc barví moře #ca[G]sametovou tuší\
-  #ca[Hmi]potom on vzlétne, #ca[A]ona netuší\
-  #ca[Emi]zda už ji opustil #ca[G]\
-  #ca[Hmi]či pro ni hledá bezpe#ca[A]čí.
+  #c[Emi]Noc barví moře #c[G]sametovou tuší\
+  #c[Hmi]potom on vzlétne, #c[A]ona netuší\
+  #c[Emi]zda už ji opustil #c[G]\
+  #c[Hmi]či pro ni hledá bezpe#c[A]čí.
 ]
 
 #verse[
-  #ca[Emi]A vše je jedno, #ca[G]vše je dobře\
-  #ca[Hmi]že moře nikdy neml#ca[A]čí\
-  #ca[Emi]Ránu co nechá jedna #ca[G]vlna\
-  #ca[Hmi]vždy další vlna vylé#ca[A]čí
+  #c[Emi]A vše je jedno, #c[G]vše je dobře\
+  #c[Hmi]že moře nikdy neml#c[A]čí\
+  #c[Emi]Ránu co nechá jedna #c[G]vlna\
+  #c[Hmi]vždy další vlna vylé#c[A]čí
 ]
 
 #chorus[
-  #rep(repeat: 3)[
+  #rep(3)[
     Já a #c[Emi]ty, vlna #c[G]za vlnou\
     #c[Hmi]to moře mává #c[A]křídly
   ]
 ]
 
 #verse[
-  #ca[Emi]Stařičký démon Posei#ca[G]don\
-  #ca[Hmi]vidlice místo obo#ca[A]čí\
-  #ca[Emi]a v očích mořské propas#ca[G]ti\
-  #ca[Hmi]hlídá ať láska, #ca[A]nikdy neotročí\
-  #ca[Emi]Ať vlna za vlnou #ca[G]\
-  #ca[Hmi]nežene srdce do pas#ca[A]tí
+  #c[Emi]Stařičký démon Posei#c[G]don\
+  #c[Hmi]vidlice místo obo#c[A]čí\
+  #c[Emi]a v očích mořské propas#c[G]ti\
+  #c[Hmi]hlídá ať láska, #c[A]nikdy neotročí\
+  #c[Emi]Ať vlna za vlnou #c[G]\
+  #c[Hmi]nežene srdce do pas#c[A]tí
 ]
 
 #chorus[

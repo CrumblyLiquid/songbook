@@ -1,12 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Až se k nám právo vrátí],
   author: [Spirituál kvintet],
-  line_spacing: 0.55em,
+  line_spacing: (desktop: 0.55em),
   doc,
 )
 
@@ -18,9 +15,9 @@
 ]
 
 #chorus[
-  #c[Dmi]Já čekám dál, #c[Dmi]já #s[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
+  #c[Dmi]Já čekám dál, #c[Dmi]já #c[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
   _#c[A7]až se k nám právo #c[Dmi]vrátí, #c[A]vrátí._\
-  #c[Dmi]Já čekám dál, #c[Dmi]já #s[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
+  #c[Dmi]Já čekám dál, #c[Dmi]já #c[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
   _#c[A7]až se k nám právo #c[Dmi]vrátí._
 ]
 

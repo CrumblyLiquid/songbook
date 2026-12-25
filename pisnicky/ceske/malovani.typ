@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Malování],
@@ -11,8 +8,8 @@
 )
 
 #verse[
-  #c[Dmi]Nesnaž se, znáš se, #c[B]řekni mi #c[C]co je ji#w[Dmi]ný,\
-  #c[Dmi]jak v kleci máš se,#c[B] #s[C]pro nevin#w[Dmi]ný\
+  #c[Dmi]Nesnaž se, znáš se, #c[B]řekni mi #c[C]co je ji#c[Dmi]ný,\
+  #c[Dmi]jak v kleci máš se,#c[B] #c[C]pro nevin#c[Dmi]ný\
   noci dlouhý #c[B]jsou plný #c[C]touhy a #c[Dmi]lásky nás dvou #c[B]\
   #c[C]Všechno hezký #c[Dmi]za sebou mám,\
   #c[B]můžu #c[C]si za to #c[Dmi]sám, #c[B]v hlavě #c[C]hlavolam,\
@@ -40,7 +37,7 @@
 
 #verse[
   #c[Dmi]Znáš se, #c[B]řekni mi #c[C]co je ji#c[Dmi]ný,\
-  jak v kleci máš se, #c[B] #s[C]pro nevin#c[Dmi]ný\
+  jak v kleci máš se, #c[B] #c[C]pro nevin#c[Dmi]ný\
   noci dlouhý #c[B]jsou plný #c[C]touhy a #c[Dmi]lásky nás tří.
 ]
 

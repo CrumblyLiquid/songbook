@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Buráky],
@@ -15,31 +15,27 @@
 ]
 
 #chorus[
-  Hej #c[D]hou, hej hou, nač #c[G]chodit do vál#c[D]ky,\
+  #snip[Hej #c[D]hou, hej hou], nač #c[G]chodit do vál#c[D]ky,\
   je #c[D]lepší doma sedět a #c[E7]louskat burá#c[A7]ky,\
   hej #c[D]hou, hej hou, nač #c[G]chodit do vál#c[D]ky,\
   je #c[D]lepší doma sedět a #c[E7]louskat #c[A7]burá#c[D]ky.
-]
+]<buraky>
 
 #verse[
-  Plu#ca[D]kovník sedí v sedle, volá: "#ca[G]Yankeeové #ca[D]jdou!",\
-  ale #ca[D]mužstvo v trávě leží, prej #ca[E7]dál už nemo#ca[A7]hou,\
-  pan #ca[D]plukovník se otočí a #ca[G]koukne do dál#ca[D]ky,\
-  tam #ca[D]vidí slavnou armádu, jak #ca[E7]louská #ca[A7]burá#ca[D]ky.
+  Plu#c[D]kovník sedí v sedle, volá: "#c[G]Yankeeové #c[D]jdou!",\
+  ale #c[D]mužstvo v trávě leží, prej #c[E7]dál už nemo#c[A7]hou,\
+  pan #c[D]plukovník se otočí a #c[G]koukne do dál#c[D]ky,\
+  tam #c[D]vidí slavnou armádu, jak #c[E7]louská #c[A7]burá#c[D]ky.
 ]
 
-#chorus[
-  Hej hou, hej hou…
-]
+#chorus(ref: <buraky>)
 
 #verse[
-  Až #ca[D]tahle válka skončí a #ca[G]jestli budem #ca[D]žít,\
-  svý #ca[D]milenky a ženy pak #ca[E7]půjdem polí#ca[A7]bit,\
-  když #ca[D]zeptaj‘ se tě: "Hrdino, cos‘ #ca[G]dělal za vál#ca[D]ky?"\
-  „Já #ca[D]flákal jsem se s kvérem a #ca[E7]louskal #ca[A7]burá#ca[D]ky.“
+  Až #c[D]tahle válka skončí a #c[G]jestli budem #c[D]žít,\
+  svý #c[D]milenky a ženy pak #c[E7]půjdem polí#c[A7]bit,\
+  když #c[D]zeptaj‘ se tě: "Hrdino, cos‘ #c[G]dělal za vál#c[D]ky?"\
+  „Já #c[D]flákal jsem se s kvérem a #c[E7]louskal #c[A7]burá#c[D]ky.“
 ]
 
-#chorus[
-  Hej hou, hej hou…
-]
+#chorus(ref: <buraky>)
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Slunečnice],
@@ -14,7 +14,7 @@
 ]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   row-gutter: 2em,
   verse[
     V okně domu slunečnice stojí,\

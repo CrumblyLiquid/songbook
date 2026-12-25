@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: "Čarodějnice z Amesbury",
   author: "Asonance",
-  line_spacing: 0.5em,
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 

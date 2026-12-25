@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Nechte zvony znít],
@@ -17,24 +14,24 @@
 ]
 
 #verse[
-  #ca[C]Chtěla bych znát #ca[G]píseň hrozně #ca[C]dlouhou,\
-  #ca[C]vyzpívat v ní #ca[G]samotu mých #ca[C]dnů.\
-  Ty #ca[F]nau#ca[C]čils mě #ca[G]polo#ca[Ami]vinu #ca[G]pouhou\
-  #ca[C]a já prosím, #ca[F]nechte zvony #ca[B]znít.#ca[G]
+  #c[C]Chtěla bych znát #c[G]píseň hrozně #c[C]dlouhou,\
+  #c[C]vyzpívat v ní #c[G]samotu mých #c[C]dnů.\
+  Ty #c[F]nau#c[C]čils mě #c[G]polo#c[Ami]vinu #c[G]pouhou\
+  #c[C]a já prosím, #c[F]nechte zvony #c[B]znít.#c[G]
 ]
 
 #chorus[
-  #c[E]Jen zvony ví, co jsi mi #c[Ami]vzal,#w[Ami7]\
+  #c[E]Jen zvony ví, co jsi mi #c[Ami]vzal,#c[Ami7]\
   #c[D]jen zvony ví, co bude #c[G]dáááá#c[Dmi]ááááá#c[G]áál.
 ]
 
 
 #verse[
-  #ca[C]Přijde jednou #ca[G]skladatel a #ca[C]básník,\
-  #ca[C]který umí #ca[G]sto divnejch snů #ca[C]žít.\
-  Má #ca[F]píseň #ca[C]bude #ca[G]růst jak #ca[Ami]křehkej #ca[G]krápník\
-  #ca[C]a já prosím, #ca[F]nechte zvony #ca[B]znít,#ca[G]\
-  #ca[C]a já prosím, #ca[F]nechte zvony #ca[B]znít.#ca[G]
+  #c[C]Přijde jednou #c[G]skladatel a #c[C]básník,\
+  #c[C]který umí #c[G]sto divnejch snů #c[C]žít.\
+  Má #c[F]píseň #c[C]bude #c[G]růst jak #c[Ami]křehkej #c[G]krápník\
+  #c[C]a já prosím, #c[F]nechte zvony #c[B]znít,#c[G]\
+  #c[C]a já prosím, #c[F]nechte zvony #c[B]znít.#c[G]
 ]
 
 #solo[
@@ -49,10 +46,10 @@
 ]
 
 #verse[
-  #ca[C]Přijde jednou #ca[G]skladatel a #ca[C]básník,\
-  #ca[C]který umí #ca[G]sto divnejch snů #ca[C]žít.\
-  Má #ca[F]píseň #ca[C]bude #ca[G]růst jak #ca[Ami]křehkej #ca[G]krápník\
-  #ca[C]a já prosím, #ca[F]nechte zvony #ca[B]znít,#ca[G]\
-  #ca[C]a já prosím, #ca[F]nechte zvony #ca[B]znít,#ca[G]\
-  #ca[C]a já prosím, #ca[F]nechte zvony #ca[B]zníííí#ca[G]íííííít.
+  #c[C]Přijde jednou #c[G]skladatel a #c[C]básník,\
+  #c[C]který umí #c[G]sto divnejch snů #c[C]žít.\
+  Má #c[F]píseň #c[C]bude #c[G]růst jak #c[Ami]křehkej #c[G]krápník\
+  #c[C]a já prosím, #c[F]nechte zvony #c[B]znít,#c[G]\
+  #c[C]a já prosím, #c[F]nechte zvony #c[B]znít,#c[G]\
+  #c[C]a já prosím, #c[F]nechte zvony #c[B]zníííí#c[G]íííííít.
 ]

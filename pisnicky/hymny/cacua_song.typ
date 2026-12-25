@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [ČaČua song (2011)],
@@ -6,7 +6,7 @@
 )
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   row-gutter: 2em,
   verse[
     #c[G]Ráno vstanu, hledám #c[Emi]kalhoty,\

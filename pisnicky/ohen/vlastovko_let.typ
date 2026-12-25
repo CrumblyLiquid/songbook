@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Vlaštovko leť],
@@ -12,7 +12,7 @@
   #c[D]oblétni zem, #c[Hmi]vyleť až sem,
   #c[G]jen ať se císař #c[A]zlobí.\
   #c[F\#mi]Dnes v noci zdál se mi #c[Hmi]sen,
-  #s[G]že ti zrní nasypal #c[A]Ludwig van Beethoven,\
+  #c[G]že ti zrní nasypal #c[A]Ludwig van Beethoven,\
   #c[D]vlaštovko, leť, #c[Hmi]nás, chudé, veď.#c[G A D]
 ]
 

@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Hallelujah],
   author: [Leonard Cohen],
-  line_spacing: 0.5em,
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
@@ -17,8 +17,8 @@
 ]
 
 #chorus[
-  Halle#c[F]lujah, halle#c[Ami]lujah, halle#c[F]lujah, halle#c[C]lujah#c[G C]
-]
+  #snip[Halle#c[F]lujah], halle#c[Ami]lujah, halle#c[F]lujah, halle#c[C]lujah#c[G C]
+]<hallelujah>
 
 #verse[
   Your faith was strong but you needed proof\
@@ -29,9 +29,7 @@
   And from your lips she drew the Hallelujah
 ]
 
-#chorus[
-  Hallelujah...
-]
+#chorus(ref: <hallelujah>)
 
 #verse[
   You say I took the name in vain, \
@@ -42,9 +40,7 @@
   the holy or the broken Hallelujah. \
 ]
 
-#chorus[
-  Hallelujah...\
-]
+#chorus(ref: <hallelujah>)
 
 #verse[
   I did my best, it wasn't much, \
@@ -55,11 +51,7 @@
   with nothing on my tongue but Hallelujah \
 ]
 
-#chorus[
-  Hallelujah...
-]
+#chorus(ref: <hallelujah>)
 
-#chorus[
-  Hallelujah...
-]
+#chorus(ref: <hallelujah>)
 

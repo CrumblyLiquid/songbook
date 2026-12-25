@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Builds every version of the songbook into out/
+mkdir -p out
+
+# build <varinant> <chord-setting> <name>
+build() {
+  echo "Building out/$3.pdf"
+  typst compile --input variant="$1" --input chords="$2" main.typ "out/$3.pdf"
+}
+
+build desktop primary_and_secondary zpevnik
+build desktop disabled zpevnik-bez-akordu
+build mobile primary_and_secondary zpevnik-mobil
+build mobile disabled zpevnik-mobil-bez-akordu
+build mobile all zpevnik-mobil-vsechny-akordy

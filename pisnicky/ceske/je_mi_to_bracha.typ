@@ -1,11 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Je mi to brácha],
   author: [Mucha],
   url: "https://www.youtube.com/watch?v=BSZ2poHKxc0",
-  line_spacing: 0.5em,
-  font_size: 0.9em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 

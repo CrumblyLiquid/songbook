@@ -1,14 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Vlaštovky],
   author: [Traband],
   url: "https://www.youtube.com/watch?v=rP2EfJGQY3A",
-  line_spacing: 0.55em,
-  font_size: 0.91em,
+  line_spacing: (desktop: 0.55em),
+  font_size: (desktop: 0.91em),
   doc,
 )
 
@@ -28,9 +25,9 @@
 ]
 
 #verse[
-  #ca[Dmi]Pod střechou se #ca[Ami]uhnízdily\
-  a #ca[Bmaj7]lidé, kteří #ca[Fmaj7]uvnitř žili,\
-  #ca[Dmi]rozuměli #ca[C]jejich švitoře#ca[Ami]ní.
+  #c[Dmi]Pod střechou se #c[Ami]uhnízdily\
+  a #c[Bmaj7]lidé, kteří #c[Fmaj7]uvnitř žili,\
+  #c[Dmi]rozuměli #c[C]jejich švitoře#c[Ami]ní.
 ]
 
 #chorus[
@@ -42,11 +39,11 @@
 ]
 
 #chorus[
-  #ca[Dmi]O nebeských #ca[Ami]stezkách,\
-  zářících #ca[Bmaj7]hvězdách,\
-  o cestách #ca[Fmaj7]domů,\
-  o korunách #ca[Dmi]stromů,\
-  kde je #ca[C]možné odpoči#ca[Ami]nout.
+  #c[Dmi]O nebeských #c[Ami]stezkách,\
+  zářících #c[Bmaj7]hvězdách,\
+  o cestách #c[Fmaj7]domů,\
+  o korunách #c[Dmi]stromů,\
+  kde je #c[C]možné odpoči#c[Ami]nout.
 ]
 
 #solo[
@@ -54,67 +51,67 @@
 ]
 
 #verse[
-  Jsme z #ca[Dmi]míst, která jsme #ca[Ami]zabydlili,\
-  z #ca[Bmaj7]hnízd, která jsme #ca[Fmaj7]opustili,\
-  z #ca[Dmi]cest, které #ca[C]končí na bře#ca[Ami]hu.
+  Jsme z #c[Dmi]míst, která jsme #c[Ami]zabydlili,\
+  z #c[Bmaj7]hnízd, která jsme #c[Fmaj7]opustili,\
+  z #c[Dmi]cest, které #c[C]končí na bře#c[Ami]hu.
 ]
 
 #verse[
-  #ca[Dmi]Jsme z lidí i #ca[Ami]z všech bytostí,\
-  #ca[Bmaj7]jsme z krve, #ca[Fmaj7]z masa, z kostí,\
-  #ca[Dmi]ze vzpomínek, #ca[C]snů a z příbě#ca[Ami]hů.
+  #c[Dmi]Jsme z lidí i #c[Ami]z všech bytostí,\
+  #c[Bmaj7]jsme z krve, #c[Fmaj7]z masa, z kostí,\
+  #c[Dmi]ze vzpomínek, #c[C]snů a z příbě#c[Ami]hů.
 ]
 
 #chorus[
-  #ca[Dmi]Jsme jako ti #ca[Ami]ptáci,\
-  z papíru #ca[Bmaj7]draci,\
-  létáme v #ca[Fmaj7]mracích\
-  a pak se #ca[Dmi]vracíme zpátky\
-  #ca[C]tam, kde připoutaní #ca[Ami]jsme.
+  #c[Dmi]Jsme jako ti #c[Ami]ptáci,\
+  z papíru #c[Bmaj7]draci,\
+  létáme v #c[Fmaj7]mracích\
+  a pak se #c[Dmi]vracíme zpátky\
+  #c[C]tam, kde připoutaní #c[Ami]jsme.
 ]
 
 #chorus[
-  #ca[Dmi]Jsme lidské by#ca[Ami]tosti\
-  z masa a #ca[Bmaj7]kostí,\
-  jsme jenom #ca[Fmaj7]hosti\
-  na tomhle #ca[Dmi]světě,\
-  přichá#ca[C]zíme, odchází#ca[Ami]me.
+  #c[Dmi]Jsme lidské by#c[Ami]tosti\
+  z masa a #c[Bmaj7]kostí,\
+  jsme jenom #c[Fmaj7]hosti\
+  na tomhle #c[Dmi]světě,\
+  přichá#c[C]zíme, odchází#c[Ami]me.
 ]
 
 #chorus[
-  #ca[Dmi]A chceme mít #ca[Ami]jisto,\
-  že někde #ca[Bmaj7]místo,\
-  že někde je #ca[Fmaj7]hnízdo,\
-  odkud jsme #ca[Dmi]přišli\
-  a kam zas #ca[C]potom půjdeme #ca[Ami]spát.
+  #c[Dmi]A chceme mít #c[Ami]jisto,\
+  že někde #c[Bmaj7]místo,\
+  že někde je #c[Fmaj7]hnízdo,\
+  odkud jsme #c[Dmi]přišli\
+  a kam zas #c[C]potom půjdeme #c[Ami]spát.
 ]
 
 #chorus[
-  #ca[Dmi]Že někde je #ca[Ami]domov,\
-  že někde je #ca[Bmaj7]hnízdo,\
-  útulno #ca[Fmaj7]čisto,\
-  že někde je #ca[Dmi]někdo,\
-  kdo čeká #ca[C]na nás, na ná#ca[Ami]vrat.
+  #c[Dmi]Že někde je #c[Ami]domov,\
+  že někde je #c[Bmaj7]hnízdo,\
+  útulno #c[Fmaj7]čisto,\
+  že někde je #c[Dmi]někdo,\
+  kdo čeká #c[C]na nás, na ná#c[Ami]vrat.
 ]
 
 #chorus[
-  #ca[Dmi]Tam v dalekých #ca[Ami]krajích,\
-  v hlubokých #ca[Bmaj7]mořích,\
-  v divokých #ca[Fmaj7]řekách,\
-  ve vysokých #ca[Dmi]horách,\
-  které je #ca[C]nutné přelét#ca[Ami]nout.
+  #c[Dmi]Tam v dalekých #c[Ami]krajích,\
+  v hlubokých #c[Bmaj7]mořích,\
+  v divokých #c[Fmaj7]řekách,\
+  ve vysokých #c[Dmi]horách,\
+  které je #c[C]nutné přelét#c[Ami]nout.
 ]
 
 #chorus[
-  #ca[Dmi]Tam v nebeských #ca[Ami]stezkách,\
-  v zářících #ca[Bmaj7]hvězdách,\
-  na cestách #ca[Fmaj7]domů,\
-  v korunách #ca[Dmi]stromů,\
-  kde je #ca[C]možné odpoči#ca[Ami]nout.
+  #c[Dmi]Tam v nebeských #c[Ami]stezkách,\
+  v zářících #c[Bmaj7]hvězdách,\
+  na cestách #c[Fmaj7]domů,\
+  v korunách #c[Dmi]stromů,\
+  kde je #c[C]možné odpoči#c[Ami]nout.
 ]
 
 #chorus[
-  #ca[Dmi]Tam v dalekých krajích,\
+  #c[Dmi]Tam v dalekých krajích,\
   v hlubokých mořích,\
   v divokých řekách,\
   ve vysokých horách,\

@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Kluziště],
@@ -16,24 +13,24 @@
 ]
 
 #verse[
-  #c[C]Strejček #c[Emi7/H]kovář #s[Ami7]chytil #c[C/G]kleště, #c[Fmaj7]uštíp' z #c[C]noční #c[Fmaj7]oblo#w[G]hy\
-  #c[C]jednu #c[Emi7/H]malou #s[Ami7]kapku #c[C/G]deště, #c[Fmaj7]a ta mu #c[C]spadla #c[Fmaj7]pod no#w[G]hy\
-  #c[C]nejdřív #c[Emi7/H]ale #s[Ami7]chytil #c[C/G]slinu, #c[Fmaj7]tak šáh' #c[C]kamsi #c[Fmaj7]pro pi#w[G]vo\
-  #c[C]pak při#c[Emi7/H]táhnul #s[Ami7]kova#w[C/G]dlinu #c[Fmaj7]a obro#w[C]vský #c[Fmaj7]kladi#w[G]vo
+  #c[C]Strejček #c[Emi7/H]kovář #c[Ami7]chytil #c[C/G]kleště, #c[Fmaj7]uštíp' z #c[C]noční #c[Fmaj7]oblo#c[G]hy\
+  #c[C]jednu #c[Emi7/H]malou #c[Ami7]kapku #c[C/G]deště, #c[Fmaj7]a ta mu #c[C]spadla #c[Fmaj7]pod no#c[G]hy\
+  #c[C]nejdřív #c[Emi7/H]ale #c[Ami7]chytil #c[C/G]slinu, #c[Fmaj7]tak šáh' #c[C]kamsi #c[Fmaj7]pro pi#c[G]vo\
+  #c[C]pak při#c[Emi7/H]táhnul #c[Ami7]kova#c[C/G]dlinu #c[Fmaj7]a obro#c[C]vský #c[Fmaj7]kladi#c[G]vo
 ]
 
 #chorus[
-  Zatím #c[C]tři bílé #c[Emi7/H]vrány #s[Ami7]pěkně za se#c[C/G]bou\
+  Zatím #c[C]tři bílé #c[Emi7/H]vrány #c[Ami7]pěkně za se#c[C/G]bou\
   kolem #c[Fmaj7]jdou, někam #c[C]jdou, do ryt#c[D7]mu se kýva#c[G]jí\
-  tyhle #c[C]tři bílé #c[Emi7/H]vrány #s[Ami7]pěkně za se#c[C/G]bou\
+  tyhle #c[C]tři bílé #c[Emi7/H]vrány #c[Ami7]pěkně za se#c[C/G]bou\
   kolem #c[Fmaj7]jdou, někam #c[C]jdou, nedoj#c[Fmaj7]dou, nedoj#c[C]dou
 ]
 
 #verse[
-  #ca[C]Vydal #ca[Emi7/H]z hrdla #ca[Ami7]mocný pok#ca[C/G]řik #ca[Fmaj7]ztichlým #ca[C]letním #ca[Fmaj7]veče#ca[G]rem\
-  #ca[C]pak tu #ca[Emi7/H]kapku #ca[Ami7]všude rozs#ca[C/G]třík' #ca[Fmaj7]jedním #ca[C]mocným #ca[Fmaj7]úde#ca[G]rem\
-  #ca[C]celej #ca[Emi7/H]svět byl #ca[Ami7]náhle v kap#ca[C/G]ce #ca[Fmaj7]a vy#ca[C]soko #ca[Fmaj7]nad ná#ca[G]mi\
-  #ca[C]na obrov#ca[Emi7/H]ské #ca[Ami7]mucholap#ca[C/G]ce #ca[Fmaj7]visí #ca[C]nebe #ca[Fmaj7]s hvězda#ca[G]mi
+  #c[C]Vydal #c[Emi7/H]z hrdla #c[Ami7]mocný pok#c[C/G]řik #c[Fmaj7]ztichlým #c[C]letním #c[Fmaj7]veče#c[G]rem\
+  #c[C]pak tu #c[Emi7/H]kapku #c[Ami7]všude rozs#c[C/G]třík' #c[Fmaj7]jedním #c[C]mocným #c[Fmaj7]úde#c[G]rem\
+  #c[C]celej #c[Emi7/H]svět byl #c[Ami7]náhle v kap#c[C/G]ce #c[Fmaj7]a vy#c[C]soko #c[Fmaj7]nad ná#c[G]mi\
+  #c[C]na obrov#c[Emi7/H]ské #c[Ami7]mucholap#c[C/G]ce #c[Fmaj7]visí #c[C]nebe #c[Fmaj7]s hvězda#c[G]mi
 ]
 
 #chorus[
@@ -41,10 +38,10 @@
 ]
 
 #verse[
-  #ca[C]Zpod víč#ca[Emi7/H]ek mi #ca[Ami7]vytrysk' pra#ca[C/G]men #ca[Fmaj7]na zma#ca[C]čkané #ca[Fmaj7]polštá#ca[G]ře\
-  #ca[C]kdosi #ca[Emi7/H]mě vzal #ca[Ami7]kolem #ca[C/G]ramen #ca[Fmaj7]a po#ca[C]líbil #ca[Fmaj7]na tvá#ca[G]ře\
-  #ca[C]kdesi #ca[Emi7/H]v dálce #ca[Ami7]rozma#ca[C/G]zaně #ca[Fmaj7]strejda #ca[C]kovář #ca[Fmaj7]odchá#ca[G]zí\
-  #ca[C]do kal#ca[Emi7/H]hot si či#ca[Ami7]stí dlaně#ca[C/G Fmaj7]uma#ca[C]zané #ca[Fmaj7]od sa#ca[G]zí
+  #c[C]Zpod víč#c[Emi7/H]ek mi #c[Ami7]vytrysk' pra#c[C/G]men #c[Fmaj7]na zma#c[C]čkané #c[Fmaj7]polštá#c[G]ře\
+  #c[C]kdosi #c[Emi7/H]mě vzal #c[Ami7]kolem #c[C/G]ramen #c[Fmaj7]a po#c[C]líbil #c[Fmaj7]na tvá#c[G]ře\
+  #c[C]kdesi #c[Emi7/H]v dálce #c[Ami7]rozma#c[C/G]zaně #c[Fmaj7]strejda #c[C]kovář #c[Fmaj7]odchá#c[G]zí\
+  #c[C]do kal#c[Emi7/H]hot si či#c[Ami7]stí dlaně#c[C/G Fmaj7]uma#c[C]zané #c[Fmaj7]od sa#c[G]zí
 ]
 
 #verse[

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Co když],
@@ -29,7 +29,7 @@
 ]
 
 #grid(
-  columns: 2,
+  columns: for_variant((desktop: 2, mobile: 1)),
   verse[
     Ještě mě budí ze sna obrázky\
     Co na kůži mi nechty napínala\

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Není nutno],
@@ -7,7 +7,7 @@
 )
 
 #verse[
-  #c[A]Není nutno, není nutno, aby bylo přímo vese#c[Hmi][lo,]~\
+  #c[A]Není nutno, není nutno, aby bylo přímo vese#c[Hmi][lo,]\
   #c[E7]hlavně nesmí býti smutno, natož aby se breče#c[A]lo.#c[E]
 ]
 

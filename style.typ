@@ -1,17 +1,21 @@
-#let style(doc) = {
-  set page(
+#import "@local/crumblysong:0.2.0": songbook
+
+// Picked with `--input variant=desktop|mobile` (see build.sh)
+#let style = songbook.with(variants: (
+  desktop: (
     paper: "a4",
     margin: (top: 2%, bottom: 4%, x: 1%),
-    footer: align(center + bottom)[
-      #block(fill: navy, inset: (x: 1em, y: 0.5em))[
-        #set text(fill: white)
-        #context counter(page).display(page.numbering)
-      ]
-    ],
-    footer-descent: 0%,
-    numbering: "1.",
-  )
-  set text(size: 16pt)
-
-  doc
-}
+    // Extra space at the top of a song's later pages
+    continuation_space: 0.75cm,
+    font_size: 16pt,
+    line_spacing: 0.65em,
+  ),
+  mobile: (
+    width: 9cm,
+    height: 16cm,
+    margin: (x: 0.3cm, top: 0.4cm, bottom: 0.9cm),
+    continuation_space: 0.25cm,
+    font_size: 11pt,
+    line_spacing: 0.65em,
+  ),
+))

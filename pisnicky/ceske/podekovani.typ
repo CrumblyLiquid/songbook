@@ -1,19 +1,16 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Poděkování],
   author: [Hradišťan],
-  font_size: 0.95em,
-  line_spacing: 0.58em,
+  font_size: (desktop: 0.95em),
+  line_spacing: (desktop: 0.58em),
   doc,
 )
 
 #solo[
   #rep[
-    #rep(repeat: 3)[A D]
+    #rep(3)[A D]
     A  D  E  A
   ]
 ]
@@ -36,7 +33,7 @@
   #c[E]Poděkujme #c[A]jak děti #c[H]za jabl#c[E]ko,\
   #c[H]za to, že #c[E]příští dávno #c[H]je už za námi.\
   #c[G]Poděkujme #c[D]jak děti #c[G]za jabl#c[C]ko,\
-  #c[D]že nás měl #c[G]čas jak #c[D]rybář rybu #c[G]v sí#c[D]ti.#s[G]
+  #c[D]že nás měl #c[G]čas jak #c[D]rybář rybu #c[G]v sí#c[D]ti.#c[G]
 ]
 
 #solo[
@@ -64,7 +61,7 @@
   #c[E]Poděkujme #c[A]jak děti #c[H]za jabl#c[E]ko,\
   bez #c[G]výčitek bez #c[C]pokorné #c[G]pý#c[C]chy.\
   #c[B]Poděkujme #c[F]jak děti #c[B]za jabl#c[F]ko,\
-  #c[C]že nás měl #c[F]čas jak #c[C]rybář rybu #c[F]v sí#c[C]ti.#s[F]
+  #c[C]že nás měl #c[F]čas jak #c[C]rybář rybu #c[F]v sí#c[C]ti.#c[F]
 ]
 
 #solo[

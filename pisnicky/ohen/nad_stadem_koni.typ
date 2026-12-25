@@ -1,9 +1,9 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Nad stádem koní],
   author: [Buty],
-  columns: 2,
+  columns: (desktop: 2),
   doc,
 )
 

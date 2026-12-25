@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Netušim],
@@ -11,7 +8,6 @@
   doc,
 )
 
-#let chorus = chorus.with(numbered: true, numbering: "1")
 
 #chorus[
   #c[E]Ná, na ná na, #c[G]ná na ná,\
@@ -28,10 +24,10 @@
 ]
 
 #verse[
-  #ca[E]Tak začněme hned, #ca[G]zda Vám to nevadilo,\
-  #ca[D]souhrnnou otázkou třicet #ca[E]pět.\
-  #ca[E]Takže třicet pět. #ca[G]To je ta z těch na konci,\
-  tam #ca[D]bojím se, že neznám odpo#ca[E]věď.
+  #c[E]Tak začněme hned, #c[G]zda Vám to nevadilo,\
+  #c[D]souhrnnou otázkou třicet #c[E]pět.\
+  #c[E]Takže třicet pět. #c[G]To je ta z těch na konci,\
+  tam #c[D]bojím se, že neznám odpo#c[E]věď.
 ]
 
 #prechorus[
@@ -53,17 +49,17 @@
 ]
 
 #verse[
-  #ca[E]Jste jen nervózní, #ca[G]já Vám zcela rozumím,\
-  však #ca[D]já věřím, že to tam někde #ca[E]je.\
-  #ca[E]Třeba mi dozní #ca[G]kousek ňájaký přednášky,\
-  spíš #ca[D]je to ale fakt bez nadě#ca[E]je.
+  #c[E]Jste jen nervózní, #c[G]já Vám zcela rozumím,\
+  však #c[D]já věřím, že to tam někde #c[E]je.\
+  #c[E]Třeba mi dozní #c[G]kousek ňájaký přednášky,\
+  spíš #c[D]je to ale fakt bez nadě#c[E]je.
 ]
 
 #verse[
-  #ca[E]Tak co tenhle graf? #ca[G]Popište ho, a hned by se\
-  #ca[D]Vám pátá otázka pokry#ca[E]la.\
-  #ca[E]Z tý jsem právě paf. #ca[G]Jinde věděl bych, však ta v tom\
-  #ca[D]vyfoceným testu neby#ca[E]la.\
+  #c[E]Tak co tenhle graf? #c[G]Popište ho, a hned by se\
+  #c[D]Vám pátá otázka pokry#c[E]la.\
+  #c[E]Z tý jsem právě paf. #c[G]Jinde věděl bych, však ta v tom\
+  #c[D]vyfoceným testu neby#c[E]la.\
   Co? Co?
 ]
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Hlídač krav],
@@ -6,7 +6,6 @@
   doc,
 )
 
-// TODO: Uvozovky\
 #verse[
   #c[D]Když jsem byl malý, říkali mi naši:\
   "Dobře se uč a jez chytrou kaši,\
@@ -17,35 +16,31 @@
 ]
 
 #chorus[
-  Já chci #c[D]mít čapku s bambulí nahoře,\
+  #snip[Já chci #c[D]mít čapku s bambulí nahoře],\
   jíst kaštany, mýt se v lavoře,\
   #c[G]od rána po celý #c[A]den zpívat si #c[D]jen,\
   zpívat si: #c[D]pam pam pam padadadadam...#c[G A D]
-]
+]<hlidac-krav>
 
 #verse[
-  #ca[D]K Vánocům mi kupovali hromady knih,\
+  #c[D]K Vánocům mi kupovali hromady knih,\
   co jsem ale vědět chtěl, to nevyčet' jsem z nich:\
-  #ca[G]nikde jsem se nedozvě#ca[A]děl, jak se hlídají #ca[D]krávy,\
-  #ca[D]ptal jsem se starších a ptal jsem se všech,\
+  #c[G]nikde jsem se nedozvě#c[A]děl, jak se hlídají #c[D]krávy,\
+  #c[D]ptal jsem se starších a ptal jsem se všech,\
   každý na mě hleděl jako na pytel blech,\
-  #ca[G]každý se mě opatrně #ca[A]tázal na moje #ca[D]zdraví.
+  #c[G]každý se mě opatrně #c[A]tázal na moje #c[D]zdraví.
 ]
 
-#chorus[
-  Já chci mít čapku...
-]
+#chorus(ref: <hlidac-krav>)
 
 #verse[
-  #ca[D]Dnes už jsem starší a vím, co vím,\
+  #c[D]Dnes už jsem starší a vím, co vím,\
   mnohé věci nemůžu a mnohé smím,\
-  #ca[G]a když je mi velmi smut#ca[A]no, lehnu si do mokré #ca[D]trávy,\
-  #ca[D]s nohama křížem a s rukama za hlavou\
+  #c[G]a když je mi velmi smut#c[A]no, lehnu si do mokré #c[D]trávy,\
+  #c[D]s nohama křížem a s rukama za hlavou\
   koukám nahoru na oblohu modravou,\
-  #ca[G]kde se mezi mraky ho#ca[A]ní moje strakaté #ca[D]krávy.
+  #c[G]kde se mezi mraky ho#c[A]ní moje strakaté #c[D]krávy.
 ]
 
-#chorus[
-  Já chci mít čapku...
-]
+#chorus(ref: <hlidac-krav>)
 

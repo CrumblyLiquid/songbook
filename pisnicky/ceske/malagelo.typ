@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Malagelo],
@@ -7,12 +7,12 @@
     Malagelo je železité mediciální víno.
   ],
   url: "https://www.youtube.com/watch?v=bjFOMfClobA",
-  line_spacing: 0.5em,
-  font_size: 0.9em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 
-#solo[#rep(repeat: 3)[G C D]]
+#solo[#rep(3)[G C D]]
 
 #verse[
   Já #c[G]potkal jsem Tě na ulici, #c[C]byla jsi #c[D]jako #c[G]dělo#c[C D]\
@@ -48,7 +48,7 @@
 ]
 
 
-#solo[#rep(repeat: 4)[G C D]]
+#solo[#rep(4)[G C D]]
 
 #verse[
   Já potkal jsem Tě na ulici, byla jsi zase jako dělo\
@@ -62,14 +62,14 @@
 
 #bridge[
   Tak puč mi puč, Malagelo,\
-  #rep(repeat: 3)[puč mi puč, Malagelo]\
+  #rep(3)[puč mi puč, Malagelo]\
 ]
 
 #chorus[
   Mala, mala, mala, mala, mala, Malagelo,\
   mala a mala, mala, Malagelo,\
-  #rep(repeat: 2)[mala, mala, mala, Malagelo,]\
-  #rep(repeat: 2)[mala a mala, Malagelo,]\
+  #rep(2)[mala, mala, mala, Malagelo,]\
+  #rep(2)[mala a mala, Malagelo,]\
   mala, mala, mala, mala, Malagééééélóóó.
 ]
 

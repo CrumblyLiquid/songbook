@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Jaro dělá pokusy],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
-  font_size: 0.9em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.9em),
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dělání],
@@ -16,7 +16,7 @@
 
 #chorus[
   #c[C]Dělání, #c[D7]dělání #c[G]všechny smutky #c[C]zahání,\
-  #c[Ami]dělání, #c[D7]dělání je #c[G]lék.#c[G7][~]~\
+  #c[Ami]dělání, #c[D7]dělání je #c[G]lék.#c[G7]\
   #c[C]Dělání, #c[D7]dělání #c[G]to nám úsměv #c[C]zachrání,\
   #c[Ami]dělání, #c[D7]dělání je #c[G]lék.
 ]

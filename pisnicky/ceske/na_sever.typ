@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Na sever],
@@ -29,10 +26,10 @@
 ]
 
 #verse[
-  #ca[G]Procházím #ca[Emi]krajinou a #ca[D]lidi mě #ca[G]zvou,\
-  #ca[G]čím těžší #ca[Emi]víno, lehčí #ca[D]holky tu #ca[G]jsou,\
-  jedna #ca[G]z nich poví#ca[Emi]dá: dokud #ca[D]dávám tak #ca[G]ber,\
-  já ji #ca[G]jenom polí#ca[Emi]bil a #ca[D]šel na se#ca[G]ver.
+  #c[G]Procházím #c[Emi]krajinou a #c[D]lidi mě #c[G]zvou,\
+  #c[G]čím těžší #c[Emi]víno, lehčí #c[D]holky tu #c[G]jsou,\
+  jedna #c[G]z nich poví#c[Emi]dá: dokud #c[D]dávám tak #c[G]ber,\
+  já ji #c[G]jenom polí#c[Emi]bil a #c[D]šel na se#c[G]ver.
 ]
 
 #chorus[
@@ -40,10 +37,10 @@
 ]
 
 #verse[
-  #ca[G]Mám nohy #ca[Emi]bolavý, už #ca[D]nechtěj se #ca[G]hnout,\
-  #ca[G]tou temnou #ca[Emi]vodou nechám #ca[D]tělo svý #ca[G]plout,\
-  zakon#ca[G]čím s noble#ca[Emi]sou ze všech #ca[D]poslední #ca[G]den,\
-  kam mě #ca[G]vlny done#ca[Emi]sou, tam #ca[D]vsákne mě #ca[G]zem.
+  #c[G]Mám nohy #c[Emi]bolavý, už #c[D]nechtěj se #c[G]hnout,\
+  #c[G]tou temnou #c[Emi]vodou nechám #c[D]tělo svý #c[G]plout,\
+  zakon#c[G]čím s noble#c[Emi]sou ze všech #c[D]poslední #c[G]den,\
+  kam mě #c[G]vlny done#c[Emi]sou, tam #c[D]vsákne mě #c[G]zem.
 ]
 
 #chorus[
@@ -59,13 +56,13 @@
 ]
 
 #[
-  #transpose_state.update(t => t + 2)
+  #transpose_offset(2)[
 
   #chorus[
-    #rep(repeat: 4)[
+    #rep(4)[
       #main-chorus
     ]
   ]
 
-  #transpose_state.update(t => t - 2)
+  ]
 ]

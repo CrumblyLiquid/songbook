@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Proklínám],
@@ -19,16 +16,16 @@
 #chorus[
   Píšeš:\
   #c[C]Proklí#c[G]nám, #c[Ami]ty tvoje #c[F]ústa proklí#c[C]nám,\
-  tvoje #c[G]oči ledo#c[Ami]vý, #s[F]v srdci jen sníh,\
+  tvoje #c[G]oči ledo#c[Ami]vý, #c[F]v srdci jen sníh,\
   #c[C]sám a #c[G]sám, #c[Ami]ať nikdy #c[F]úsvit nespat#c[C]říš,\
   na ústa #c[G]mříž, oči oslep#c[Ami]nou, ať #c[F]do smrti seš #c[C]sám.
 ]
 
 #verse[
-  #ca[Ami]Tvoje oči #ca[F]jsou jak stín a #ca[Dmi]tvář den, když se #ca[C]stmí#ca[G]vá,\
-  #ca[Ami]stromy rostou #ca[F]čím dál výš a #ca[Dmi]pak je čeká #ca[G]pád,\
-  #ca[C]sám s hlavou #ca[Ami]skloněnou, všechny #ca[F]lásky budou #ca[C]zdá#ca[G]ní,\
-  #ca[Ami]potisící #ca[F]čtu tvůj dopis #ca[Dmi]na rozlouče#ca[G Gsus4 G]nou.
+  #c[Ami]Tvoje oči #c[F]jsou jak stín a #c[Dmi]tvář den, když se #c[C]stmí#c[G]vá,\
+  #c[Ami]stromy rostou #c[F]čím dál výš a #c[Dmi]pak je čeká #c[G]pád,\
+  #c[C]sám s hlavou #c[Ami]skloněnou, všechny #c[F]lásky budou #c[C]zdá#c[G]ní,\
+  #c[Ami]potisící #c[F]čtu tvůj dopis #c[Dmi]na rozlouče#c[G Gsus4 G]nou.
 ]
 
 #chorus[
@@ -42,9 +39,9 @@
 #chorus[
   Píšeš:\
   #c[C]Proklí#c[G]nám, #c[Ami]ty tvoje #c[F]ústa proklí#c[C]nám,\
-  tvoje #c[G]oči ledo#c[Ami]vý, #s[F]v srdci jen sníh,\
+  tvoje #c[G]oči ledo#c[Ami]vý, #c[F]v srdci jen sníh,\
   #c[C]sám a #c[G]sám, #c[Ami]ať nikdy #c[F]úsvit nespat#c[C]říš,\
-  na ústa #c[G]mříž, oči oslep#c[Ami]nou, #s[F]zůstaneš sám,\
+  na ústa #c[G]mříž, oči oslep#c[Ami]nou, #c[F]zůstaneš sám,\
   #c[C]sám a #c[G]sám, #c[Ami]ať nikdy #c[F]úsvit nespat#c[C]říš,\
   na ústa #c[G]mříž, oči oslep#c[Ami]nou, ať #c[F]do smrti seš #c[C]sám.
 ]

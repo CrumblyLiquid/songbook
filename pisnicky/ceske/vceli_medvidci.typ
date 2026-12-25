@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Včelí medvídci],
@@ -7,11 +7,11 @@
 
 
 #chorus[
-  #c[D]Tam kde v noci jasně svítí #c[A]světluš#c[D][ky,]~\
-  #c[D]tam kde za srdce tě berou #c[G]beruš#c[A][ky.]~\
-  #c[D]Tam kde vesele si žijou #c[A]čmelá#c[D][ci,]~\
-  #c[D]tam kde brouk si z brouka dělá #c[G]legra#c[A][ci.]~\
-  Tam nás #c[Emi]dneska večer možná čeka#c[A][jí,]~\
+  #c[D]Tam kde v noci jasně svítí #c[A]světluš#c[D][ky,]\
+  #c[D]tam kde za srdce tě berou #c[G]beruš#c[A][ky.]\
+  #c[D]Tam kde vesele si žijou #c[A]čmelá#c[D][ci,]\
+  #c[D]tam kde brouk si z brouka dělá #c[G]legra#c[A][ci.]\
+  Tam nás #c[Emi]dneska večer možná čeka#c[A][jí,]\
   pojďte #c[G]po špičkách a #c[A]pota#c[D]jí.
 ]
 

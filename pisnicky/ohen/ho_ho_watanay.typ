@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Ho Ho Watanay],
@@ -12,38 +12,30 @@
 ]
 
 #chorus[
-  #c[D]Ho ho Watanay, #c[C]ho ho #c[D]Watanay,\
+  #snip[#c[D]Ho ho Watanay], #c[C]ho ho #c[D]Watanay,\
   #c[D]ho ho #c[C]Watanay, Ki#c[G]okena, Ki#c[D]okena.
-]
+]<watanay>
 
 #verse[
-  #ca[D]Sladkou vůni nese ti #ca[C]noční motýl #ca[D]z perleti,\
-  #ca[D]vánek ho #ca[C]kolíbá, už #ca[G]usíná, už #ca[D]usíná.
+  #c[D]Sladkou vůni nese ti #c[C]noční motýl #c[D]z perleti,\
+  #c[D]vánek ho #c[C]kolíbá, už #c[G]usíná, už #c[D]usíná.
 ]
 
-#chorus[
-  Ho ho Watanay...
-]
+#chorus(ref: <watanay>)
 
 #verse[
-  #ca[D]V lukách to zavoní, #ca[C]rád jezdíš #ca[D]na koni,\
-  #ca[D]má barvu #ca[C]havraní, jak #ca[G]uhání, jak #ca[D]uhání.
+  #c[D]V lukách to zavoní, #c[C]rád jezdíš #c[D]na koni,\
+  #c[D]má barvu #c[C]havraní, jak #c[G]uhání, jak #c[D]uhání.
 ]
 
-#chorus[
-  Ho ho Watanay...
-]
+#chorus(ref: <watanay>)
 
 #verse[
-  #ca[D]V dlaních motýl usíná, #ca[C]hvězdička už #ca[D]zhasíná,\
-  #ca[D]vánek, co ji #ca[C]k tobě nes', až #ca[G]do léta ti #ca[D]odlétá.
+  #c[D]V dlaních motýl usíná, #c[C]hvězdička už #c[D]zhasíná,\
+  #c[D]vánek, co ji #c[C]k tobě nes', až #c[G]do léta ti #c[D]odlétá.
 ]
 
-#chorus[
-  Ho ho Watanay...
-]
+#chorus(ref: <watanay>)
 
-#chorus[
-  Ho ho Watanay...
-]
+#chorus(ref: <watanay>)
 

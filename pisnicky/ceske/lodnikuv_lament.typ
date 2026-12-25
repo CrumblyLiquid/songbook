@@ -1,25 +1,22 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Lodníkův lament],
   author: [Hop Trop],
-  line_spacing: 0.56em,
-  font_size: 0.83em,
+  line_spacing: (desktop: 0.56em),
+  font_size: (desktop: 0.83em),
   doc,
 )
 
 #verse[
   Já snad #c[G]hned, když jsem se #c[D]narodil, na #c[G]bludnej #c[D]kámen #c[G]šláp'\
   a #c[G]do školy moc #c[D]nechodil, i #c[Emi]tak je #c[D]ze mě #c[Emi]chlap.\
-  Velký #ca[G]dusno, který #ca[D]nad hlavou mi #ca[G]doma #ca[D]vise#ca[G]lo,\
-  drs#ca[G]nýmu chlapu #ca[D]nesvědčí, já #ca[Emi]ťuk' si #ca[D]na če#ca[Emi]lo.
+  Velký #c[G]dusno, který #c[D]nad hlavou mi #c[G]doma #c[D]vise#c[G]lo,\
+  drs#c[G]nýmu chlapu #c[D]nesvědčí, já #c[Emi]ťuk' si #c[D]na če#c[Emi]lo.
 ]
 
 #prechorus[
-  #c[Emi]Ho, #s[D]ho, #c[G]ho, #c[D]ho, #c[G]ho, #c[C]ho, #c[G]hou.
+  #c[Emi]Ho, #c[D]ho, #c[G]ho, #c[D]ho, #c[G]ho, #c[C]ho, #c[G]hou.
 ]
 
 #chorus[
@@ -30,10 +27,10 @@
 ]
 
 #verse[
-  Potom #ca[G]do knajpy jsem #ca[D]zašel a tam #ca[G]usly#ca[D]šel ten #ca[G]žvást,\
-  že #ca[G]na lodích je #ca[D]veselo a #ca[Emi]fasu#ca[D]jou tam #ca[Emi]chlast.\
-  A tak #ca[G]honem jsem se #ca[D]nalodil na #ca[G]starej #ca[D]vetchej #ca[G]křáp,\
-  kde #ca[G]kapitán byl #ca[D]kořala a #ca[Emi]řval na #ca[D]nás jak #ca[Emi]dráb.
+  Potom #c[G]do knajpy jsem #c[D]zašel a tam #c[G]usly#c[D]šel ten #c[G]žvást,\
+  že #c[G]na lodích je #c[D]veselo a #c[Emi]fasu#c[D]jou tam #c[Emi]chlast.\
+  A tak #c[G]honem jsem se #c[D]nalodil na #c[G]starej #c[D]vetchej #c[G]křáp,\
+  kde #c[G]kapitán byl #c[D]kořala a #c[Emi]řval na #c[D]nás jak #c[Emi]dráb.
 ]
 
 #prechorus[
@@ -45,10 +42,10 @@
 ]
 
 #verse[
-  Vlny #ca[G]s kocábkou si #ca[D]házely a #ca[G]každej #ca[D]dostal #ca[G]strach\
-  a my #ca[G]lodníci se #ca[D]vsázeli, kdo #ca[Emi]přeži#ca[D]je ten #ca[Emi]krach.\
-  Všechny #ca[G]krysy z lodi #ca[D]zmizely a #ca[G]v dálce #ca[D]maják #ca[G]zhas'\
-  a #ca[G]první byl hned #ca[D]kapitán, kdo #ca[Emi]měl kor#ca[D]kovej #ca[Emi]pás.
+  Vlny #c[G]s kocábkou si #c[D]házely a #c[G]každej #c[D]dostal #c[G]strach\
+  a my #c[G]lodníci se #c[D]vsázeli, kdo #c[Emi]přeži#c[D]je ten #c[Emi]krach.\
+  Všechny #c[G]krysy z lodi #c[D]zmizely a #c[G]v dálce #c[D]maják #c[G]zhas'\
+  a #c[G]první byl hned #c[D]kapitán, kdo #c[Emi]měl kor#c[D]kovej #c[Emi]pás.
 ]
 
 #prechorus[
@@ -60,10 +57,10 @@
 ]
 
 #verse[
-  Kolem #ca[G]zubama už #ca[D]cvakali žra#ca[G]loci #ca[D]hlado#ca[G]ví,\
-  moc #ca[G]nikomu se #ca[D]nechtělo do #ca[Emi]vody #ca[D]ledo#ca[Emi]vý.\
-  K ránu #ca[G]bouře trochu #ca[D]ustala, já #ca[G]mořskou #ca[D]nemoc #ca[G]měl,\
-  všem, co #ca[G]můžou chodit #ca[D]po souši, jsem #ca[Emi]tolik #ca[D]závi#ca[Emi]děl.
+  Kolem #c[G]zubama už #c[D]cvakali žra#c[G]loci #c[D]hlado#c[G]ví,\
+  moc #c[G]nikomu se #c[D]nechtělo do #c[Emi]vody #c[D]ledo#c[Emi]vý.\
+  K ránu #c[G]bouře trochu #c[D]ustala, já #c[G]mořskou #c[D]nemoc #c[G]měl,\
+  všem, co #c[G]můžou chodit #c[D]po souši, jsem #c[Emi]tolik #c[D]závi#c[Emi]děl.
 ]
 
 #prechorus[
@@ -75,10 +72,10 @@
 ]
 
 #verse[
-  Jako #ca[G]zázrakem jsme #ca[D]dojeli, byl #ca[G]každý #ca[D]živ a #ca[G]zdráv\
-  a #ca[G]všichni byli #ca[D]veselí, jen #ca[Emi]já jsem #ca[D]rukou #ca[Emi]máv'.\
-  Na loď #ca[G]nikdy víc už #ca[D]nevlezu, to #ca[G]nesmí #ca[D]nikdo #ca[G]chtít,\
-  teď #ca[G]lituju a #ca[D]vzpomínám, jak #ca[Emi]jen jsem #ca[D]se moh' #ca[Emi]mít.
+  Jako #c[G]zázrakem jsme #c[D]dojeli, byl #c[G]každý #c[D]živ a #c[G]zdráv\
+  a #c[G]všichni byli #c[D]veselí, jen #c[Emi]já jsem #c[D]rukou #c[Emi]máv'.\
+  Na loď #c[G]nikdy víc už #c[D]nevlezu, to #c[G]nesmí #c[D]nikdo #c[G]chtít,\
+  teď #c[G]lituju a #c[D]vzpomínám, jak #c[Emi]jen jsem #c[D]se moh' #c[Emi]mít.
 ]
 
 #prechorus[

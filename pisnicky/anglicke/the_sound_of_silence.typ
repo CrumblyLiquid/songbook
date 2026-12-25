@@ -1,10 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [The Sound of Silence],
   author: [Simon \& Garfunkel],
   capo: 6,
-  font_size: 0.98em,
+  font_size: (desktop: 0.98em),
   doc,
 )
 

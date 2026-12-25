@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [We Didn't Start the Fire],
@@ -21,11 +21,11 @@
 ]
 
 #chorus[
-  #c[G]We didn't start the #c[D]fire\
+  #snip[#c[G]We didn't start the #c[D]fire]\
   It was #c[Ami]always burning, since the #c[C]world's been turning\
   #c[G]We didn't start the #c[D]fire\
   No, we #c[Ami]didn't light it, but we #c[C]tried to fight it
-]
+]<we-didnt-start-the-fire>
 
 #verse[
   Joseph Stalin, Malenkov, Nasser and Prokofiev\
@@ -41,9 +41,7 @@
   Princess Grace, Peyton Place, Trouble in the Suez
 ]
 
-#chorus[
-  We didn't start the fire...
-]
+#chorus(ref: <we-didnt-start-the-fire>)
 
 #verse[
   Little Rock, Pasternak, Mickey Mantle, Kerouac\
@@ -52,7 +50,7 @@
   Starkweather homicide, children of thalidomide
 ]
 
-#colbreak()
+#for_variant((desktop: colbreak()))
 #v(2em)
 
 #verse[
@@ -62,9 +60,7 @@
   Chubby Checker, Psycho, Belgians in the Congo
 ]
 
-#chorus[
-  We didn't start the fire...
-]
+#chorus(ref: <we-didnt-start-the-fire>)
 
 #verse[
   Hemingway, Eichmann, "Stranger in a Strange Land"\
@@ -75,9 +71,7 @@
   JFK – blown away, what else do I have to say?
 ]
 
-#chorus[
-  We didn't start the fire...
-]
+#chorus(ref: <we-didnt-start-the-fire>)
 
 #verse[
   Birth control, Ho Chi Minh, Richard Nixon back again\
@@ -90,7 +84,7 @@
   Rock and roller, cola wars, I can't take it anymore
 ]
 
-#chorus[
+#chorus(ref: <we-didnt-start-the-fire>)[
   We didn't start the fire\
   It was always burning, since the world's been turning\
   We didn't start the fire\
@@ -98,7 +92,7 @@
   It will still burn on, and on, and on, and on, and on, and on, and on, and on
 ]
 
-#chorus[
-  #rep(repeat: 3)[We didn't start the fire...]
+#chorus(ref: <we-didnt-start-the-fire>)[
+  #rep(3)[We didn't start the fire...]
 ]
 

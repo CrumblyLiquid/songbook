@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Leaving On A Jet Plane],
@@ -16,13 +16,13 @@
 ]
 
 #chorus[
-  So kiss me and smile for me\
+  #snip[So kiss me and smile for me]\
   Tell me that you'll wait for me\
   Hold me like you'll never let me go\
   'Cause I'm leavin' on a jet plane\
   Don't know when I'll be back again\
   Oh babe, I hate to go
-]
+]<leaving-on-a-jetplane>
 
 #verse[
   There's so many times I've let you down\
@@ -33,9 +33,7 @@
   When I come back, I'll bring your wedding ring
 ]
 
-#chorus[
-  So kiss me and smile for me...
-]
+#chorus(ref: <leaving-on-a-jetplane>)
 
 #verse[
   Now the time has come to leave you\
@@ -46,7 +44,4 @@
   About the times, I won't have to say
 ]
 
-#chorus[
-  So kiss me and smile for me...
-]
-
+#chorus(ref: <leaving-on-a-jetplane>)

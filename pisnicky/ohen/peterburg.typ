@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Petěrburg],
@@ -7,7 +7,7 @@
 )
 
 #verse[
-  #c[Ami]Když se snáší noc na střechy Petěrburgu, #c[F]padá #c[E]na mě #c[Ami][žal,]~\
+  #c[Ami]Když se snáší noc na střechy Petěrburgu, #c[F]padá #c[E]na mě #c[Ami][žal,]\
   #c[Ami]zatoulaný pes nevzal si ani kůrku #c[F]chleba,\
   kterou #c[E]jsem mu #c[Ami]dal.
 ]

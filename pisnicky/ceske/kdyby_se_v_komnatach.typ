@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Kdyby se v komnatách],
@@ -24,10 +24,10 @@
 ]
 
 #verse[
-  #ca[G]Kde není muzika, #ca[Dmi]tam duše naříká \
-  #ca[C]Tam je neveselo, tam je #ca[G]truchlivo \
-  #ca[G]Chtěla bych dvůr pestrý, #ca[Dmi]kde znějí orchestry \
-  #ca[C]Kde není neveselo, žádné #ca[G]truchlivo
+  #c[G]Kde není muzika, #c[Dmi]tam duše naříká \
+  #c[C]Tam je neveselo, tam je #c[G]truchlivo \
+  #c[G]Chtěla bych dvůr pestrý, #c[Dmi]kde znějí orchestry \
+  #c[C]Kde není neveselo, žádné #c[G]truchlivo
 ]
 
 #chorus[

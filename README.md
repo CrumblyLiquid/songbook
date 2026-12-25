@@ -5,9 +5,16 @@ nyní přepsaná do Typstu :)
 
 ## Stažení
 
-#### [Aktuální zpěvník](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik.pdf)
+#### Pro tisk (A4)
 
-#### [Aktualní zpěvník (verze s více akordy)](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik-alt.pdf)
+- [Aktuální zpěvník](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik.pdf)
+- [Bez akordů](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik-bez-akordu.pdf)
+
+#### Pro mobil
+
+- [S akordy](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik-mobil.pdf)
+- [Se všemi akordy](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik-mobil-vsechny-akordy.pdf)
+- [Bez akordů](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik-mobil-bez-akordu.pdf)
 
 [![Download](./static/download.png)](https://github.com/CrumblyLiquid/songbook/releases/download/latest/zpevnik.pdf)
 
@@ -25,13 +32,15 @@ do lokálního jmenného prostoru (`@local` namespace).
 
 Balíček `crumblysong` lze jednoduše nainstalovat takto:
 ```bash
-git clone git@github.com:CrumblyLiquid/crumblysong.git ~/.local/share/typst/packages/local/crumblysong/0.1.0
+git clone git@github.com:CrumblyLiquid/crumblysong.git ~/.local/share/typst/packages/local/crumblysong/0.2.0
 ```
 
-Následně stačí jen spustit Typst kompilátor:
+Následně stačí spustit `./build.sh`, který zkompiluje všechny verze do složky `out/`.
+Jednu verzi lze vytvořit i přímo:
 ```bash
-typst compile main.typ zpevnik.pdf
+typst compile --input variant=mobile --input chords=all main.typ zpevnik.pdf
 ```
+(`variant`: `desktop`, `mobile`; `chords`: `primary_and_secondary`, `all`, `primary_only`, `disabled`)
 
 ## Další písničky
 

@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Sedí topič u piána],
@@ -14,7 +11,7 @@
   Sedí #c[C]topič u piána,\
   prelu#c[Emi]duje potají\
   a pod #c[G]prsty toho pána\
-  bílé #c[C]klapky #c[D9/F\#]černa#w[G]jí.
+  bílé #c[C]klapky #c[D9/F\#]černa#c[G]jí.
 ]<topic-prvni>
 
 #verse[

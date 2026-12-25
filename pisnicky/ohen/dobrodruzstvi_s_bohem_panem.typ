@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Dobrodružství s Bohem panem],
@@ -7,7 +7,6 @@
   doc,
 )
 
-#let chorus = chorus.with(numbered: true, numbering: "1")
 
 #verse[
   #c[Hmi]Je půlnoc nádherná #c[A]spí i lucerna,\
@@ -21,33 +20,33 @@
   #c[G]tíha podivná #c[F\#]doléhá.\
   #c[D]Hrál náramně, #c[A]známě neznámě,\
   #c[G]něha a #c[F\#]hudba až #c[Hmi]k pláči.
+]<dobrodruzstvi>
+
+#verse[
+  #c[Hmi]Pak náhle pomalu #c[A]skládá píšťalu,\
+  #c[G]krok a slušně se #c[F\#]uklání.\
+  #c[Hmi]Jsem rázem ztracená, #c[A]co to znamená\
+  #c[G]odháním #c[F\#]strach a on #c[Hmi]praví:
+]
+
+#chorus(ref: <dobrodruzstvi>)[
+  #c[D]Pan jméno mé, #c[A]mám už renomé,\
+  #c[G]Pan se jmenuju #c[F\#]a jsem Bůh\
+  #c[D]Pan Bůh všech stád #c[A]vás má, slečno, rád.\
+  #c[G]Jen Pan je #c[F\#]pro vás ten #c[Hmi]pravý.
 ]
 
 #verse[
-  #ca[Hmi]Pak náhle pomalu #ca[A]skládá píšťalu,\
-  #ca[G]krok a slušně se #ca[F\#]uklání.\
-  #ca[Hmi]Jsem rázem ztracená, #ca[A]co to znamená\
-  #ca[G]odháním #ca[F\#]strach a on #ca[Hmi]praví:
+  #c[Hmi]Ráno raníčko #c[A]ach má písničko,\
+  #c[G]Pan mi zmizel i #c[F\#]s píšťalou.\
+  #c[Hmi]Od Pana pro pána #c[A]o vše obrána\
+  #c[G]ospalou #c[F\#]najde mě #c[Hmi]máti.
 ]
 
-#chorus[
-  #ca[D]Pan jméno mé, #ca[A]mám už renomé,\
-  #ca[G]Pan se jmenuju #ca[F\#]a jsem Bůh\
-  #ca[D]Pan Bůh všech stád #ca[A]vás má, slečno, rád.\
-  #ca[G]Jen Pan je #ca[F\#]pro vás ten #ca[Hmi]pravý.
-]
-
-#verse[
-  #ca[Hmi]Ráno raníčko #ca[A]ach má písničko,\
-  #ca[G]Pan mi zmizel i #ca[F\#]s píšťalou.\
-  #ca[Hmi]Od Pana pro pána #ca[A]o vše obrána\
-  #ca[G]ospalou #ca[F\#]najde mě #ca[Hmi]máti.
-]
-
-#chorus[
-  #ca[D]Hrál a ve tmě #ca[A]krásně podved mě,\
-  #ca[G]kam jsem to dala #ca[F\#]oči kam?\
-  #ca[D]Pan pěkný Bůh, #ca[A]já teď nazdařbůh\
-  #ca[G]počítám #ca[F\#]dal a má #ca[Hmi]dáti.
+#chorus(ref: <dobrodruzstvi>)[
+  #c[D]Hrál a ve tmě #c[A]krásně podved mě,\
+  #c[G]kam jsem to dala #c[F\#]oči kam?\
+  #c[D]Pan pěkný Bůh, #c[A]já teď nazdařbůh\
+  #c[G]počítám #c[F\#]dal a má #c[Hmi]dáti.
 ]
 

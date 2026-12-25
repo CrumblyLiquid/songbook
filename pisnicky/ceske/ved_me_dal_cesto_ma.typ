@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Veď mě dál, cesto má],
@@ -26,10 +23,10 @@
 ]
 
 #verse[
-  #ca[G]Chodím dlouho, #ca[Emi]po všech cestách,\
-  #ca[D]všechny znám je, #ca[C]jen ta má mi #ca[G]zbývá.\
-  #ca[G]Je jak dívky, #ca[Emi]co jsem měl tak rád,\
-  #ca[D]plná žáru bývá, #ca[C]hned zas samý #ca[G]chlad.
+  #c[G]Chodím dlouho, #c[Emi]po všech cestách,\
+  #c[D]všechny znám je, #c[C]jen ta má mi #c[G]zbývá.\
+  #c[G]Je jak dívky, #c[Emi]co jsem měl tak rád,\
+  #c[D]plná žáru bývá, #c[C]hned zas samý #c[G]chlad.
 ]
 
 

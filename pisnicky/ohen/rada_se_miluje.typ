@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Ráda se miluje],
@@ -21,8 +21,8 @@
 ]
 
 #verse[
-  #ca[F]Psáno je v nebeské #ca[C]režii, #ca[F]a to hned na první #ca[C]strán#ca[E]ce,\
-  #ca[Ami]že naše duše nás #ca[G]přeži#ca[C]jí #ca[F]v jinačí #ca[Emi]tělesný #ca[Ami]schránce.
+  #c[F]Psáno je v nebeské #c[C]režii, #c[F]a to hned na první #c[C]strán#c[E]ce,\
+  #c[Ami]že naše duše nás #c[G]přeži#c[C]jí #c[F]v jinačí #c[Emi]tělesný #c[Ami]schránce.
 ]
 
 #chorus[
@@ -30,8 +30,8 @@
 ]
 
 #verse[
-  #ca[F]Úplně na konci #ca[C]paseky, #ca[F]tam, kde se ozvěna #ca[C]tříš#ca[E]tí,\
-  #ca[Ami]sedí šnek ve snacku #ca[G]pro šne#ca[C]ky - #ca[F]snad její #ca[Emi]podoba #ca[Ami]příští.
+  #c[F]Úplně na konci #c[C]paseky, #c[F]tam, kde se ozvěna #c[C]tříš#c[E]tí,\
+  #c[Ami]sedí šnek ve snacku #c[G]pro šne#c[C]ky - #c[F]snad její #c[Emi]podoba #c[Ami]příští.
 ]
 
 #chorus[

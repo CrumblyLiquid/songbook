@@ -1,11 +1,11 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Mám doma kočku],
   author: [Pokáč],
   capo: 1,
-  line_spacing: 0.5em,
-  font_size: 0.9em,
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 

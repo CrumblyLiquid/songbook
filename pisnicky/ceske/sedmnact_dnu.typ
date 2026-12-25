@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Sedmnáct dnů],
@@ -26,12 +23,12 @@
 ]
 
 #verse[
-  #ca[Emi]Jezdci jsou #ca[Ami]blíž, pustinou jenom dupot #ca[Emi]koní zní,\
-  ubal si cigaretu #ca[H7]poslední,\
-  než zazní obávanej #ca[Emi Ami Emi]hlas.\
-  #ca[Emi]Hands up old #ca[Ami]boy, bouchačku uchop rukou #ca[Emi]za hlaveň,\
-  ať šerif ví, ze máš furt #ca[H7]úroveň,\
-  že v očích ještě ocel #ca[Emi Ami Emi]máš.
+  #c[Emi]Jezdci jsou #c[Ami]blíž, pustinou jenom dupot #c[Emi]koní zní,\
+  ubal si cigaretu #c[H7]poslední,\
+  než zazní obávanej #c[Emi Ami Emi]hlas.\
+  #c[Emi]Hands up old #c[Ami]boy, bouchačku uchop rukou #c[Emi]za hlaveň,\
+  ať šerif ví, ze máš furt #c[H7]úroveň,\
+  že v očích ještě ocel #c[Emi Ami Emi]máš.
 ]
 
 #chorus[

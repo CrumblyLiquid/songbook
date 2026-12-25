@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Mraky],
@@ -22,10 +19,10 @@
 ]
 
 #verse[
-  #ca[E]Fotr přišel do města, do fabri#ca[G]ky\
-  #ca[E]Kde motal dráty, vrtal díry, tahal hřebí#ca[G]ky\
-  #ca[E]Po šichtě na pivo, v neděli na fotbal\
-  #ca[H7]Nekonečně blbej televizní seriál
+  #c[E]Fotr přišel do města, do fabri#c[G]ky\
+  #c[E]Kde motal dráty, vrtal díry, tahal hřebí#c[G]ky\
+  #c[E]Po šichtě na pivo, v neděli na fotbal\
+  #c[H7]Nekonečně blbej televizní seriál
 ]
 
 #chorus[
@@ -33,10 +30,10 @@
 ]
 
 #verse[
-  #ca[E]Já sedím v teple na prdeli ve svý kancelá#ca[G]ři\
-  #ca[E]Moje práce informace, data v kalendá#ca[G]ři\
-  #ca[E]Já vyštudoval všechny školy s dobrým prospěchem\
-  #ca[H7]A stejně nevím, co tu dělám a kdo vlastně jsem
+  #c[E]Já sedím v teple na prdeli ve svý kancelá#c[G]ři\
+  #c[E]Moje práce informace, data v kalendá#c[G]ři\
+  #c[E]Já vyštudoval všechny školy s dobrým prospěchem\
+  #c[H7]A stejně nevím, co tu dělám a kdo vlastně jsem
 ]
 
 #chorus[
@@ -44,10 +41,10 @@
 ]
 
 #verse[
-  #ca[E]Nechci bejt jako ve větru #ca[G]strom\
-  #ca[E]Kterej se skácí, když udeří #ca[G]hrom\
-  #ca[E]I kdyby po mně tady zbyl jenom prach\
-  #ca[H7]Ať jsem aspoň písek v přesýpacích hodinách
+  #c[E]Nechci bejt jako ve větru #c[G]strom\
+  #c[E]Kterej se skácí, když udeří #c[G]hrom\
+  #c[E]I kdyby po mně tady zbyl jenom prach\
+  #c[H7]Ať jsem aspoň písek v přesýpacích hodinách
 ]
 
 #chorus[

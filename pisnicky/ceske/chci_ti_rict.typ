@@ -1,13 +1,10 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Chci ti říct],
   author: [Mig 21],
-  font_size: 0.89em,
-  line_spacing: 0.5em,
+  font_size: (desktop: 0.89em),
+  line_spacing: (desktop: 0.5em),
   doc,
 )
 
@@ -23,8 +20,8 @@
 ]
 
 #prechorus[
-  Chystá #c[Dmi]se prej #c[Dsus2]konec #s[Cadd9]světa, #s[C]tramta#c[Gmi]dá\
-  #c[Dmi]mě jen #c[Dsus2]jedna #s[Cadd9]věta #s[C]napa#c[B7]dá (pojď s tim ven!)
+  Chystá #c[Dmi]se prej #c[Dsus2]konec #c[Cadd9]světa, #c[C]tramta#c[Gmi]dá\
+  #c[Dmi]mě jen #c[Dsus2]jedna #c[Cadd9]věta #c[C]napa#c[B7]dá (pojď s tim ven!)
 ]
 
 #chorus[
@@ -50,7 +47,7 @@
 ]
 
 #solo[
-  #rep(repeat: 4)[F C Gmi]
+  #rep(4)[F C Gmi]
 ]
 
 #bridge[
@@ -66,6 +63,6 @@
 ]
 
 #solo[
-  #rep(repeat: 4)[F C Gmi]\
+  #rep(4)[F C Gmi]\
   F
 ]

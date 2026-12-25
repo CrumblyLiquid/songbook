@@ -1,7 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
-
-#import "/style.typ": style;
-#show: style
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Draci od Blpské skály (2026)],
@@ -29,14 +26,14 @@
 ]
 
 #verse[
-  #ca[G]Silák Ondra #ca[Hmi]svalstvem svým #ca[C]lotry poko#ca[G]ří,\
-  #ca[C]pod plameny #ca[G]Tesá#ca[Emi]ka jim #ca[A7]zadky uho#ca[D7]ří.\
-  #ca[G]Obratná je #ca[Hmi]Kačka zas jak #ca[C]její Buři#ca[G]na,\
-  když #ca[C]spolu brázdí #ca[G]obla#ca[Emi]ka, #ca[A7]bitva začí#ca[D7]ná.\
-  #ca[G]Oliver svým #ca[Hmi]důvtipem #ca[C]lovce převe#ca[G]ze,\
-  #ca[C]Flákota je #ca[G]na zá#ca[Emi]dech od#ca[A7]nese v žele#ca[D7]ze.\
-  #ca[G]Domča se na #ca[Hmi]Plivounovi #ca[C]větrem prohá#ca[G]ní,\
-  #ca[C]a nakonec #ca[G]s Krkou#ca[Emi]nem ce#ca[A7]lý den #ca[D7]zachrá#ca[G]ní.
+  #c[G]Silák Ondra #c[Hmi]svalstvem svým #c[C]lotry poko#c[G]ří,\
+  #c[C]pod plameny #c[G]Tesá#c[Emi]ka jim #c[A7]zadky uho#c[D7]ří.\
+  #c[G]Obratná je #c[Hmi]Kačka zas jak #c[C]její Buři#c[G]na,\
+  když #c[C]spolu brázdí #c[G]obla#c[Emi]ka, #c[A7]bitva začí#c[D7]ná.\
+  #c[G]Oliver svým #c[Hmi]důvtipem #c[C]lovce převe#c[G]ze,\
+  #c[C]Flákota je #c[G]na zá#c[Emi]dech od#c[A7]nese v žele#c[D7]ze.\
+  #c[G]Domča se na #c[Hmi]Plivounovi #c[C]větrem prohá#c[G]ní,\
+  #c[C]a nakonec #c[G]s Krkou#c[Emi]nem ce#c[A7]lý den #c[D7]zachrá#c[G]ní.
 ]
 
 #chorus[

@@ -1,4 +1,4 @@
-#import "@local/crumblysong:0.1.0": *;
+#import "/common.typ": *
 
 #show: doc => song(
   title: [Voda, voděnka],
@@ -8,7 +8,7 @@
 
 #verse[
   #c[C]Voda, #c[G]voděn#c[Ami]ka
-  #s[F]hladí #c[C]obláz#c[G]ky.\
+  #c[F]hladí #c[C]obláz#c[G]ky.\
   #rep[
     #c[C]Takové je #c[C7]pohlazení,
     #c[F]takové je pohlazení
@@ -27,7 +27,7 @@
 
 #verse[
   #c[D]Když se #c[A]dvě srd#c[Hmi]ce
-  #s[G]šťastně #c[D]potka#c[A]jí,\
+  #c[G]šťastně #c[D]potka#c[A]jí,\
   #rep[
     #c[D]na voděnce #c[D7]chladné ledy,
     #c[G]na voděnce chladné ledy
