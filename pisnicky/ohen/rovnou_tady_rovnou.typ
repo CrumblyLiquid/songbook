@@ -14,11 +14,11 @@
 ]
 
 #chorus[
-  Rovnou, jó, tady rovnou,\
+  #snip[Rovnou, jó, tady rovnou],\
   rovnou, jó, tady rovnou,\
   prostě těpic a nehledej mě víc,\
   to ti říkám rovnou.
-]
+]<rovnou-tady-rovnou-chorus>
 
 #verse[
   Z Kentucky do Tennesee\
@@ -27,7 +27,5 @@
   to ti říkám rovnou.
 ]
 
-#chorus[
-  Rovnou, jó, tady rovnou...
-]
+#chorus(ref: <rovnou-tady-rovnou-chorus>)
 

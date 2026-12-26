@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Delfíni],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=VN6Qsq-F9c4",
   doc,
 )
 

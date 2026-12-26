@@ -13,9 +13,9 @@
   mobile: (
     width: 9cm,
     height: 16cm,
-    margin: (x: 0.3cm, top: 0.4cm, bottom: 0.9cm),
+    margin: (x: 0cm, top: 0.4cm, bottom: 0.9cm),
     continuation_space: 0.25cm,
-    font_size: 11pt,
-    line_spacing: 0.65em,
+    font_size: 10pt,
+    line_spacing: 0.5em,
   ),
 ))

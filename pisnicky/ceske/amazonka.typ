@@ -3,28 +3,26 @@
 #show: doc => song(
   title: [Amazonka],
   author: [Hop Trop],
+  url: "https://www.youtube.com/watch?v=plgFQPmf-DU",
   capo: 2,
+  columns: (desktop: 2),
   doc,
 )
 
 #solo[G C/G G]
 
-#grid(
-  columns: for_variant((desktop: 2, mobile: 1)),
-  column-gutter: 3em,
-  verse[
-    Byly krásný naše #c[G]plány,#c[Gsus4 G]\
-    byla jsi můj celej #c[Hmi7 Bmi7 Ami7]svět,\
-    čas je vzal a nechal #c[G]rány,#c[Gsus4]\
-    #c[Ami7]starší jsme jen o pár #c[D]let.#c[Dsus4 D]
-  ],
-  verse[
-    #c[]Tenkrát byly děti malý,\
-    #c[]ale život utíká,\
-    #c[]už na "táto" slyší jinej,\
-    #c[]i když si tak neříká.
-  ],
-)
+#verse[
+  Byly krásný naše #c[G]plány,#c[Gsus4 G]\
+  byla jsi můj celej #c[Hmi7 Bmi7 Ami7]svět,\
+  čas je vzal a nechal #c[G]rány,#c[Gsus4]\
+  #c[Ami7]starší jsme jen o pár #c[D]let.#c[Dsus4 D]
+]
+#verse[
+  Tenkrát byly děti malý,\
+  ale život utíká,\
+  už na "táto" slyší jinej,\
+  i když si tak neříká.
+]
 
 #chorus[
   Nebe modrý zrcad#c[G]lí se\
@@ -33,23 +31,19 @@
   #c[Ami7]tvoje oči džíno#c[D]vý.#c[Dsus4 D]
 ]
 
-#grid(
-  columns: for_variant((desktop: 2, mobile: 1)),
-  column-gutter: 3em,
-  verse[
-    Kluci tenkrát, co tě znali,\
-    všude, kde jsem s tebou byl,\
-    "Amazonka" říkávali,\
-    a já hrdě přisvědčil.
-  ],
+#verse[
+  Kluci tenkrát, co tě znali,\
+  všude, kde jsem s tebou byl,\
+  "Amazonka" říkávali,\
+  a já hrdě přisvědčil.
+]
 
-  verse[
-    Tvoje strachy, že ti mládí\
-    pod rukama utíká\
-    vedly k tomu, že ti nikdo\
-    "Amazonka" neříká.
-  ],
-)
+#verse[
+  Tvoje strachy, že ti mládí\
+  pod rukama utíká\
+  vedly k tomu, že ti nikdo\
+  "Amazonka" neříká.
+]
 
 #verse[
   Zlatý kráse cingrlátek,\

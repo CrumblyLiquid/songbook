@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Proužek],
   author: [Jan a František Nedvědi],
+  url: "https://www.youtube.com/watch?v=Ym7ILOJYa2w",
   doc,
 )
 
@@ -14,11 +15,11 @@
 ]
 
 #chorus[
-  #c[E]Někdo škrtne sirkou, někdo #c[A]zpí#c[E]vá,\
+  #snip[#c[E]Někdo škrtne sirkou], někdo #c[A]zpí#c[E]vá,\
   #c[A]někdo ještě zkouší #c[E]spát,\
   u #c[E]potoka #c[H7]do vody se #c[A]dí#c[E]vá\
   #c[A]jedna holka, #c[H7]co mám #c[E]rád.
-]
+]<prouzek-chorus>
 
 #verse[
   Vlasy sváže do uzlu a kouká,\
@@ -27,9 +28,7 @@
   co na svou krásu nevěří.
 ]
 
-#chorus[
-  Někdo škrtne sirkou...
-]
+#chorus(ref: <prouzek-chorus>)
 
 #solo[
   E H7 A E A H7 E H7 A E A H7 E

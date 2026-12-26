@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Hallelujah],
   author: [Leonard Cohen],
+  url: "https://www.youtube.com/watch?v=ttEMYvpoR-k",
   line_spacing: (desktop: 0.5em),
   doc,
 )

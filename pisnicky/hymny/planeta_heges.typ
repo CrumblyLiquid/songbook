@@ -14,10 +14,10 @@
 
 #chorus[
   #rep[
-    #c[A]Planeta Hegéééš, #c[G]planeta #c[A]Hegéééš,\
+    #snip[#c[A]Planeta Hegéééš], #c[G]planeta #c[A]Hegéééš,\
     #c[A]planeta Hegéééš, #c[D]planeta #c[E]Hegéééš.
   ]
-]
+]<planeta-heges>
 
 #verse[
   Na čele nápis JELITO, rychle se to šíří,\
@@ -26,7 +26,4 @@
   pak do sebe natlačí i psí konzervu celou.
 ]
 
-#chorus[
-  Planeta Hegéééš, ...
-]
-
+#chorus(ref: <planeta-heges>)

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Půlnoční],
   author: [Václav Neckář],
+  url: "https://www.youtube.com/watch?v=45mbYID0ec4",
   doc,
 )
 
@@ -15,7 +16,7 @@
 
 #bridge[
   Hale#c[D]luja, Hale#c[Hmi]lu-u-u-u-u-#c[G]ja
-]
+]<pulnocni-bridge>
 
 #verse[
   #c[D]Ježíš na kříži ztrápený, občas se usmě#c[G A]je.\
@@ -24,25 +25,21 @@
 
 #bridge[
   #rep[Haleluja, Halelu-u-u-u-u-ja]
-]
+]<pulnocni-bridge-2>
 
 #chorus[
   Beránku #c[D A]náš na nebe#c[Hmi G]sích\
   Stůj při #c[D A]nás, až přijde #c[C2]tma
 ]
 
-#bridge[
-  Haleluja, Halelu-u-u-u-u-ja
-]
+#bridge(ref: <pulnocni-bridge>)
 
 #verse[
   #c[D]Stojím v prázdném kostele, hvězdy nade #c[G A]mnou.\
   #c[D]Z kříže zbyl jenom stín, ale přesto sly#c[G A]ším.
 ]
 
-#bridge[
-  #rep[Haleluja, Halelu-u-u-u-u-ja]
-]
+#bridge(ref: <pulnocni-bridge-2>)
 
 #chorus[
   Beránku #c[D A]náš na nebe#c[Hmi G]sích,\

@@ -3,17 +3,18 @@
 #show: doc => song(
   title: [Sáro],
   author: [Traband],
+  url: "https://www.youtube.com/watch?v=rrtThz7taFA",
   line_spacing: (desktop: 0.6em),
   font_size: (desktop: 0.98em),
   doc,
 )
 
 #chorus[
-  #c[Ami]Sáro, #c[Emi]Sáro, #c[F]v noci se mi #c[C]zdálo,\
+  #snip[#c[Ami]Sáro, #c[Emi]Sáro], #c[F]v noci se mi #c[C]zdálo,\
   že #c[F]tři andělé #c[C]Boží k nám #c[F]přišli na o#c[G]běd\
   #c[Ami]Sáro, #c[Emi]Sáro, jak #c[F]moc a nebo #c[C]málo\
   mi #c[F]chybí, abych #c[C]tvojí duši #c[F]mohl #c[G]rozumět?
-]
+]<saro-chorus>
 
 #verse[
   #c[Ami]Sbor kajícných #c[Emi]mnichů #c[F]jde krajinou #c[C]v tichu\
@@ -22,9 +23,7 @@
   Však #c[F]zbraně stále #c[C]burácí a #c[F]bitva zuří #c[G]v nich
 ]
 
-#chorus[
-  Sáro, Sáro, ...
-]
+#chorus(ref: <saro-chorus>)
 
 #verse[
   #c[Ami] Vévoda #c[Emi]v zámku #c[F]čeká na bal#c[C]kóně\
@@ -33,9 +32,7 @@
   Tak #c[F]snadno pohřbít #c[C]může sto #c[F]urozených #c[G]hlav
 ]
 
-#chorus[
-  Sáro, Sáro, ...
-]
+#chorus(ref: <saro-chorus>)
 
 #verse[
   #c[Ami] Královnin #c[Emi]šašek #c[F]s pusou od po#c[C]videl\
@@ -44,9 +41,7 @@
   už #c[F]objevili #c[C]jistě proti #c[F]povinnosti #c[G]lék
 ]
 
-#chorus[
-  Sáro, Sáro, ...
-]
+#chorus(ref: <saro-chorus>)
 
 #verse[
   #c[Ami]Páv pod tvým #c[Emi]oknem #c[F]zpívá, sotva #c[C]procit'\

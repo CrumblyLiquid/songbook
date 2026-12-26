@@ -17,11 +17,11 @@
 ]
 
 #chorus[
-  #c[G7]Kdyby se v #c[C]komnatách běhoun jak #c[Hmi]hrom natáh \
+  #snip[#c[G7]Kdyby se v #c[C]komnatách] běhoun jak #c[Hmi]hrom natáh \
   A na něm #c[Ami]akrobati #c[D]začali #c[G]kejklovati \
   #c[G7]Kdyby nám #c[C]v paláci pištěli #c[Hmi]dudáci \
   To by se #c[Ami]krásně žilo, #c[D]to by byl #c[G]ráj
-]
+]<kdyby-se-v-komnatach-chorus>
 
 #verse[
   #c[G]Kde není muzika, #c[Dmi]tam duše naříká \
@@ -30,8 +30,6 @@
   #c[C]Kde není neveselo, žádné #c[G]truchlivo
 ]
 
-#chorus[
-  Kdyby se v komnatách...
-]
+#chorus(ref: <kdyby-se-v-komnatach-chorus>)
 
 

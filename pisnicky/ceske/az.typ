@@ -24,13 +24,13 @@
 ]
 
 #chorus[
-  #c[Emi]Zatím mi nikdo nevě#c[Ami]ří\
+  #snip[#c[Emi]Zatím mi nikdo nevě#c[Ami]ří]\
   mý vzdušný zámky u dve#c[F]ří.\
   Jen ty jsi na oko #c[C]smutná.\
   #c[Emi]A co mám dělat, když jsme tři? #c[Ami]\
   Ty jsi ta, co s láskou neše#c[F]tří.\
   Ty jsi ta na oko #c[C]smutná. #c[G]
-]
+]<az-chorus>
 
 #verse[
   Láhev vína dohasíná a ty jsi zas tak jiná.\
@@ -39,9 +39,7 @@
   slzy v hrách.
 ]
 
-#chorus[
-  Zatím mi nikdo nevěří...
-]
+#chorus(ref: <az-chorus>)
 
 #verse[
   Jsme dva různý světy, dvě míjející se planety,\
@@ -50,7 +48,5 @@
   plyšový seladón.
 ]
 
-#chorus[
-  Zatím mi nikdo nevěří...
-]
+#chorus(ref: <az-chorus>)
 

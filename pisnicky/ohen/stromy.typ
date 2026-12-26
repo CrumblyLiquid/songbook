@@ -3,18 +3,17 @@
 #show: doc => song(
   title: [Stromy],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=Txliy8f9sEY",
   doc,
 )
 
 #chorus[
-  #c[C]Na stejné zemi co my\
+  #snip[#c[C]Na stejné zemi co my]\
   #c[C]bydlí tu s námi stro#c[G]my,\
   #c[G]mlčí a hledí si #c[C]své#c[F]ho\
   #c[C]listíčka #c[G]zelené#c[C]ho.
-]
-#chorus[
-  Na stejné zemi co my...
-]
+]<stromy-chorus>
+#chorus(ref: <stromy-chorus>)
 #verse[
   Topoly, topoly, topůlky,\
   zatím jste vyrostli do půlky,\
@@ -27,16 +26,12 @@
   kterými jednoho rána\
   já budu kráčeti vdaná.
 ]
-#chorus[
-  Na stejné zemi co my...
-]
+#chorus(ref: <stromy-chorus>)
 #verse[
   Stojím tu s otázkou nevinnou,\
   jestli bych nechtěl být dřevinou.\
   Na sobě mít šaty z kůry,\
   dívat se na všechno shůry.
 ]
-#chorus[
-  Na stejné zemi co my...
-]
+#chorus(ref: <stromy-chorus>)
 

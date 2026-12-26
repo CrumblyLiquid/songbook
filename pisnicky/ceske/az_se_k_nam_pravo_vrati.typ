@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Až se k nám právo vrátí],
   author: [Spirituál kvintet],
+  url: "https://www.youtube.com/watch?v=PGcWmg0nw4M",
   line_spacing: (desktop: 0.55em),
   doc,
 )
@@ -15,11 +16,11 @@
 ]
 
 #chorus[
-  #c[Dmi]Já čekám dál, #c[Dmi]já #c[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
+  #snip[#c[Dmi]Já čekám dál], #c[Dmi]já #c[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
   _#c[A7]až se k nám právo #c[Dmi]vrátí, #c[A]vrátí._\
   #c[Dmi]Já čekám dál, #c[Dmi]já #c[C]čekám #c[F]dál, #c[B]já čekám #c[A]dál,\
   _#c[A7]až se k nám právo #c[Dmi]vrátí._
-]
+]<az-se-k-nam-pravo-vrati-chorus>
 
 #verse[
   Kam chci, tam půjdu, a co chci, budu číst,\
@@ -36,9 +37,7 @@
   A proto zpívám...
 ]
 
-#chorus[
-  Já čekám dál...
-]
+#chorus(ref: <az-se-k-nam-pravo-vrati-chorus>)
 
 #verse[
   Chci klidně chodit spát a beze strachu vstávat,\
@@ -53,6 +52,4 @@
   _až se k nám právo vrátí._\
   A proto zpívám...
 ]
-#chorus[
-  Já čekám dál...
-]
+#chorus(ref: <az-se-k-nam-pravo-vrati-chorus>)

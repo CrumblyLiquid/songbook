@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Chci zas v tobě spát],
   author: [Lucie],
+  url: "https://www.youtube.com/watch?v=08DlOhdKvwY",
   capo: 1,
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.90em),
@@ -24,7 +25,7 @@
 
 
 #chorus[
-  #c[Dmi]Jestli se vážně hodíš, #c[B]nevím nejdu spát,
+  #snip[#c[Dmi]Jestli se vážně hodíš, #c[B]nevím nejdu spát],
   #c[C]na kolej kluky vodíš a #c[B]ráno se chceš brát.\
   #c[Dmi]Jestli se ke mně hodíš, #c[B]snad jdu k tobě spát,
   #c[C]s láskou se vůní brodíme,\
@@ -34,7 +35,7 @@
   #c[Gmi]kousnu hloub a zlíbám tě celou.\
   #c[B]Merci, ó merci, tak opustit zoufalců #c[C]ráj,
   chci zas v tobě #c[Dmi]spát.
-]
+]<chci-zas-v-tobe-spat-chorus>
 
 
 #solo[
@@ -50,9 +51,7 @@
   tvý oči v hlavě vídám, je to všechno jedna velká síla.
 ]
 
-#chorus[
-  Jestli se vážně hodíš, nevím nejdu spát...
-]
+#chorus(ref: <chci-zas-v-tobe-spat-chorus>)
 
 
 #solo[

@@ -3,10 +3,10 @@
 #show: doc => song(
   title: [Pochod marodů],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=1_3DDRUIDNg",
+  font_size: (desktop: 0.95em),
   doc,
 )
-
-#set par(leading: 0.5em)
 
 #verse[
   Kra#c[Dmi]bička cigaret a #c[F]do kafe #c[C]rum, #c[B]rum, #c[Dmi]rum,\
@@ -27,7 +27,7 @@
   #c[Gmi]paraden#c[Dmi]tóza, no #c[A]to je pa#c[Dmi]ráda!\
   Jsme #c[Gmi]slabí na tě#c[Dmi]le, ale #c[C]silní na du#c[F]chu,\
   #c[Gmi]žijem vese#c[Dmi]le, #c[A]juchuchuchu#c[Dmi]chu!
-]
+]<pochod-marodu>
 #verse[
   Už kolem nás chodí pepka mrtvice, -ce, -ce,\
   tak pozor, marodi, je zlá velice, -ce, -ce,\
@@ -40,7 +40,7 @@
   budou nám řezati ty naše vnitřnosti\
   a přitom zpívati ze samé radosti, -sti, -sti.
 ]
-#chorus[
+#chorus(ref: <pochod-marodu>)[
   Zpívati: cirhóza, trombóza, dávivý kašel,\
   tuberkulóza, hele, já jsem to našel!\
   Neuróza, skleróza, křivičná záda,\

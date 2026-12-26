@@ -12,12 +12,12 @@
 #verse[
   Medvědi nevědí, že tůristi nemaj zbraně,\
   až jednou procitnou, počíhají si někde na ně.
-]
+]<medvedi-nevedi-verse>
 
 #verse[
   Výpravě v doubravě malý grizzly ukáže se,\
   tůristé zajisté rozutíkají se po lese.
-]
+]<medvedi-nevedi-verse-2>
 
 #chorus[
   Na pěšině zbydou po nich tranzistoráky\
@@ -26,10 +26,7 @@
   za ty si koupí  maliny, med, a slané buráky.
 ]
 
-#verse[
-  Medvědi nevědí, že tůristi nemaj zbraně,\
-  až jednou procitnou, počíhají si někde na ně.
-]
+#verse(ref: <medvedi-nevedi-verse>)
 
 #verse[
   Výpravě v doubravě malý grizly ukáže se,\
@@ -40,15 +37,9 @@
   _(sólo kazoo)_
 ]
 
-#verse[
-  Medvědi nevědí, že tůristi nemaj zbraně,\
-  až jednou procitnou, počíhají si někde na ně.
-]
+#verse(ref: <medvedi-nevedi-verse>)
 
-#verse[
-  Výpravě v doubravě malý grizzly ukáže se,\
-  tůristé zajisté rozutíkají se po lese.
-]
+#verse(ref: <medvedi-nevedi-verse-2>)
 
 #chorus[
   Na pěšině zbydou po nich tranzistoráky\

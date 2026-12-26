@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [All My Loving],
   author: [The Beatles],
+  url: "https://www.youtube.com/watch?v=TSpiwK5fig0",
   doc,
 )
 
@@ -13,7 +14,7 @@
   And then #c[F\#mi]while I'm #c[H7]away\
   I'll write #c[E]home every #c[C\#mi]day\
   And I'll #c[A]send all my #c[H]lovin' to #c[E]you
-]
+]<all-my-loving-verse>
 
 #verse[
   I'll pretend that I'm kissing\
@@ -29,14 +30,7 @@
   All my #c[C\#mi]lovin' (Ooh), \ch{Caug}darlin', I'll be #c[E]true
 ]<all-my-loving>
 
-#verse[
-  Close your eyes and I'll kiss you\
-  Tomorrow, I'll miss you\
-  Remember I'll always be true\
-  And then while I'm away\
-  I'll write home every day\
-  And I'll send all my lovin' to you
-]
+#verse(ref: <all-my-loving-verse>)
 
 #chorus(ref: <all-my-loving>)
 

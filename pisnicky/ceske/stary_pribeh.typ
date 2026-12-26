@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Starý příběh],
   author: [Spirituál kvintet],
+  url: "https://www.youtube.com/watch?v=pj1yG50FrrY",
   doc,
 )
 

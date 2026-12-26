@@ -31,10 +31,10 @@
 ]
 
 #chorus[
-  #c[C\#mi]Su#c[D\#mi]chá #c[A]hlína #c[G\#mi]ta#c[F\#mi]dy\
+  #snip[#c[C\#mi]Su#c[D\#mi]chá #c[A]hlína #c[G\#mi]ta#c[F\#mi]dy]\
   #c[C\#mi]Bez #c[D\#mi]kví#c[A]tí, bez #c[G\#mi]vo#c[F\#mi]dy\
   #c[G\#mi]Já na ní #c[F\#mi]poklekám, #c[G\#mi]vzpomínkou poc#c[H]ta se vzdává
-]
+]<slunecny-hrob-chorus>
 
 #verse[
   Loučím se a něco však tam zůstalo\
@@ -42,9 +42,7 @@
   a já teď vím, věrný zůstanu
 ]
 
-#chorus[
-  Suchá hlína tady...
-]
+#chorus(ref: <slunecny-hrob-chorus>)
 
 #verse[
   Loučím se a něco však tam zůstalo\

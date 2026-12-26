@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Co jsem měl dnes k obědu],
   author: [Jiří Suchý, Jiří Šlitr],
+  url: "https://www.youtube.com/watch?v=Wr1r_BRAStM",
   doc,
 )
 

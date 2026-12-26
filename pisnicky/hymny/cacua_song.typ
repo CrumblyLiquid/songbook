@@ -2,27 +2,24 @@
 
 #show: doc => song(
   title: [ČaČua song (2011)],
+  columns: (desktop: 2),
+  gutter: (desktop: -1em),
   doc,
 )
 
-#grid(
-  columns: for_variant((desktop: 2, mobile: 1)),
-  row-gutter: 2em,
-  verse[
-    #c[G]Ráno vstanu, hledám #c[Emi]kalhoty,\
-    v tom zase #c[C]vedoucí počítá #c[D]do pěti,\
-    a tak se #c[G]vyhrabu ze svojí #c[Emi]postele,\
-    to nám ten #c[C]nový den začíná #c[D]vesele.
-  ],
-  chorus[
-    #c[D]Je tady #c[G]fajn, #c[A]fajn,\
-    #c[C]vždyť nejsem tu #c[G]sám,\
-    #c[D]ČaČuu #c[G]znám, #c[A]znám,\
-    #c[C]plno přátel tu #c[G]mám.
-  ],
-)
+#verse[
+  #c[G]Ráno vstanu, hledám #c[Emi]kalhoty,\
+  v tom zase #c[C]vedoucí počítá #c[D]do pěti,\
+  a tak se #c[G]vyhrabu ze svojí #c[Emi]postele,\
+  to nám ten #c[C]nový den začíná #c[D]vesele.
+]
 
-#set par(spacing: 1em)
+#chorus[
+  #snip[#c[D]Je tady #c[G]fajn, #c[A]fajn],\
+  #c[C]vždyť nejsem tu #c[G]sám,\
+  #c[D]ČaČuu #c[G]znám, #c[A]znám,\
+  #c[C]plno přátel tu #c[G]mám.
+]<cacua-song>
 
 #verse[
   Po ránu poctivě cvičíme,\
@@ -31,9 +28,7 @@
   snad budou k snídani zas nějaký koláčky.
 ]
 
-#chorus[
-  Je tady fajn, fajn...
-]
+#chorus(ref: <cacua-song>)
 
 #verse[
   Vedoucí pak třikrát zapíská,\
@@ -42,9 +37,9 @@
   zas nějaká etapa – se z toho pominu.
 ]
 
-#chorus[
-  Je tady fajn, fajn...
-]
+#chorus(ref: <cacua-song>)
+
+#for_variant((desktop: chord_colbreak()))
 
 #verse[
   Pevné boty, pití, pláštěnku,\
@@ -53,9 +48,7 @@
   v nohách pár kiláků, snad se neztratíme.
 ]
 
-#chorus[
-  Je tady fajn, fajn...
-]
+#chorus(ref: <cacua-song>)
 
 #verse[
   Po obědě dáme leháro,\
@@ -64,9 +57,7 @@
   je večer, stmívá se, tak půjdem k ohýnku.
 ]
 
-#chorus[
-  Je tady fajn, fajn...
-]
+#chorus(ref: <cacua-song>)
 
 #verse[
   U ohně zpíváme s kytárou,\
@@ -75,7 +66,5 @@
   vždyť zítra nový den nám zase začíná.
 ]
 
-#chorus[
-  Je tady fajn, fajn...
-]
+#chorus(ref: <cacua-song>)
 

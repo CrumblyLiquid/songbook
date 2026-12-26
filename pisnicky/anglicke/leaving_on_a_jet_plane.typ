@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Leaving On A Jet Plane],
   author: [John Denver],
+  url: "https://www.youtube.com/watch?v=SneCkM0bJq0",
   doc,
 )
 

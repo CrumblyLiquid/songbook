@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Zafúkané],
   author: [Fleret],
+  url: "https://www.youtube.com/watch?v=EplSY8EfBHU",
   doc,
 )
 
@@ -20,7 +21,7 @@
 
 #solo[
   Emi D G H7 Emi D G H7 Emi
-]
+]<zafukane-solo>
 
 #verse[
   Už vašu chalupu z dálky vidím, srdce sa ozvalo, bit ho slyším,\
@@ -31,9 +32,7 @@
   #rep[Zafúkané, zafúkané, okénko k Tobě je zafúkané.]
 ]
 
-#solo[
-  Emi D G H7 Emi D G H7 Emi
-]
+#solo(ref: <zafukane-solo>)
 
 #verse[
   Od Tvého okna sa smutný vracám, v závějoch zpátky dom cestu hledám,\
@@ -44,6 +43,4 @@
   #rep[Zafúkané, zafúkané, mé stopy k Tobě sú zafúkané.]
 ]
 
-#solo[
-  Emi D G H7 Emi D G H7 Emi
-]
+#solo(ref: <zafukane-solo>)

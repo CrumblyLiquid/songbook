@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Vodácká holka],
   author: [Hop Trop],
+  url: "https://www.youtube.com/watch?v=Cepd65VrxK4",
   doc,
 )
 
@@ -28,13 +29,13 @@
 ]
 
 #chorus[
-  Tu #c[F]vodáckou #c[Ami]holku si #c[G]navěky #c[C]nech\
+  #snip[Tu #c[F]vodáckou #c[Ami]holku si #c[G]navěky #c[C]nech]\
   #c[F]Netop ji, #c[Ami]neza#c[G]há#c[C]něj\
   Svou #c[Dmi]víru, svou #c[Ami]sílu, svý #c[Emi]štěstí i #c[Ami]pech\
   Svý #c[Dmi]strachy, svý #c[C]prachy, svůj #c[D]poslední #c[G]dech\
   Jí #c[C]poctivě #c[Dmi]odevz#c[C]dá#c[G]vej\
   #c[C]A lásku za #c[Dmi]lásku #c[F]dá#c[G C]vej
-]
+]<vodacka-holka-chorus>
 
 #verse[
   Kdo #c[C]připálí #c[Dmi]rejži a #c[F]přesolí #c[G]čaj\
@@ -57,6 +58,4 @@
   A na #c[C]pádlo #c[Dmi]polož jí #c[G]rů#c[C]ži
 ]
 
-#chorus[
-  Tu vodáckou holku si navěky nech...
-]
+#chorus(ref: <vodacka-holka-chorus>)

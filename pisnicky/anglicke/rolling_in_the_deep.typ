@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Rolling in the Deep],
   author: [Adele],
+  url: "https://www.youtube.com/watch?v=rYEDA3JcQqw",
   doc,
 )
 

@@ -11,13 +11,14 @@
   #c[Ami]Do Ruska třeba přidat na hodinkách\
   #c[F]o ho#c[E]dinu #c[Ami]víc.
 ]
+
 // TODO: Zkontrolovat pozice akordů\
 #chorus[
   V#c[C] zákulisí #c[Dmi]nervózní #c[E]akrobati\
   #c[F]přemety cvi#c[H7]čí, proto#c[E]že čas se krátí.\
   #c[Ami]Do Ruska třeba přidat na hodinkách\
   #c[F]o ho#c[E]dinu #c[Ami]víc.
-]
+]<je-o-hodinu-vic>
 
 #verse[
   Nad zemřelým Humbertem stále tiše\
@@ -26,14 +27,14 @@
   o kolečko dál.
 ]
 
-#chorus[
+#chorus(ref: <je-o-hodinu-vic>)[
   Jeho žalu nic není rovno přímo,\
   Vy jste tím vinen, Vy Giuseppe Panino.\
   Vy jste tím vinen, cirkus ke dnu klesá,\
   čert aby to spral.
 ]
 
-#chorus[
+#chorus(ref: <je-o-hodinu-vic>)[
   Jeho žalu nic není rovno přímo,\
   Vy jste tím vinen, Vy Giuseppe Panino.\
   Vyšlo slunce nad střechy Petěrburgu,\

@@ -17,7 +17,7 @@
 ]
 
 #chorus[
-  #c[B]To #c[C]je to tvoje #c[Dmi]malování #c[B]vzdušnejch #c[C]zámků,\
+  #snip[#c[B]To #c[C]je to tvoje #c[Dmi]malování #c[B]vzdušnejch #c[C]zámků],\
   #c[Dmi]malování po #c[B]zdech holejma #c[C]rukama\
   tě #c[Dmi]nezachrání, už #c[B]máš na ka#c[C]hánku,\
   #c[Dmi]nezachrání, už jsi #c[B]na zá#c[C]dech,\
@@ -25,15 +25,13 @@
   #c[Dmi]za náma, #c[B]na #c[C]zádech,\
   #c[Dmi]za náma, už #c[B]máš na ka#c[C]hánku,\
   mezi#c[Dmi] náma, #c[B]mi taky #c[Gmi]došel #c[Ami]dech.
-]
+]<malovani-chorus>
 
 #section[
   _(sólo housle - půl sloky)_
 ]
 
-#chorus[
-  To je to tvoje malování vzdušnejch zámků...
-]
+#chorus(ref: <malovani-chorus>)
 
 #verse[
   #c[Dmi]Znáš se, #c[B]řekni mi #c[C]co je ji#c[Dmi]ný,\

@@ -28,9 +28,9 @@
 ]
 
 #chorus[
-  #c[Dmi]Pa pa #c[B]pá pa da pá, #c[C]ja pa pa da #c[F]pá da,\
+  #snip[#c[Dmi]Pa pa] #c[B]pá pa da pá, #c[C]ja pa pa da #c[F]pá da,\
   #c[Dmi]pa pa #c[B]já pa da pá, #c[C]ja pa pa da #c[Dmi]pa.\
-]
+]<psi-balada-chorus>
 
 #verse[
   #c[Dmi]Nic se #c[B]neděje, jo #c[C]to se prostě #c[F]stá#c[A]vá,\
@@ -45,9 +45,7 @@
   #c[A/Cis]a s mrtvolou v něm jedu metrem.
 ]
 
-#chorus[
-  Pa pa...
-]
+#chorus(ref: <psi-balada-chorus>)
 
 #verse[
   #c[Dmi]Vážně #c[B]připadala #c[C]jsem si jako #c[F]zlo#c[A]duch,\
@@ -68,9 +66,7 @@
   #c[A/Cis]kluk i s kufrem vzal mi roha.
 ]
 
-#chorus[
-  Pa pa...
-]
+#chorus(ref: <psi-balada-chorus>)
 
 #bridge[
   #c[B]A tak končí #c[Dmi]příběh, kterej #c[A]vážně se mi #c[Dmi]stal.\

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Severní vítr],
   author: [Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=4Tfg2X58TzA",
   doc,
 )
 
@@ -19,11 +20,11 @@
   já nechám si tisíckrát zdát.
 ]
 #chorus[
-  #c[C]Severní #c[C7]vítr je #c[F]krutý,\
+  #snip[#c[C]Severní #c[C7]vítr je #c[F]krutý],\
   #c[C]počítej, lásko má, #c[G7]s tím,\
   #c[C]k nohám ti #c[C7]dám zlaté #c[F]pruty,\
   #c[F]nebo se #c[C]vůbec #c[G7]nevrá#c[C]tím.
-]
+]<severni-vitr-chorus>
 #verse[
   Tak zarůstám vousem a vlci už jdou sem,\
   už slyším je výt blíž a blíž,\
@@ -36,7 +37,5 @@
   má plechovej hrnek, v něm pár zlatej zrnek\
   a nad hrobem polární zář.
 ]
-#chorus[
-  Severní vítr je krutý...
-]
+#chorus(ref: <severni-vitr-chorus>)
 

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Tři kříže],
   author: [Hop Trop],
+  url: "https://www.youtube.com/watch?v=X28NJeiX2Ks",
   doc,
 )
 
@@ -15,29 +16,25 @@
   míří #c[Dmi]k útesům, #c[Ami]který #c[Dmi]znám.
 ]
 #chorus[
-  Jen tři #c[F]kříže z bí#c[C]lýho kame#c[Ami]ní\
+  #snip[Jen tři #c[F]kříže] z bí#c[C]lýho kame#c[Ami]ní\
   někdo #c[Dmi]do písku #c[Ami]posklá#c[Dmi]dal,\
   slzy #c[F]v očích měl a #c[C]v ruce, znave#c[Ami]ný,\
   lodní #c[Dmi]deník, co #c[Ami]sám do něj #c[Dmi]psal.
-]
+]<tri-krize-chorus>
 #verse[
   První kříž má pod sebou jen hřích,\
   samý pití a rvačky jen,\
   chřestot nožů, při kterým přejde smích,\
   srdce-kámen a jméno Stan.
 ]
-#chorus[
-  Jen tři kříže...
-]
+#chorus(ref: <tri-krize-chorus>)
 #verse[
   Já, Bob Green, mám tváře zjizvený,\
   štěkot psa zněl, když jsem se smál,\
   druhej kříž mám a spím pod zemí,\
   že jsem falešný karty hrál.
 ]
-#chorus[
-  Jen tři kříže...
-]
+#chorus(ref: <tri-krize-chorus>)
 #verse[
   Třetí kříž snad vyvolá jen vztek,\
   Fatty Rogers těm dvoum život vzal,\
@@ -47,7 +44,7 @@
   ale odpouštět božský,\
   snad mi tedy Bůh odpustí..."
 ]
-#chorus[
+#chorus(ref: <tri-krize-chorus>)[
   Jen tři kříže z bílýho kamení\
   jsem jim do písku poskládal,\
   slzy v očích měl a v ruce, znavený,\

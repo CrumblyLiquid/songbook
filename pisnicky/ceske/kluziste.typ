@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Kluziště],
   author: [Karel Plíhal],
+  url: "https://www.youtube.com/watch?v=3bsYMdtHHko",
   doc,
 )
 
@@ -20,11 +21,11 @@
 ]
 
 #chorus[
-  Zatím #c[C]tři bílé #c[Emi7/H]vrány #c[Ami7]pěkně za se#c[C/G]bou\
+  #snip[Zatím #c[C]tři bílé #c[Emi7/H]vrány #c[Ami7]pěkně za se#c[C/G]bou]\
   kolem #c[Fmaj7]jdou, někam #c[C]jdou, do ryt#c[D7]mu se kýva#c[G]jí\
   tyhle #c[C]tři bílé #c[Emi7/H]vrány #c[Ami7]pěkně za se#c[C/G]bou\
   kolem #c[Fmaj7]jdou, někam #c[C]jdou, nedoj#c[Fmaj7]dou, nedoj#c[C]dou
-]
+]<kluziste-chorus>
 
 #verse[
   #c[C]Vydal #c[Emi7/H]z hrdla #c[Ami7]mocný pok#c[C/G]řik #c[Fmaj7]ztichlým #c[C]letním #c[Fmaj7]veče#c[G]rem\
@@ -33,9 +34,7 @@
   #c[C]na obrov#c[Emi7/H]ské #c[Ami7]mucholap#c[C/G]ce #c[Fmaj7]visí #c[C]nebe #c[Fmaj7]s hvězda#c[G]mi
 ]
 
-#chorus[
-  Zatím tři bílé vrány pěkně za sebou...
-]
+#chorus(ref: <kluziste-chorus>)
 
 #verse[
   #c[C]Zpod víč#c[Emi7/H]ek mi #c[Ami7]vytrysk' pra#c[C/G]men #c[Fmaj7]na zma#c[C]čkané #c[Fmaj7]polštá#c[G]ře\

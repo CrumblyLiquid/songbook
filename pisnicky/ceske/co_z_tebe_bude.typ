@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Co z tebe bude],
   author: [Pokáč],
+  url: "https://www.youtube.com/watch?v=JttBZlhm5kI",
   capo: 3,
   line_spacing: (desktop: 0.6em),
   font_size: (desktop: 0.95em),
@@ -50,7 +51,7 @@
   #rep[
     Já chci milovat, já chci poznat svět...
   ]
-]
+]<co-z-tebe-bude-chorus>
 
 
 #bridge[
@@ -60,8 +61,4 @@
   #c[G]Uo o o #c[C]o
 ]
 
-#chorus[
-  #rep[
-    Já chci milovat, já chci poznat svět...
-  ]
-]
+#chorus(ref: <co-z-tebe-bude-chorus>)

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mám doma kočku],
   author: [Pokáč],
+  url: "https://www.youtube.com/watch?v=p3y4XQ4B4Vw",
   capo: 1,
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.9em),
@@ -21,11 +22,11 @@
 ]
 
 #chorus[
-  Mám doma kočku, mám ji rád, je to skvělý kamarád,\
+  #snip[Mám doma kočku], mám ji rád, je to skvělý kamarád,\
   jen od tý doby, co ji znám, mám ruce nohy samej šrám.\
   Dávno už se nemazlí, žít s ní je pro zdraví fakt zlý,\
   každý den projdu terorem, Mám nejspíš kočku s errorem.
-]
+]<mam-doma-kocku-chorus>
 
 #verse[
   Prvních pár dnů soužití vše vypadá nevinně\
@@ -38,9 +39,7 @@
   zvládne mi dlaně rozdrásat (au)... a ještě potřísnit.
 ]
 
-#chorus[
-  Mám doma kočku...
-]
+#chorus(ref: <mam-doma-kocku-chorus>)
 
 #verse[
   Za noc nejmíň pětkrát jí okno otevřít jdu.\
@@ -66,7 +65,5 @@
   Aspoň pocit, že v tu chvíli naši krev neprolívá. Ou!
 ]
 
-#chorus[
-  Mám doma kočku...
-]
+#chorus(ref: <mam-doma-kocku-chorus>)
 

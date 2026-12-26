@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Marnivá sestřenice],
   author: [Jiří Suchý a Jiří Šlitr],
+  url: "https://www.youtube.com/watch?v=8WR7tRm37NM",
   doc,
 )
 

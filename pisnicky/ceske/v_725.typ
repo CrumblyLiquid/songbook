@@ -8,13 +8,13 @@
 )
 
 #chorus[
-  #c[Ami]V sedm dvacet pět nastupuje do šestnáctky,\
+  #snip[#c[Ami]V sedm dvacet pět] nastupuje do šestnáctky,\
   #c[G]v sedm dvacet pět, #c[E]ráno v sedm dvacet pět ji\
   #c[Ami]vídám s batohem, mlčky pak jí dávám sbohem,\
   #c[G]protože vždy oněmím, #c[E]oněmím vždy v sedm dvacet -
 
   Ná ná na na ná... oněmím vždy v sedm dvacet pět.
-]
+]<v-725-chorus>
 
 #verse[
   #c[Ami]Při ranním vstávání #c[C]vždy mě raní očekávání\
@@ -23,9 +23,7 @@
   #c[G]ptáte-li se "cože?" #c[D]Tak je to protože –
 ]
 
-#chorus[
-  V sedm dvacet pět...
-]
+#chorus(ref: <v-725-chorus>)
 
 #verse[
   #c[Ami]Kdyby mi tréma ta #c[C]nesebrala všechna témata,\
@@ -34,9 +32,7 @@
   #c[G]pak se jí omluvím, #c[D]aspoň tak s ní promluvím, když –
 ]
 
-#chorus[
-  V sedm dvacet pět...
-]
+#chorus(ref: <v-725-chorus>)
 
 #bridge[
   #c[Ami]Říkáte si, asi jak #c[F]zafungoval tenhle naviják,\

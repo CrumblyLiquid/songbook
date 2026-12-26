@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Hvězdář],
   author: [UDG],
+  url: "https://www.youtube.com/watch?v=Or8ZMqfaFak",
   doc,
 )
 
@@ -17,7 +18,7 @@
   #rep[
     Ve vínu #c[D]dávno nic, ve vínu #c[A]dávno nic nehle#c[Emi Cmaj7]dám.
   ]
-]
+]<hvezdar-bridge>
 
 #chorus[
   #rep[
@@ -39,11 +40,7 @@
   s nebeskou interpunkcí, jiným tulákům svítíš.
 ]
 
-#bridge[
-  #rep[
-    Ve vínu dávno nic, ve vínu dávno nic nehledám.
-  ]
-]
+#bridge(ref: <hvezdar-bridge>)
 
 #chorus[
   #rep[

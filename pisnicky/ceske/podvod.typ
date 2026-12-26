@@ -21,12 +21,12 @@
 ]
 
 #chorus[
-  Chtěl jsem to #c[Ami]ráno, kdy naposled snídal jsem s tebou,\
+  #snip[Chtěl jsem to #c[Ami]ráno], kdy naposled snídal jsem s tebou,\
   ti #c[Emi]říct, že už ti nezavolám,\
   pro jednu pitomou #c[Ami]holku, pro pár nocí #c[D]touhy\
   podved jsem #c[G]všechno, o čem doma si #c[H7]sníš,\
   teď je mi to #c[Emi Emi Ami]líto.
-]
+]<podvod-chorus>
 
 #verse[
   Kolikrát člověk může mít rád tak opravdu z lásky,\
@@ -35,10 +35,6 @@
   půjdu se mejt a pozhasínám, co bude dál?
 ]
 
-#chorus[
-  Chtěl jsem to ráno...
-]
+#chorus(ref: <podvod-chorus>)
 
-#chorus[
-  Chtěl jsem to ráno...
-]
+#chorus(ref: <podvod-chorus>)

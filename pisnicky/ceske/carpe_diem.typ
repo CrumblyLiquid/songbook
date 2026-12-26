@@ -17,7 +17,7 @@
 #chorus[
   #c[Ami]Tak tady mě #c[G]máš, #c[Ami]dnes můžeš #c[G]říkat klidně, co #c[C]chceš,\
   zbylo tak #c[C]málo vět, tak #c[Ami]málo slov, co #c[G]nelžou.
-]
+]<carpe-diem>
 
 #verse[
   Už si nebudeme hrát na román, setři růž, nikdo nás nenatáčí,\
@@ -36,7 +36,7 @@
   v tvých očích je klid a nemám chuť snít, co by bylo dál.
 ]
 
-#chorus[
+#chorus(ref: <carpe-diem>)[
   #c[Ami]Tak tady mě #c[G]máš, #c[Ami]dnes můžeš #c[G]říkat klidně, co #c[C]chceš,\
   zbylo tak #c[C]málo vět, tak #c[Ami]málo slov.
 ]

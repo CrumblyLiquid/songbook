@@ -21,9 +21,9 @@
 ]
 
 #chorus[
-  #c[Dmi]Čím, #c[C]víc, #c[G]liják do zdí bouchá,\
+  #snip[#c[Dmi]Čím, #c[C]víc, #c[G]liják do zdí bouchá],\
   #c[Dmi]tím, #c[C]víc, #c[G]na maják mi šplouchá.
-]
+]<na-majak-mi-sploucha-chorus>
 
 #verse[
   #c[Dmi]Nechal jsi mě bejt, #c[C]to je teda pech,\
@@ -39,6 +39,4 @@
   #c[G]dneska větrám a furt prší.
 ]
 
-#chorus[
-  Čím, víc, liják do zdí bouchá...
-]
+#chorus(ref: <na-majak-mi-sploucha-chorus>)

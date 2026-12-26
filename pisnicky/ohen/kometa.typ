@@ -3,6 +3,8 @@
 #show: doc => song(
   title: [Kometa],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=dQrC0mSRNUk",
+  columns: (desktop: 2),
   doc,
 )
 
@@ -29,42 +31,39 @@
   #c[E]a o všech lidech, co #c[E7]kdy žili na téhle #c[Ami]planetě.
 ]
 
-#grid(
-  columns: for_variant((desktop: 2, mobile: 1)),
-  verse[
-    Na hvězdném nádraží cinkají vagóny,\
-    pan Kepler rozepsal nebeské zákony,\
-    hledal, až nalezl v hvězdářských triedrech\
-    tajemství, která teď neseme na bedrech.
-  ],
-  verse[
-    Velká a odvěká tajemství přírody,\
-    že jenom z člověka člověk se narodí,\
-    že kořen s větvemi ve strom se spojuje\
-    a krev našich nadějí vesmírem putuje.
-  ],
-)
+#verse[
+  Na hvězdném nádraží cinkají vagóny,\
+  pan Kepler rozepsal nebeské zákony,\
+  hledal, až nalezl v hvězdářských triedrech\
+  tajemství, která teď neseme na bedrech.
+]
+
+#verse[
+  Velká a odvěká tajemství přírody,\
+  že jenom z člověka člověk se narodí,\
+  že kořen s větvemi ve strom se spojuje\
+  a krev našich nadějí vesmírem putuje.
+]
 
 #chorus[
   Na na na...
 ]
 
+#for_variant((desktop: chord_colbreak()))
 
-#grid(
-  columns: for_variant((desktop: 2, mobile: 1)),
-  verse[
-    Spatřil jsem kometu, byla jak reliéf\
-    zpod rukou umělce, který už nežije,\
-    šplhal jsem do nebe, chtěl jsem ji osahat,\
-    marnost mne vysvlékla celého donaha.
-  ],
-  verse[
-    Jak socha Davida z bílého mramoru\
-    stál jsem a hleděl jsem, hleděl jsem nahoru,\
-    až příště přiletí, ach, pýcho marnivá,\
-    my už tu nebudem, ale jiný jí zazpívá.
-  ],
-)
+#verse[
+  Spatřil jsem kometu, byla jak reliéf\
+  zpod rukou umělce, který už nežije,\
+  šplhal jsem do nebe, chtěl jsem ji osahat,\
+  marnost mne vysvlékla celého donaha.
+]
+
+#verse[
+  Jak socha Davida z bílého mramoru\
+  stál jsem a hleděl jsem, hleděl jsem nahoru,\
+  až příště přiletí, ach, pýcho marnivá,\
+  my už tu nebudem, ale jiný jí zazpívá.
+]
 
 #chorus[
   O vodě, o trávě, o lese,\

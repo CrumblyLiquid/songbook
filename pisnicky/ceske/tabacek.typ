@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Tabáček],
   author: [Chinaski],
+  url: "https://www.youtube.com/watch?v=_nKNpSgEyMM",
   doc,
 )
 

@@ -22,15 +22,13 @@
 
 #chorus[
   Já mám kocábku..
-]
+]<kocabka-chorus>
 
 #bridge[
   #c[G]Archa má cíl, archa má směr, #c[G]plaví se k Araratu #c[D7]na se#c[G]ver.
-]
+]<kocabka-bridge>
 
-#chorus[
-  Já mám kocábku..
-]
+#chorus(ref: <kocabka-chorus>)
 
 #verse[
   #c[G]Šem, Nam a Jafet byli bratři rodní, kocábku #c[G]náram-#c[D7]náram#c[G]nou.\
@@ -42,17 +40,11 @@
   #c[G]"Ryby nechte, zachrání se samy hladce.", kocábku #c[G]náram-#c[D7]náram#c[G]nou.
 ]
 
-#chorus[
-  Já mám kocábku..
-]
+#chorus(ref: <kocabka-chorus>)
 
-#bridge[
-  Archa má cíl, archa má směr, plaví se k Araratu na sever.
-]
+#bridge(ref: <kocabka-bridge>)
 
-#chorus[
-  Já mám kocábku..
-]
+#chorus(ref: <kocabka-chorus>)
 
 #verse[
   #c[G]Přišla bouře, zlámala jim pádla, vesla, kocábku #c[G]náram-#c[D7]náram#c[G]nou,\
@@ -64,18 +56,10 @@
   #c[G]ještě že tu starou dobrou archu měli, kocábku #c[G]náram-#c[D7]náram#c[G]nou.
 ]
 
-#chorus[
-  Já mám kocábku..
-]
+#chorus(ref: <kocabka-chorus>)
 
-#bridge[
-  Archa má cíl, archa má směr, plaví se k Araratu na sever.
-]
+#bridge(ref: <kocabka-bridge>)
 
-#chorus[
-  Já mám kocábku..
-]
+#chorus(ref: <kocabka-chorus>)
 
-#chorus[
-  Já mám kocábku..
-]
+#chorus(ref: <kocabka-chorus>)

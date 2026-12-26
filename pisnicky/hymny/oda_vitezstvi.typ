@@ -13,11 +13,11 @@
 ]
 
 #chorus[
-  #c[G]Afrika, #c[C]Asie, #c[G]Ame#c[C]rika,\
+  #snip[#c[G]Afrika, #c[C]Asie, #c[G]Ame#c[C]rika],\
   #c[G]nako#c[C]nec zas #c[F]Evro#c[G]pa,\
   #c[C]všude dobře #c[F]doma nejlíp,\
   #c[C]to je pravda #c[G]odvě#c[C]ká.
-]
+]<oda-vitezstvi-chorus>
 
 #verse[
   Žádný stesk a žádný smutek,\
@@ -26,9 +26,7 @@
   jen tak se dá jíti dál.
 ]
 
-#chorus[
-  Afrika, Asie, Amerika...
-]
+#chorus(ref: <oda-vitezstvi-chorus>)
 
 #verse[
   14 dní je před námi,\
@@ -37,7 +35,5 @@
   a pak zpátky do Londýna.
 ]
 
-#chorus[
-  Afrika, Asie, Amerika...
-]
+#chorus(ref: <oda-vitezstvi-chorus>)
 

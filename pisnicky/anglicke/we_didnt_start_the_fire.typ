@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [We Didn't Start the Fire],
   author: [Billy Joel],
+  url: "https://www.youtube.com/watch?v=WqkjYKUXERQ",
   doc,
 )
 

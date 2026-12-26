@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Jelen],
   author: [Jelen],
+  url: "https://www.youtube.com/watch?v=wO1Ld8tVrRc",
   doc,
 )
 
@@ -14,9 +15,9 @@
 ]
 
 #chorus[
-  #c[Dmi]Zabil jsem v lese #c[C]jele#c[F]na, #c[F]bez nenávisti, #c[C]bez jmé#c[Dmi]na,\
+  #snip[#c[Dmi]Zabil jsem] v lese #c[C]jele#c[F]na, #c[F]bez nenávisti, #c[C]bez jmé#c[Dmi]na,\
   #c[Dmi]když přišel dolů k #c[C]řece #c[F]pít, #c[F]krev teče do vody, #c[C]v srdci #c[Dmi]klid.
-]
+]<jelen-chorus>
 
 #solo[
   #rep[Dmi C F F C Dmi]
@@ -29,9 +30,7 @@
   #c[Dmi]Že vidím tvůj odraz, #c[C]dole pod hladinou.#c[G]
 ]
 
-#chorus[
-  Zabil jsem...
-]
+#chorus(ref: <jelen-chorus>)
 
 #verse[
   #c[Dmi]Na jaře se vrací, #c[C]listí od podzima.#c[Dmi]\

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Pohádka],
   author: [Karel Plíhal],
+  url: "https://www.youtube.com/watch?v=vo-UZWjFdS0",
   font_size: (desktop: 0.94em),
   doc,
 )

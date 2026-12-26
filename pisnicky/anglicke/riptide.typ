@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Riptide],
   author: [Vance Joy],
+  url: "https://www.youtube.com/watch?v=uJ_1HMAGb4k",
   line_spacing: (desktop: 0.55em),
   font_size: (desktop: 0.90em),
   doc,
@@ -18,9 +19,9 @@
 ]
 
 #prechorus[
-  #c[Ami]Ooh, #c[G]ooh, #c[C]ooh\
+  #snip[#c[Ami]Ooh, #c[G]ooh, #c[C]ooh]\
   #c[Ami]Ooh, #c[G]ooh, and they #c[C]come unstuck
-]
+]<riptide-prechorus>
 
 #chorus[
   #snip[#c[Ami]Lady, #c[G]running down to the #c[C]riptide], taken away\
@@ -36,9 +37,7 @@
   And she's been living on the highest shelf\
 ]
 
-#prechorus[
-  Ooh, ooh, ooh...
-]
+#prechorus(ref: <riptide-prechorus>)
 
 #chorus(ref: <riptide>)
 

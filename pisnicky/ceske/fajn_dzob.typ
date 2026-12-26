@@ -27,13 +27,11 @@
   #c[Hmi]na lodi všechno #c[A7]skří#c[D]pá,\
   #c[D]do vočí, tak jako #c[G]mořská #c[D]sůl,
   #c[Hmi]vostrej vítr mi #c[A7]ští#c[D]pá.
-]
+]<fajn-dzob-chorus>
 
 #verse[
   Kdyby do vočí někdo vám tvrdil, že by práci pro vás měl fajn.\
   #rep[Dejte si říct, to by bral jenom ten, kdo je blázen a nemá šajn.]
 ]
 
-#chorus[
-  Celej den a celou noc, stožár se pode mnou kejvá...
-]
+#chorus(ref: <fajn-dzob-chorus>)

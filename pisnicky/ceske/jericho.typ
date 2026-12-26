@@ -25,9 +25,9 @@
 
 
 #chorus[
-  Budu se dívat, jak vstáváš a jdeš...\
+  #snip[Budu se dívat, jak vstáváš a jdeš]...\
   ...na bolest.
-]
+]<jericho-chorus>
 
 #solo[
   D A Emi G D A
@@ -40,9 +40,7 @@
   na nejhlubším místě teď #c[Emi]bolí mě, tvá #c[G]poslední #c[D]dobrá rá#c[A]na.
 ]
 
-#chorus[
-  Budu se dívat, jak vstáváš a jdeš...
-]
+#chorus(ref: <jericho-chorus>)
 
 #bridge[
   #c[F]Všichni to říkali #c[Ami]my se jim vysmáli.\

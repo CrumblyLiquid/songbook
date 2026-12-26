@@ -21,11 +21,11 @@
 ]
 
 #chorus[
-  Protože #c[G]láska, láska, láska v každém #c[C]srdci klí#c[G]čí,\
+  #snip[Protože #c[G]láska], láska, láska v každém #c[C]srdci klí#c[G]čí,\
   protože #c[G]láskou hoří i to srdce #c[C]trpasli#c[G]čí\
   a kdo se #c[G]v téhle věci jednoduše #c[C]neopi#c[G]čí,\
   ten ať se #c[G]dívá, co se děje v lese #c[C]na jehli#c[G]čí.
-]
+]<trpaslici-svatba-chorus>
 
 #verse[
   #c[C]Mají tam lásku, #c[F]jako trá#c[C]mek,\
@@ -41,9 +41,7 @@
   #c[F]jedí hrášek #c[C]s uzeným a #c[F]nafouk#c[G]nou #c[C]se.
 ]
 
-#chorus[
-  Protože láska...
-]
+#chorus(ref: <trpaslici-svatba-chorus>)
 
 #verse(ref: <v-lese-jo-v-lese>)[
   V lese, jó v lese...

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Pověste ho vejš],
   author: [Michal Tučný],
+  url: "https://www.youtube.com/watch?v=HFqz7VvXk1o",
   capo: 2,
   doc,
 )

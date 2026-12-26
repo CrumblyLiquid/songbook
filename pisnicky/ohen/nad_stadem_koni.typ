@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Nad stádem koní],
   author: [Buty],
+  url: "https://www.youtube.com/watch?v=sjIjJpQX6ds",
   columns: (desktop: 2),
   doc,
 )

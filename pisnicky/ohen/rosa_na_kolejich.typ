@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Rosa na kolejích],
   author: [Wabi Daněk],
+  url: "https://www.youtube.com/watch?v=WsO8xOgsDrE",
   doc,
 )
 
@@ -14,13 +15,13 @@
 ]
 
 #chorus[
-  Tak do toho #c[F6]šlápni, ať #c[G6]vidíš kousek #c[C]světa,\
+  #snip[Tak do toho #c[F6]šlápni], ať #c[G6]vidíš kousek #c[C]světa,\
   vzít do dlaně #c[F6]dálku #c[G6]zase jednou #c[C]zkus,\
   telegrafní #c[F6]dráty #c[G6]hrajou ti už #c[C]léta\
   to nekonečně #c[F6]dlou#c[F\#6]hý #c[G6]mono#c[F\#6]tón#c[F6]ní #c[C]blues,\
   #c[C]je ráno, je ráno, nohama #c[F6]stí#c[F\#6]ráš
   #c[G6]rosu na #c[F\#6]ko#c[F6]le#c[C]jích.
-]
+]<rosa-na-kolejich-chorus>
 
 #verse[
   Pajda dobře hlídá pocestný, co se nocí toulaj',\
@@ -29,7 +30,5 @@
   celej svůj dům, deku a rum.
 ]
 
-#chorus[
-  Tak do toho šlápni...
-]
+#chorus(ref: <rosa-na-kolejich-chorus>)
 

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Someone Like You],
   author: [Adele],
+  url: "https://www.youtube.com/watch?v=hLQl3WQQoQ0",
   capo: 2,
   font_size: (desktop: 0.9em),
   doc,
@@ -24,7 +25,7 @@
   but I #c[C]couldn't stay away, I couldn't fight it\
   I had #c[D9]hoped you'd see my face and #c[Emi]that you'd be reminded
   that for #c[C]me, it isn't o#c[Emi]ver
-]
+]<someone-like-you-prechorus>
 
 #chorus[
   #snip[#c[G]Never mind, I'll #c[D]find someone like #c[Emi C]you],
@@ -40,12 +41,7 @@
   bound by the surprise of our glory days
 ]
 
-#prechorus[
-  I hate to turn up out of the blue, uninvited
-  but I couldn't stay away, I couldn't fight it\
-  I had hoped you'd see my face
-  and that you'd be reminded that for me, it isn't over
-]
+#prechorus(ref: <someone-like-you-prechorus>)
 
 #chorus(ref: <never-mind>)[
   Never mind, I'll find someone like you...

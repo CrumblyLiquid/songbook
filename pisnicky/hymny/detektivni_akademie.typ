@@ -18,7 +18,7 @@
   #c[A]Koumáci pilní ze školy detektivní,\
   \1. #c[F\#mi]ti patří #c[E]ke špič#c[A]kám.\
   \2. #c[F\#mi]hravě po#c[E]můžou #c[A]vám.
-]
+]<detektivni-akademie>
 
 #verse[
   Telefon hlásí: \"Potřeba je pomoct asi,"\
@@ -27,7 +27,7 @@
   rozplétá záhadu.
 ]
 
-#chorus[
+#chorus(ref: <detektivni-akademie>)[
   Recept tam odcizili za svítání,\
   a cukrář Sacharin nás do práce pohání.\
   Rozkaz zněl přímý a detektivní týmy,\

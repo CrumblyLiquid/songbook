@@ -7,13 +7,13 @@
 )
 
 #chorus[
-  Tuhle #c[C]písničku chtěl bych ti, #c[G]lásko, dát,\
+  #snip[Tuhle #c[C]písničku] chtěl bych ti, #c[G]lásko, dát,\
   ať ti #c[G7]každej den připomí#c[C]ná,\
   #rep[
     toho #c[C]kdo je tvůj #c[C7]čí ty jsi #c[F]a kdo má #c[C]rád,\
     ať ti #c[C]každej den #c[G]připomí#c[C]ná
   ]
-]
+]<valcicek-chorus>
 #verse[
   Kluka #c[C]jako ty hledám už #c[G]spoustu let,\
   tako#c[G7]vý trošku trhlý mý #c[C]já,\
@@ -22,9 +22,7 @@
     i když #c[C]obrovskou #c[G]práci to #c[C]dá.
   ]
 ]
-#chorus[
-  Tuhle písničku...
-]
+#chorus(ref: <valcicek-chorus>)
 #verse[
   Fakt mi nevadí, že nos jak bambulku máš,\
   ani já nejsem žádnej ideál,\
@@ -33,7 +31,5 @@
     to je pouto co vede nás dál.
   ]
 ]
-#chorus[
-  Tuhle písničku...
-]
+#chorus(ref: <valcicek-chorus>)
 

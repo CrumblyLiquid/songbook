@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Morituri te salutant],
   author: [Karel Kryl],
+  url: "https://www.youtube.com/watch?v=vp7WNjlmMTs",
   doc,
 )
 
@@ -25,12 +26,12 @@
 ]
 
 #chorus[
-  Seržante, #c[G]písek je bílý jak paže Daniely,\
+  #snip[Seržante, #c[G]písek je bílý] jak paže Daniely,\
   #c[Ami]počkejte chvíli! Mé oči uviděly\
   #c[G]tu strašně dávnou vteřinu zapomnění,\
   #c[Ami]seržante! Mávnou, #c[G7]a budem zasvěceni!\
   #c[Ami]Morituri te salutant, #c[E]morituri te salutant!
-]
+]<morituri-te-salutant-chorus>
 
 #verse[
   Tou cestou dál jsem šel, kde na zemi se zmítá\
@@ -50,7 +51,5 @@
   ]
 ]
 
-#chorus[
-  Seržante, písek je bílý...
-]
+#chorus(ref: <morituri-te-salutant-chorus>)
 

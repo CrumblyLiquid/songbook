@@ -3,20 +3,19 @@
 #show: doc => song(
   title: [Mlýny],
   author: [Spirituál kvintet],
+  url: "https://www.youtube.com/watch?v=6vfbPCNehx0",
   transpose: 0,
   doc,
 )
 
 #chorus[
-  #c[G]Slyším mlýnský kámen, jak se otáčí,\
+  #snip[#c[G]Slyším mlýnský kámen, jak se otáčí],\
   já #c[C]slyším mlýnský #c[C7]kámen, jak se otá#c[G]čí,\
   já #c[G]slyším mlýnský kámen, #c[H7]jak se otá#c[Emi]čí,\
   #c[C]o#c[D]tá#c[G]čí, otá#c[D]čí, otá#c[C]čí...#c[G]
-]
+]<mlyny-chorus>
 
-#chorus[
-  Slyším mlýnský kámen, jak se otáčí...
-]
+#chorus(ref: <mlyny-chorus>)
 
 #verse[
   Ty mlýny #c[G]melou celou #c[C]noc, melou #c[G]celý den,\
@@ -30,9 +29,7 @@
 ]
 
 
-#chorus[
-  Slyším mlýnský kámen, jak se otáčí...
-]
+#chorus(ref: <mlyny-chorus>)
 
 #verse[
   Ó, já chtěl bych aspoň na chvíli být mlynářem,\
@@ -45,10 +42,6 @@
   "no tak už melte, je čas"
 ]
 
-#chorus[
-  Slyším mlýnský kámen, jak se otáčí...
-]
+#chorus(ref: <mlyny-chorus>)
 
-#chorus[
-  Slyším mlýnský kámen, jak se otáčí...
-]
+#chorus(ref: <mlyny-chorus>)

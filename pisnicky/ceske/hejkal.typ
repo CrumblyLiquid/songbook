@@ -18,12 +18,12 @@
 ]
 
 #chorus[
-  U nás #c[C]hej (HEJ), #c[F]hej (HEJ), #c[C]hejkal straší v lese,\
+  #snip[U nás #c[C]hej (HEJ)], #c[F]hej (HEJ), #c[C]hejkal straší v lese,\
   jen #c[C]ten, kdo něco snese, tam #c[D7]může v noci #c[G]jít,\
   jeho #c[C]hej (HEJ), #c[F]hej (HEJ), #c[C]hejkání se nese,\
   kaž#c[F]dej se strachy #c[C]třese, k ohni #c[F]nesesedne#c[C]me se,\
   ne#c[F]boť za boudou v #c[C]lese zase #c[G7]hejkal začal #c[C]výt.
-]
+]<hejkal-chorus>
 
 #verse[
   Kdo z vás tady na hejkaly nevěří,\
@@ -36,6 +36,4 @@
   až koktavě bude povídat, že
 ]
 
-#chorus[
-  U nás hej (HEJ)...
-]
+#chorus(ref: <hejkal-chorus>)

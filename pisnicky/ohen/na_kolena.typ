@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Na kolena],
   author: [Ivan Hlas],
+  url: "https://www.youtube.com/watch?v=wFj7rH6I2QM",
   doc,
 )
 
@@ -25,7 +26,7 @@
   pořád jen #rep[#c[F]na kolena, na kolena,] #c[C]jé jé jé,\
   pořád jen #rep[#c[F]na kolena, na kolena,] #c[C]je to #c[Ami]tak,\
   a vaše #c[F]saka vám posere #c[G]pták.
-]
+]<na-kolena>
 
 #verse[
   Cigáro do koutku si klidně dám,\
@@ -34,7 +35,7 @@
   sere mě Tichej Don a ten váš tupej dav.
 ]
 
-#chorus[
+#chorus(ref: <na-kolena>)[
   Pořád jen na kolena, na kolena, ...\
   a tenhle barák vám posere pták.
 ]

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Sarajevo],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=yKK1psdx2tg",
   doc,
 )
 
@@ -13,11 +14,11 @@
   #c[H7]letíme nad zemí, dva #c[Emi]modré dopisy.
 ]
 #chorus[
-  #c[Emi]Ještě hoří oheň a #c[Ami]praská dřevo,
+  #snip[#c[Emi]Ještě hoří oheň a #c[Ami]praská dřevo],
   #c[D7/F\#]ale už je čas jít #c[G H7][spát,]\
   #c[Emi]tamhle za kopcem je #c[Ami]Sarajevo,\
   tam #c[H7]budeme se zítra ráno #c[Emi]brát.
-]
+]<sarajevo-chorus>
 
 #verse[
   Farář v kostele nás sváže navěky,\
@@ -25,16 +26,12 @@
   voda popluje zpátky do moře,\
   my dva tady dole a nebe nahoře.
 ]
-#chorus[
-  Ještě hoří oheň...
-]
+#chorus(ref: <sarajevo-chorus>)
 #verse[
   Postavím ti dům z bílého kamení,\
   dubovými prkny on bude roubený,\
   aby každý věděl, že jsem tě měl rád,\
   postavím ho pevný, navěky bude stát.
 ]
-#chorus[
-  Ještě hoří oheň...
-]
+#chorus(ref: <sarajevo-chorus>)
 

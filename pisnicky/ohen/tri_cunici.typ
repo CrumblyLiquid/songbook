@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Tři čuníci],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=jWrh8KKPDmw",
   doc,
 )
 

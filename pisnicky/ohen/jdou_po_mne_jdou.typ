@@ -3,7 +3,9 @@
 #show: doc => song(
   title: [Jdou po mně jdou],
   author: [Jaromír Nohavica],
-  columns: (dekstop: 2),
+  url: "https://www.youtube.com/watch?v=iUUPvB8kTPw",
+  columns: (desktop: 2),
+  gutter: 0em,
   doc,
 )
 
@@ -28,8 +30,8 @@
 #chorus[
   #snip[Jdou po mně, #c[D]jdou], #c[G]jdou, #c[D]jdou,\
   #c[D]na každém #c[F\#mi]rohu ma#c[G]jí fotku #c[A]mou,\
-  #c[G]kdyby mě #c[D]chytli, #c[A]jó, byl by #c[Hmi][ring,]\
-  #c[G]tma jako #c[D]v pytli je #c[C]v celách Sing-#c[G]sing.#c[A D]
+  #c[G]kdyby mě #c[D]chytli, #c[A]jó, byl by #c[Hmi]ring,\
+  #c[G]tma jako #c[D]v pytli je #c[C]v celách Sing-#c[G]sing#c[A D].
 ]<jdou-po-me-jdou>
 
 #verse[
@@ -49,6 +51,8 @@
     #c[G]tak jsem na #c[D]cestě a #c[G]chudý jak #c[D]veš.
   ]
 ]
+
+#for_variant((desktop: chord_colbreak()))
 
 #chorus(ref: <jdou-po-me-jdou>)
 

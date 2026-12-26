@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Lemon Tree],
   author: [Fool's Garden],
+  url: "https://www.youtube.com/watch?v=wVOM71RXl24",
   doc,
 )
 

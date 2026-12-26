@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mám jizvu na rtu],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=EDMWdGzmnCw",
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.9em),
   doc,

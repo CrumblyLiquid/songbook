@@ -22,11 +22,11 @@
 
 
 #chorus[
-  #c[G]Mala, mala, #c[C]Mala#c[D]gelo,\
+  #snip[#c[G]Mala, mala, #c[C]Mala#c[D]gelo],\
   #c[G]mala, mala, mala, #c[C]Mala#c[D]gelo,\
   #c[G]mala a mala, #c[C]Mala#c[D]gelo,\
   #c[G]mala, mala, mala, #c[C]Mala#c[D]gelo.
-]
+]<malagelo-chorus>
 
 
 #verse[
@@ -36,16 +36,14 @@
 ]
 
 
-#chorus[
-  Mala, mala, Malagelo...
-]
+#chorus(ref: <malagelo-chorus>)
 
 
 #bridge[
-  Tak #c[G]puč mi puč, #c[C]Mala#c[D]gelo,\
+  #snip[Tak #c[G]puč mi puč, #c[C]Mala#c[D]gelo],\
   #c[G]puč mi puč, #c[C]Mala#c[D]gelo.\
   #c[G]puč mi puč, #c[C]Mala#c[D]gééééééé#c[G]lóóóó.#c[C D]
-]
+]<malagelo-bridge>
 
 
 #solo[#rep(4)[G C D]]
@@ -56,9 +54,7 @@
   a v tašce sis nesla svoje oblíbený Malagelo.
 ]
 
-#chorus[
-  Mala, mala, Malagelo...
-]
+#chorus(ref: <malagelo-chorus>)
 
 #bridge[
   Tak puč mi puč, Malagelo,\
@@ -73,6 +69,4 @@
   mala, mala, mala, mala, Malagééééélóóó.
 ]
 
-#bridge[
-  Tak puč mi puč, Malagelo...
-]
+#bridge(ref: <malagelo-bridge>)

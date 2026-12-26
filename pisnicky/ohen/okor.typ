@@ -17,7 +17,7 @@
 ]
 
 #chorus[
-  #c[D]Na hradě Okoři #c[A7]světla už nehoří,
+  #snip[#c[D]Na hradě Okoři] #c[A7]světla už nehoří,
   #c[D]bílá paní #c[A7]šla už dávno #c[D]spát,\
   #c[D]ta měla ve zvyku #c[A7]podle svého budíku
   #c[D]o půlnoci #c[A7]chodit straší#c[D]vat,#c[D7]\
@@ -25,7 +25,7 @@
   #c[E7]nesmí z hradu #c[A7]pryč,\
   #c[D]a tak dole v podhradí #c[A7]se šerifem dovádí,
   #c[D]on jí sebral #c[A7]od komnaty #c[D]klíč.
-]
+]<okor-chorus>
 
 #verse[
   Jednoho dne z rána roznesla se zpráva,
@@ -37,7 +37,5 @@
   dostal z toho zimnici.
 ]
 
-#chorus[
-  Na hradě Okoři...
-]
+#chorus(ref: <okor-chorus>)
 

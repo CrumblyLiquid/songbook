@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Nosorožec],
   author: [Karel Plíhal],
+  url: "https://www.youtube.com/watch?v=ku0jxF2eiO4",
   doc,
 )
 

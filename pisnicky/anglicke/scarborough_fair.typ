@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Scarborough Fair],
   author: [Simon \& Garfunkel],
+  url: "https://www.youtube.com/watch?v=-Jj4s9I-53g",
   doc,
 )
 
@@ -11,7 +12,7 @@
   #c[G]Parsley, #c[Emi]sage, rose#c[G]mary, #c[A]and #c[Emi]thyme\
   Remember #c[G]me to one #c[F\#mi]who #c[Emi]lives #c[D]there\
   Sh#c[Emi]e once #c[D]was #c[Emi]a #c[D]true #c[Emi]love #c[D]of #c[Emi]mine
-]
+]<scarborough-fair-verse>
 
 #verse[
   Tell her to make me a cambric shirt\
@@ -44,10 +45,5 @@
   Then she'll be a true love of mine
 ]
 
-#verse[
-  Are you going to Scarborough Fair?\
-  Parsley, sage, rosemary, and thyme\
-  Remember me to one who lives there\
-  She once was a true love of mine
-]
+#verse(ref: <scarborough-fair-verse>)
 

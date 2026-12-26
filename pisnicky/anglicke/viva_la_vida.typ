@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Viva La Vida],
   author: [Coldplay],
+  url: "https://www.youtube.com/watch?v=dvgZkm1xWPE",
   font_size: (desktop: 0.92em),
   doc,
 )

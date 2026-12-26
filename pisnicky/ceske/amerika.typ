@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Amerika],
   author: [Lucie],
+  url: "https://www.youtube.com/watch?v=vDCQzVs7nwI",
   doc,
 )
 
@@ -14,18 +15,16 @@
 ]
 
 #chorus[
-  #c[G]Pá pá #c[G/F\#]pá #c[Emi][pá,] pá pa pá #c[G]pá, jejé,\
-  #c[G]Pá pá #c[G/F\#]pá #c[Emi][pá,] pá pa pá #c[G]pá.
-]
+  #snip[#c[G]Pá pá #c[G/F\#]pá #c[Emi]pá,] pá pa pá #c[G]pá, jejé,\
+  #c[G]Pá pá #c[G/F\#]pá #c[Emi]pá, pá pa pá #c[G]pá.
+]<amerika>
 
 #verse[
   #c[G]Tvoje oči #c[D]jenom žhavý #c[Ami]tóny, #c[Ami]dotek slunce zapa#c[G]dá.\
   #c[G]Horkej vítr #c[D]rozezní mý #c[Ami]zvony, #c[Ami]do vlasů ti zabrou#c[C]kám ... pá pa pá #c[G]pá
 ]
 
-#chorus[
-  Pá pá pá pá...
-]
+#chorus(ref: <amerika>)
 
 #verse[
   Na obloze křídla tažnejch ptáků, tak už na svý bráchy zavolej.\
@@ -34,6 +33,4 @@
   Poslední dny, hodiny a roky, do vlasů ti zabroukám ... pá pa pá pá
 ]
 
-#chorus[
-  Pá pá pá pá...
-]
+#chorus(ref: <amerika>)

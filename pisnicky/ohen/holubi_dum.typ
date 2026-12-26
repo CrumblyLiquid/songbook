@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Holubí dům],
   author: [Jiří Schelinger],
+  url: "https://www.youtube.com/watch?v=Pgg3OZKSQyI",
   doc,
 )
 

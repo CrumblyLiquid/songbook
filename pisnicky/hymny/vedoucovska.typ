@@ -23,7 +23,7 @@
   Buzolu #c[A]neznají a s mapou #c[G]neumí,\
   v šifrách se #c[A]ztrácejí, furt někde #c[G]kufrují,\
   tak #c[A]konečně už #c[E]šly ty děti #c[D]spát.
-]
+]<vedoucovska>
 
 #verse[
   Noční hlídka kolem prochází,\
@@ -39,7 +39,7 @@
   vždyť přeci rádi máme je.
 ]
 
-#chorus[
+#chorus(ref: <vedoucovska>)[
   Zuby si nečistí a ruce nemyjí,\
   jídlo jim nechutná, ešusy ztrácejí,\
   tak konečně už šly ty děti spát.

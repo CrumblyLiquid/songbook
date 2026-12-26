@@ -22,11 +22,11 @@
 ]
 
 #chorus[
-  Protože #c[G]hů a #c[D]hů a #c[C]hů sovy #c[D]v mazutu #c[G]houkaj #c[D C D]\
+  #snip[Protože #c[G]hů a #c[D]hů] a #c[C]hů sovy #c[D]v mazutu #c[G]houkaj #c[D C D]\
   #c[G]hů a #c[D]hů a #c[C]hů, úpl#c[D]ně blbě #c[G]koukaj #c[D C D]\
   #c[G]hů a #c[D]hů a #c[C]hů sovy #c[D]v mazutu #c[G]houkaj #c[D C D]\
   #c[G]hů a #c[D]hů a #c[C]hů, úpl#c[D]ně blbě #c[G]koukaj #c[D]
-]
+]<sovy-v-mazutu-chorus>
 
 #verse[
   #c[G]Hajný jde #c[D]sklesle #c[C]lesní #c[G]tišinou\
@@ -35,7 +35,5 @@
   #c[G]jestli jsou to #c[D]zmije nebo #c[C]schizofréni#c[G]e.
 ]
 
-#chorus[
-  Protože hů a hů...
-]
+#chorus(ref: <sovy-v-mazutu-chorus>)
 

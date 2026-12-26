@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Zítra ráno v pět],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=8c1PG8qibuc",
   doc,
 )
 

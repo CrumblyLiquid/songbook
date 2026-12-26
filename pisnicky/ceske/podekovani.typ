@@ -55,7 +55,7 @@
     #rep[C F]
     C  F  G  C
   ]
-]
+]<podekovani-solo>
 
 #verse[
   #c[E]Poděkujme #c[A]jak děti #c[H]za jabl#c[E]ko,\
@@ -64,12 +64,7 @@
   #c[C]že nás měl #c[F]čas jak #c[C]rybář rybu #c[F]v sí#c[C]ti.#c[F]
 ]
 
-#solo[
-  #rep[
-    #rep[C F]
-    C  F  G  C
-  ]
-]
+#solo(ref: <podekovani-solo>)
 
 #verse[
   #c[D]Poděkujme #c[G]jak děti #c[A]za jabl#c[D]ko.

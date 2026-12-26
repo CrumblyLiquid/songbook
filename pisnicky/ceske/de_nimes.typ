@@ -22,18 +22,18 @@
 ]
 
 #chorus[
-  #c[Ami]Cette chanson jamais été chantée #c[Dmi]comme il faut, c'est ça.\
+  #snip[#c[Ami]Cette chanson jamais été chantée] #c[Dmi]comme il faut, c'est ça.\
   Mais #c[G]si tu veux, nous tous les deux pou#c[Ami]vons le faire, comme ça.\
   La tranquillité, c'est ce qu'on cherche on #c[Dmi]dit: Puisse-t-elle venir!\
   On #c[G]dit que tout est difficile mais, #c[Ami]qu'est-ce que ça veut dire.
-]
+]<de-nimes-chorus>
 
 #chorus[
-  #c[Ami]Zouvám si pár #c[Dmi]těžkejch bot\
+  #snip[#c[Ami]Zouvám si pár #c[Dmi]těžkejch bot]\
   si #c[G]ve vesmíru můj #c[Ami]pevnej bod.\
   A #c[Ami]sukně kasám, je #c[Dmi]blízko brod\
   a #c[G]pryč je, co kdo #c[Ami]zbod.
-]
+]<de-nimes-chorus-2>
 
 #verse[
   Jen hlesnu od dveří\
@@ -46,13 +46,9 @@
   hajej a nynej.
 ]
 
-#chorus[
-  Cette chanson jamais été chantée...
-]
+#chorus(ref: <de-nimes-chorus>)
 
-#chorus[
-  Zouvám si pár těžkejch bot...
-]
+#chorus(ref: <de-nimes-chorus-2>)
 
 #verse[
   Očima uhla jsem\
@@ -65,10 +61,6 @@
   tak už to bejvá.
 ]
 
-#chorus[
-  Cette chanson jamais été chantée...
-]
+#chorus(ref: <de-nimes-chorus>)
 
-#chorus[
-  Zouvám si pár těžkejch bot...
-]
+#chorus(ref: <de-nimes-chorus-2>)

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Když mě brali za vojáka],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=W8MZAVqKnNA",
   doc,
 )
 

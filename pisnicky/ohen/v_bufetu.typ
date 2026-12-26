@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [V bufetu],
   author: [Karel Plíhal],
+  url: "https://www.youtube.com/watch?v=qwQpCa_FGZk",
   doc,
 )
 
@@ -21,7 +22,7 @@
   vrhnul se v zoufalosti ze psacího stolu.
 ]
 #chorus[
-  #c[F]Srdce má #c[G]rozervané #c[C]na had#c[Ami]ry\
+  #snip[#c[F]Srdce má #c[G]rozervané] #c[C]na had#c[Ami]ry\
   #c[Dmi]pro jednu #c[E]trpaslici #c[Ami]ze sádry,\
   #c[G\#7]byla tak krásná, až se #c[C]věřit nechtě#c[A7]lo,\
   #c[D7]jako by ji uplácal sám #c[G]Michelangelo,\
@@ -30,7 +31,7 @@
   #c[G\#7]tak velkou láskou ji, #c[C]chudák, zahr#c[A7]nul,\
   #c[D7]že by se i kámen #c[G]nad ním ustrnul,\
   ale sádra #c[C]ne.
-]
+]<v-bufetu-chorus>
 #verse[
   Tak, prosím, nechte toho Ondřeje,\
   jen ať si dá, co hrdlo ráčí,\
@@ -43,7 +44,5 @@
   koukejte, jak mu jedou laskonky a chlebíčky,\
   než končit s životem, je lepší dostat průjem.
 ]
-#chorus[
-  Srdce má rozervané...
-]
+#chorus(ref: <v-bufetu-chorus>)
 

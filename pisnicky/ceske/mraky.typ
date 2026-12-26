@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mraky],
   author: [Traband],
+  url: "https://www.youtube.com/watch?v=PfAP8Ysk-sk",
   doc,
 )
 
@@ -14,9 +15,9 @@
 ]
 
 #chorus[
-  #c[E]Jdou, jdou, jdou mraky oblohou #c[A]jdou\
+  #snip[#c[E]Jdou, jdou, jdou] mraky oblohou #c[A]jdou\
   #c[H7]Jdou, jdou, jdou a nikam nedoj#c[E]dou
-]
+]<mraky-chorus>
 
 #verse[
   #c[E]Fotr přišel do města, do fabri#c[G]ky\
@@ -25,9 +26,7 @@
   #c[H7]Nekonečně blbej televizní seriál
 ]
 
-#chorus[
-  Jdou, jdou, jdou...
-]
+#chorus(ref: <mraky-chorus>)
 
 #verse[
   #c[E]Já sedím v teple na prdeli ve svý kancelá#c[G]ři\
@@ -36,9 +35,7 @@
   #c[H7]A stejně nevím, co tu dělám a kdo vlastně jsem
 ]
 
-#chorus[
-  Jdou, jdou, jdou...
-]
+#chorus(ref: <mraky-chorus>)
 
 #verse[
   #c[E]Nechci bejt jako ve větru #c[G]strom\
@@ -47,7 +44,5 @@
   #c[H7]Ať jsem aspoň písek v přesýpacích hodinách
 ]
 
-#chorus[
-  Jdou, jdou, jdou...
-]
+#chorus(ref: <mraky-chorus>)
 

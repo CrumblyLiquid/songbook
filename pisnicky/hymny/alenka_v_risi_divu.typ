@@ -20,11 +20,11 @@
 ]
 
 #chorus[
-  #c[D]My je přeci ne#c[G]zradíme,\
+  #snip[#c[D]My je přeci ne#c[G]zradíme],\
   #c[A]Říši osvo#c[D]bodíme,\
   #c[D]Vorpálový meč #c[G]vezmem žádná řeč,\
   #c[A]Tlachapouda #c[D]skolíme.
-]
+]<alenka-v-risi-divu-chorus>
 
 #verse[
   Stačí nám k tomu odvaha,\
@@ -40,7 +40,5 @@
   zatančíme si Futrovák.
 ]
 
-#chorus[
-  My je přeci nezradíme...
-]
+#chorus(ref: <alenka-v-risi-divu-chorus>)
 

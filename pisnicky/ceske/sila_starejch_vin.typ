@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Síla starejch vín],
   author: [Škwor],
+  url: "https://www.youtube.com/watch?v=WybFA3lZCSA",
   capo: 1,
   doc,
 )
@@ -15,12 +16,12 @@
 ]
 
 #chorus[
-  Že věci #c[G]některý, jsou #c[D]neměnný, jak #c[Emi]síla starejch #c[C]vín.\
+  #snip[Že věci #c[G]některý, jsou #c[D]neměnný], jak #c[Emi]síla starejch #c[C]vín.\
   A někdy je #c[Emi]tma, kolem #c[C]nás to když #c[Emi]zrovna nejsme #c[D]stálí.\
   Najednou #c[G]blízký jsou si #c[D]vzdálený to z #c[Emi]očí kouká #c[C]nám.\
   Tak na chvílí #c[Emi]stůj, vzpomí#c[C]nej,\
   no a #c[Emi]přiznej, taky jsme se #c[D]báli, co bude #c[G]dál.
-]
+]<sila-starejch-vin-chorus>
 
 #verse[
   #c[Emi]Každej ctí asi #c[C]jinej zákon a kdo #c[D]ví, co nám odvahu dává.\
@@ -29,7 +30,5 @@
   #c[Emi]Cos chtěl máš, stejně #c[C]dojdeš k pozná#c[D]ní.
 ]
 
-#chorus[
-  Že věci některý, jsou neměnný...
-]
+#chorus(ref: <sila-starejch-vin-chorus>)
 

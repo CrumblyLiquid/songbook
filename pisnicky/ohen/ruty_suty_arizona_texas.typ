@@ -13,27 +13,23 @@
   #c[G]ležel tam muž #c[D7]v krvi skole#c[G]ný.
 ]
 #chorus[
-  #c[G]Ruty šuty Arizóna, Texas\
+  #snip[#c[G]Ruty šuty Arizóna], Texas\
   #c[G]Ruty šuty Arizóna #c[D7]má.\
   #c[G]jel sem podle #c[G7]hlasu #c[C]a k mému #c[Cmi]úžasu\
   #c[G]ležel tam muž #c[D7]v krvi skole#c[G]ný.
-]
+]<ruty-suty-arizona-texas-chorus>
 #verse[
   Obracím ho k sobě obličejem,\
   poznal sem v něm svého dvojníka,\
   jeho tělo bylo probodáno nožem,\
   teplá krev mu z rány vytéká.
 ]
-#chorus[
-  Ruty šuty Arizóna...
-]
+#chorus(ref: <ruty-suty-arizona-texas-chorus>)
 #verse[
   Pravil ke mně hlasem zmírajícím,\
   Johny příteli můj jediný\
   byla to léčka, já to nevěděl\
   jako starej vůl sem naletěl.
 ]
-#chorus[
-  Ruty šuty Arizóna...
-]
+#chorus(ref: <ruty-suty-arizona-texas-chorus>)
 

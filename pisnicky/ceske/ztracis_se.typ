@@ -28,11 +28,11 @@
 ]
 
 #chorus[
-  #c[G]Ztrácíš se z #c[F]mojí paměti\
+  #snip[#c[G]Ztrácíš se z #c[F]mojí paměti]\
   a lidi #c[C]od nepaměti se znovu #c[G]scházej... jée\
   A #c[G]doufám, že #c[F]stihnem těch pár vět,\
   že #c[C]najdem cestu zpět, tvý oči mi #c[G]scházej... jéjéééééé
-]
+]<ztracis-se-chorus>
 
 #verse[
   A někdy všichni žijem jenom vírou,\
@@ -43,9 +43,7 @@
   čas pluje dál, doufám, že víš... jé
 ]
 
-#chorus[
-  Ztrácíš se z mojí paměti...
-]
+#chorus(ref: <ztracis-se-chorus>)
 
 #for_variant((desktop: colbreak()))
 
@@ -69,13 +67,9 @@
   #c[D]v lepší život doufám.... #c[G]jéé
 ]
 
-#chorus[
-  Ztrácíš se z mojí paměti...
-]
+#chorus(ref: <ztracis-se-chorus>)
 
-#chorus[
-  Ztrácíš se z mojí paměti...
-]
+#chorus(ref: <ztracis-se-chorus>)
 
 #verse[
   \= 4.

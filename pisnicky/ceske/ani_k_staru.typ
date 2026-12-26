@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Ani k stáru],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=hfanHHLUaQI",
   doc,
 )
 
@@ -24,7 +25,7 @@
   dal bych #c[Gmi]si ho ještě jednou, ještě jednou,\
   třeba #c[F]s Vámi, třeba #c[Emi]s Vámi, chcete-#c[C C7]li,\
   třeba #c[F]s Vámi, třeba #c[Emi]s Vámi, chcete-#c[C]li.
-]
+]<ani-k-staru>
 
 #verse[
   Už dlouho šlapu po světě a čekám, co se ještě stane,\
@@ -34,10 +35,8 @@
   už to nedohoním.
 ]
 
-#chorus[
+#chorus(ref: <ani-k-staru>)[
   Ani k stáru...
-
-  ...
 
   třeba #c[F]s Vámi, třeba #c[Emi]s Vámi, chcete-#c[C C7]li,\
   třeba #c[F]s Vámi, milé #c[Emi]dámy, chcete-#c[C]li.

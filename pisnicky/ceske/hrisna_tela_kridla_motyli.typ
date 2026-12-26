@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Hříšná těla, křídla motýlí],
   author: [Aneta Langerová],
+  url: "https://www.youtube.com/watch?v=Ra6xkNT4eCQ",
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.9em),
   doc,
@@ -21,11 +22,11 @@
 ]
 
 #chorus[
-  Vyhni se #c[F\#]botám, který vůní šlapou\
+  #snip[Vyhni se #c[F\#]botám], který vůní šlapou\
   #c[G\#mi]Drtí řádky psané za pou#c[G\#]hou jen skývu málem zlatou\
   #c[C\#mi]Prodají tě do výkladních #c[E]skří#c[H]ní, výstav#c[F\#]ních sí#c[G\#mi]ní\
   A každej #c[E]zvlášť do kapsy #c[H]svý Jeepem si #c[F\#]pádí
-]
+]<hrisna-tela-kridla-motyli-chorus>
 
 #verse[
   Jednou už tě málem měla, za duši tě podržela\
@@ -35,9 +36,7 @@
   Napni slunci křídla motýlí
 ]
 
-#chorus[
-  Vyhni se botám...
-]
+#chorus(ref: <hrisna-tela-kridla-motyli-chorus>)
 
 // TODO: Fix offset
 #verse[

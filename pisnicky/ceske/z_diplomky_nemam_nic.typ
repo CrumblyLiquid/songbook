@@ -24,11 +24,11 @@
 ]
 
 #chorus[
-  #c[B]Nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic,\
+  #snip[#c[B]Nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic],\
   #c[C7]a tak zpívám #c[F]z plných #c[B]plic, nanana nana\
   že #c[B]nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic,\
   to #c[C7]bude sranda #c[F]u stát#c[B]nic. Nanana.
-]
+]<z-diplomky-nemam-nic-chorus>
 
 #verse[
   #c[B]Seřa#c[B/D]dil jsem #c[D\#]koře#c[F7]ní\
@@ -44,9 +44,7 @@
   ale #c[D\#]z diplomky #c[F]nemám #c[B]nic. Nanana nanana.
 ]
 
-#chorus[
-  Nic, nic, nemám nic...
-]
+#chorus(ref: <z-diplomky-nemam-nic-chorus>)
 
 #bridge[
   #c[D]Termín se neúprosně #c[Gmi]blíží,\
@@ -69,9 +67,7 @@
   #c[B]dal jsem dohromady úvod, kterej jsem vzápětí smazal.
 ]
 
-#chorus[
-  Nic, nic, nemám nic...
-]
+#chorus(ref: <z-diplomky-nemam-nic-chorus>)
 
 #chorus[
   #c[B]Nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic,\

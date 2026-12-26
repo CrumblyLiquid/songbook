@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Želva],
   author: [Olympic],
+  url: "https://www.youtube.com/watch?v=EeWbdKi8e_U",
   transpose: -5,
   doc,
 )
@@ -24,15 +25,13 @@
 ]
 
 #chorus[
-  #c[G]Když si #c[D]někdo #c[C]pozor ne#c[G]dá\
+  #snip[#c[G]Když si #c[D]někdo #c[C]pozor ne#c[G]dá]\
   #c[G]Jak se #c[D]vlastně #c[C]želva hle#c[G]dá\
   #c[C]Ona ho na něco nachy#c[D]tá\
   #c[C]I když si to pozděj' vyčí#c[D]tá
-]
+]<zelva-chorus>
 
-#chorus[
-  Když si někdo pozor nedá...
-]
+#chorus(ref: <zelva-chorus>)
 
 #verse[
   #c[G]Né moc #c[C]lehce se #c[G]želva #c[C]po dně hon#c[G]í#c[C G C]\

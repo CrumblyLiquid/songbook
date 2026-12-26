@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Dva roky prázdnin],
   author: [Karel Černoch],
+  url: "https://www.youtube.com/watch?v=PnMP2J31g3w",
   doc,
 )
 

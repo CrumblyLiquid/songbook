@@ -8,11 +8,11 @@
 )
 
 #chorus[
-  #c[F6]Víš, já popravdě #c[B]nikdy nebyl na rande, co\
+  #snip[#c[F6]Víš, já popravdě #c[B]nikdy nebyl na rande], co\
   #c[Dmi]by se povedlo, co by se #c[C]povedlo, tak\
   #c[F6]víš to s jistotou, že #c[B]chceš jít s touhle předtuchou, však\
   #c[Dmi]tentokrát bych #c[B]zkusil rád to #c[C]nezvo#c[F]rat.\
-]
+]<rande-chorus>
 
 #verse[
   #c[F6]Víš, já poprvé #c[B]byl na rande s Eliškou, co\
@@ -21,9 +21,7 @@
   já #c[Dmi]z nervozity #c[B]poblil ji už #c[C]u dve#c[F]ří. (A šel domů.)\
 ]
 
-#chorus[
-  Víš, já popravdě nikdy nebyl na rande...
-]
+#chorus(ref: <rande-chorus>)
 
 #verse[
   #c[F6]Rande s Alicí #c[B]v pivnici přes ulici šlo\
@@ -32,9 +30,7 @@
   #c[Dmi]probudil jsem #c[B]se jen ve svý #c[C]koši#c[F]li. (U Billy.)
 ]
 
-#chorus[
-  Víš, já popravdě nikdy nebyl na rande...
-]
+#chorus(ref: <rande-chorus>)
 
 #bridge[
   #strong[
@@ -54,6 +50,4 @@
   #c[Dmi]záchodovým #c[B]okýnkem se #c[C]oddál#c[F]il. (#c[C]Takže vlastně ještě jedno z lepších rande.)
 ]
 
-#chorus[
-  Víš, já popravdě nikdy nebyl na rande...
-]
+#chorus(ref: <rande-chorus>)

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Dajána],
   author: [Zdeněk Borovec],
+  url: "https://www.youtube.com/watch?v=Gk08u7pC9y4",
   doc,
 )
 

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Voda živá],
   author: [Aneta Langerová],
+  url: "https://www.youtube.com/watch?v=PX1QsCjyg44",
   doc,
 )
 
@@ -20,11 +21,11 @@
 ]
 
 #chorus[
-  Ve mně navždy zů#c[F]stává tvoje voda ži#c[C]vá\
+  #snip[Ve mně navždy zů#c[F]stává] tvoje voda ži#c[C]vá\
   Uvnitř odpočí#c[Dmi]vá, čistá a důvěři#c[B]vá #c[C]\
   Ve mně navždy zů#c[F]stává tvoje voda ži#c[C]vá\
   Tiše odplou#c[Dmi]vá, čistá a důvěři#c[B]vá #c[C]
-]
+]<voda-ziva-chorus>
 
 #verse[
   Když končí se den a usne má zem, nevnímám čas\
@@ -32,11 +33,7 @@
   Zdá se nezbylo nic, jenže čím dál tím víc
 ]
 
-#chorus[
-  Ve mně navždy zůstává...
-]
+#chorus(ref: <voda-ziva-chorus>)
 
-#chorus[
-  Ve mně navždy zůstává...
-]
+#chorus(ref: <voda-ziva-chorus>)
 

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Yesterday],
   author: [The Beatles],
+  url: "https://www.youtube.com/watch?v=NrgmdOz227I",
   doc,
 )
 

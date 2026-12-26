@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Milenci v texaskách],
   author: [Josef Zíma a Karel Štědrý],
+  url: "https://www.youtube.com/watch?v=Uo0zjaV9owY",
   doc,
 )
 

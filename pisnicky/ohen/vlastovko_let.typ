@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Vlaštovko leť],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=S9yaXm3a3D0",
   doc,
 )
 

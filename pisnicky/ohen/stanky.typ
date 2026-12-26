@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Stánky],
   author: [František Nedvěd],
+  url: "https://www.youtube.com/watch?v=Wsk0HBoADVE",
   doc,
 )
 
@@ -19,10 +20,10 @@
 ]
 
 #chorus[
-  #c[D7]Jen #c[G]zahlídli svět, maj' #c[A]na duši vrásky,\
+  #snip[#c[D7]Jen #c[G]zahlídli svět, maj' #c[A]na duši vrásky],\
   tak #c[D]málo je, #c[Gmi]málo je lásky,\
   #c[D]ztracená víra #c[A]hrozny z vinic neposbí#c[D]rá.
-]
+]<stanky-chorus>
 
 #verse[
   U stánků na levnou krásu\
@@ -30,7 +31,5 @@
   poznávám, jak málo jsme jim stačili dát.
 ]
 
-#chorus[
-  Jen zahlídli svět...
-]
+#chorus(ref: <stanky-chorus>)
 

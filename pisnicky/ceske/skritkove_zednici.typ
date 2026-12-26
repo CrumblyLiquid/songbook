@@ -17,7 +17,7 @@
 ]
 
 #chorus[
-  #c[C]Šupy dupy dup, #c[Ami]raz dva tři hej rup!
+  #snip[#c[C]Šupy dupy dup], #c[Ami]raz dva tři hej rup!
   #c[F]Pidimužík #c[G]pracuje.\
   #c[C]Šupy dupy dup, #c[Ami]raz dva tři hej rup!
   #c[F]Pidimu#c[G]žík #c[C]kutá.\
@@ -25,7 +25,7 @@
   #c[F]všechno krásně #c[G]zpracuje,\
   #c[C]Šupy dupy dup, #c[Ami]raz dva tři hej rup!
   #c[F]Nebozíz#c[G]kem #c[C]vrtá.
-]
+]<skritkove-zednici-chorus>
 
 #section[
   _#c[F]Ať mistr šindelář koná své dílo.\
@@ -34,9 +34,7 @@
   #c[D7]mistr to provede #c[G7]způsobem střelným._
 ]
 
-#chorus[
-  Šupy dupy dup...
-]
+#chorus(ref: <skritkove-zednici-chorus>)
 
 #verse[
   #rep[#c[C]Skřítkové, #c[F]zedníci #c[C]zanechte #c[G]spánku.]\

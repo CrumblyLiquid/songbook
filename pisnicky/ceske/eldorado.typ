@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Eldorádo],
   author: [Waldemar Matuška],
+  url: "https://www.youtube.com/watch?v=ZqK8BXbh7yg",
   font_size: (desktop: 0.99em),
   doc,
 )
@@ -20,7 +21,7 @@
 #chorus[
   #c[Ami]Jít a hledat Eldo#c[G]rádo, zbave#c[C]né vší #c[D]bídy člově#c[G]čí,#c[E]\
   #c[Ami]jít a hledat Eldo#c[G]rádo, kde je #c[C]láska, #c[D]mír a bezpe#c[Emi]čí.
-]
+]<eldorado-chorus>
 
 // TODO: Scoped transposition
 #transpose_offset(2)[
@@ -29,10 +30,7 @@
   #c[Ami]spíš než #c[C]zlatonosný #c[D]štít, #c[F]nám dnes #c[C]rozum káže #c[G]jít.#c[E]
 ]
 
-#chorus[
-  #c[Ami]Jít a hledat Eldo#c[G]rádo, zbave#c[C]né vší #c[D]bídy člově#c[G]čí,#c[E]\
-  #c[Ami]jít a hledat Eldo#c[G]rádo, kde je #c[C]láska, #c[D]mír a bezpe#c[Emi]čí.
-]
+#chorus(ref: <eldorado-chorus>)
 
 // TODO: Recitation block
 #section[

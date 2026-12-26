@@ -10,7 +10,7 @@
 
 
 #chorus[
-  #c[E]Ná, na ná na, #c[G]ná na ná,\
+  #snip[#c[E]Ná, na ná na, #c[G]ná na ná],\
   #c[D]ná na ná na ná na ná na, #c[E]ná na ná na ná na ná na,\
   #c[E]ná, na ná na, #c[G]ná na ná,\
   #c[D]ná na ná na, na na, #c[A]na.
@@ -44,9 +44,7 @@
   #c[D]trojka byla by fakt #c[E]fajn.
 ] <netusim-netusim>
 
-#chorus[
-  Ná, na ná na, ná na ná...
-]
+#chorus(ref: <netusim-na>)
 
 #verse[
   #c[E]Jste jen nervózní, #c[G]já Vám zcela rozumím,\

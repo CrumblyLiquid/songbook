@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Na hotelu v Olomouci],
   author: [Petr Hapka],
+  url: "https://www.youtube.com/watch?v=qQBjgwpaG0A",
   doc,
 )
 

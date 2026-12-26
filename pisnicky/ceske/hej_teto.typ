@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Hej teto!],
   author: [Michal Horák],
+  url: "https://www.youtube.com/watch?v=cAQgH_gjY7E",
   doc,
 )
 
@@ -35,14 +36,14 @@
 )
 
 #chorus[
-  #c[F]Hej teto! #c[C]Já ho zabil.\
+  #snip[#c[F]Hej teto! #c[C]Já ho zabil].\
   #c[E7]Už se to nestane,\
   #c[Ami]jo, ten už asi nevstane.\
   Hej teto! Nekřič na mě.\
   Já ho prostě neviděl,\
   už dost jsem se nastyděl.\
   Hej #c[F]teto!#c[C E7 Ami F C E7]
-]
+]<hej-teto-chorus>
 
 #grid(
   columns: for_variant((desktop: 2, mobile: 1)),
@@ -72,9 +73,7 @@
   ],
 )
 
-#chorus[
-  Hej teto! Já ho zabil...
-]
+#chorus(ref: <hej-teto-chorus>)
 
 #chorus[
   Hej teto! Já ho fakt zabil.\
@@ -85,6 +84,4 @@
   připnout na lednici.
 ]
 
-#chorus[
-  Hej teto! Já ho zabil...
-]
+#chorus(ref: <hej-teto-chorus>)

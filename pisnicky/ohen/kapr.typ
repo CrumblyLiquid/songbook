@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Kapr],
   author: [],
+  url: "https://www.youtube.com/watch?v=deYIEKn9gTc",
   doc,
 )
 
@@ -16,14 +17,14 @@
     #c[C]Šplouchy-šplouchy, štika žere mou#c[Dmi]chy,\
     žbluňky-žbluň#c[G7]ky, a kapr meruň#c[C]ky.
   ]
-]
+]<karp>
 
 #verse[
   Nevylézej, kapře milý, je tam velké vlnobití,\
   chlupy vodě se naježily, mohl by ses utopiti.
 ]
 
-#chorus[
+#chorus(ref: <kapr>)[
   Šplouchy-šplouchy...
 ]
 

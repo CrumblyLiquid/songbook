@@ -14,9 +14,9 @@
 }
 
 #solo[
-  #c[Dmi Ami B F Dmi Ami B F]Óóó...\
+  #snip[#c[Dmi Ami B F Dmi Ami B F]Óóó]...\
   #c[Dmi Ami B F Dmi Ami F G A]óóó...
-]
+]<vlastovky-solo>
 
 #verse[
   #c[Dmi]Každé jaro #c[Ami]z velké dáli,\
@@ -46,9 +46,7 @@
   kde je #c[C]možné odpoči#c[Ami]nout.
 ]
 
-#solo[
-  Óóó...
-]
+#solo(ref: <vlastovky-solo>)
 
 #verse[
   Jsme z #c[Dmi]míst, která jsme #c[Ami]zabydlili,\
@@ -108,7 +106,7 @@
   na cestách #c[Fmaj7]domů,\
   v korunách #c[Dmi]stromů,\
   kde je #c[C]možné odpoči#c[Ami]nout.
-]
+]<vlastovky-chorus>
 
 #chorus[
   #c[Dmi]Tam v dalekých krajích,\
@@ -118,14 +116,6 @@
   které je nutné přelétnout.
 ]
 
-#chorus[
-  Tam v nebeských stezkách,\
-  v zářících hvězdách,\
-  na cestách domů,\
-  v korunách stromů,\
-  kde je možné odpočinout.
-]
+#chorus(ref: <vlastovky-chorus>)
 
-#solo[
-  Óóó...
-]
+#solo(ref: <vlastovky-solo>)

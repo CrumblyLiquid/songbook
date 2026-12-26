@@ -21,10 +21,10 @@
 ]
 
 #chorus[
-  #c[D]Fly away on my Zephyr. #c[G]I feel it #c[A]more than ever\
+  #snip[#c[D]Fly away on my Zephyr]. #c[G]I feel it #c[A]more than ever\
   #c[D]And in this perfect weather. #c[G]We’ll find a #c[A]place together\
   #c[Ami]Fly #c[G]on... #c[Emi]my #c[F]wind
-]
+]<zephyr-song-chorus>
 
 #verse[
   Rebel and a liberator. Find a way to be a skater\
@@ -32,18 +32,14 @@
   Take a look it’s on display... for you. Comin’ down, no not today
 ]
 
-#chorus[
-  Fly away on my Zephyr...
-]
+#chorus(ref: <zephyr-song-chorus>)
 
 #bridge[
   #c[D]In the water where I centre my emotion. #c[G]All the world can #c[A]pass me by\
   #c[D]Fly away on my Zephyr. #c[G]We’ll find a #c[A]place together
 ]
 
-#chorus[
-  Fly away on my Zephyr...
-]
+#chorus(ref: <zephyr-song-chorus>)
 
 #bridge[
   In the water where I centre my emotion. All the world can pass me by\

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mackie Messer],
   author: [Miloš Kopecký],
+  url: "https://www.youtube.com/watch?v=C22WljLi8S8",
   doc,
 )
 
@@ -11,7 +12,7 @@
   a z těch #c[D9]zubů čiší #c[Gmaj7]strach.\
   Mackie #c[Emi]Messer, #c[Bdim]ach můj #c[Ami7]bože,\
   kdo do#c[D9]káže, že je #c[Gmaj7]vrah.
-]
+]<mackie-messer-verse>
 
 #verse[
   Na ná#c[Gmaj7]břeží řeky #c[Ami7]Temže\
@@ -48,10 +49,5 @@
   Mackie #c[D9]ji však nechce #c[Gmaj7]znát.
 ]
 
-#verse[
-  Žralok #c[Gmaj7]zuby má jak #c[Ami7]nože\
-  a z těch #c[D9]zubů čiší #c[Gmaj7]strach.\
-  Mackie #c[Emi]Messer, #c[Bdim]ach můj #c[Ami7]bože,\
-  kdo do#c[D9]káže, že je #c[Gmaj7]vrah.
-]
+#verse(ref: <mackie-messer-verse>)
 

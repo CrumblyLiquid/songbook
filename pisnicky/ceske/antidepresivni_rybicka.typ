@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Antidepresivní rybička],
   author: [Vypsaná fiXa],
+  url: "https://www.youtube.com/watch?v=dyzFmLE0Wmw",
   doc,
 )
 
@@ -20,9 +21,11 @@
 ]
 
 #chorus[
-  A ona #c[C]plave z modřiny #c[G]do modřiny\
-  a #c[Ami]vygumuje je #c[D]uplně všechny\
-  a #c[C]tvoje vnitřní orgány #c[G]tolerují tvoje rebelst#c[Ami]ví #c[D]hu!
+  #secondary[
+    A ona #c[C]plave z modřiny #c[G]do modřiny\
+    a #c[Ami]vygumuje je #c[D]uplně všechny\
+    a #c[C]tvoje vnitřní orgány #c[G]tolerují tvoje rebelst#c[Ami]ví #c[D]hu!
+  ]
 ]
 
 #verse[
@@ -33,9 +36,11 @@
 ]
 
 #chorus[
-  Ona je #c[C]rebel, kouří i #c[G]na zastávce.\
-  Jí to #c[Ami]chutná #c[D]v týhle válce\
-  a #c[C]její vnitřní orgány #c[G]tolerují její rebelst#c[Ami]ví.
+  #secondary[
+    Ona je #c[C]rebel, kouří i #c[G]na zastávce.\
+    Jí to #c[Ami]chutná #c[D]v týhle válce\
+    a #c[C]její vnitřní orgány #c[G]tolerují její rebelst#c[Ami]ví.
+  ]
 ]<antidepresivni-rybicka-rebel>
 
 #chorus(ref: <antidepresivni-rybicka-rebel>)[
@@ -43,9 +48,11 @@
 ]
 
 #chorus[
-  A potom #c[C]přijde DJ #c[G]PUNK,\
-  bude to #c[Ami]nejlepší herec a #c[D]další\
-  a #c[C]celej under#c[G]ground i ryba #c[Ami]pod monopolem. #c[D]
+  #secondary[
+    A potom #c[C]přijde DJ #c[G]PUNK,\
+    bude to #c[Ami]nejlepší herec a #c[D]další\
+    a #c[C]celej under#c[G]ground i ryba #c[Ami]pod monopolem. #c[D]
+  ]
 ]<antidepresivni-rybicka-djpunk>
 
 #chorus(ref: <antidepresivni-rybicka-djpunk>)[

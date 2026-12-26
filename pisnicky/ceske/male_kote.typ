@@ -34,11 +34,11 @@
 ]
 
 #chorus[
-  #c[D]Hoši a #c[G]děvčata, #c[D]pěstujte #c[A7]koťata,\
+  #snip[#c[D]Hoši a #c[G]děvčata], #c[D]pěstujte #c[A7]koťata,\
   #c[D]země je #c[G]kulatá a #c[D]místa #c[A7]je tu #c[D]dost.\
   #c[D]Kotě je #c[G]solidní, #c[D]nervy vám #c[A7]uklidní,\
   #c[D]nebuďte #c[G]nevlídní a #c[D]hned vás #c[A7]přejde #c[D]zlost.
-]
+]<male-kote-chorus>
 
 #verse[
   \= 1.
@@ -46,17 +46,13 @@
 
 #verse[
   \= 2.
-]
+]<male-kote-verse>
 
-#chorus[
-  Hoši a děvčata...
-]
+#chorus(ref: <male-kote-chorus>)
 
 #verse[
   \= 1.\
 ]
 
-#verse[
-  \= 2.
-]
+#verse(ref: <male-kote-verse>)
 

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Lízátko],
   author: [Ivan Mládek],
+  url: "https://www.youtube.com/watch?v=XlK_aqHZW1k",
   doc,
 )
 

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Já s tebou žít nebudu],
   author: [Nerez],
+  url: "https://www.youtube.com/watch?v=d_ZR_vBMS_I",
   doc,
 )
 

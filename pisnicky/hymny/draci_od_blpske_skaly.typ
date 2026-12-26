@@ -6,11 +6,11 @@
 )
 
 #chorus[
-  #c[G]Ostrov kdesi #c[Hmi]v dáli #c[C]od pradávna #c[G]stál,\
+  #snip[#c[G]Ostrov kdesi #c[Hmi]v dáli #c[C]od pradávna #c[G]stál],\
   #c[G]severně jen #c[G]bezna#c[Emi]děj a #c[A7]krutý vítr #c[D7]vál.\
   #c[G]Na ostrově #c[Hmi]v dáli #c[C]žít se přesto #c[G]dá,\
   #c[C]díky drakům #c[G]panu#c[Emi]je tu #c[A7]dobrá #c[D7]nála#c[G]da.
-]
+]<draci-od-blpske-skaly-chorus>
 
 #verse[
   #c[G]Kdysi v dávných #c[Hmi]dobách jsme #c[C]s draky válči#c[G]li,\
@@ -21,9 +21,7 @@
   #c[C]musíme je #c[G]ubrá#c[Emi]nit, kdo #c[A7]ty dva #c[D7]přemů#c[G]že?
 ]
 
-#chorus[
-  Ostrov kdesi v dáli od pradávna stál...
-]
+#chorus(ref: <draci-od-blpske-skaly-chorus>)
 
 #verse[
   #c[G]Silák Ondra #c[Hmi]svalstvem svým #c[C]lotry poko#c[G]ří,\
@@ -36,6 +34,4 @@
   #c[C]a nakonec #c[G]s Krkou#c[Emi]nem ce#c[A7]lý den #c[D7]zachrá#c[G]ní.
 ]
 
-#chorus[
-  Ostrov kdesi v dáli od pradávna stál...
-]
+#chorus(ref: <draci-od-blpske-skaly-chorus>)

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Proklínám],
   author: [Janek Ledecký],
+  url: "https://www.youtube.com/watch?v=osXhFxZoqc0",
   doc,
 )
 

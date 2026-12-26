@@ -16,11 +16,11 @@
 ]
 
 #chorus[
-  #c[G]Z ráje, my vyhnaní #c[Emi]z ráje,\
+  #snip[#c[G]Z ráje, my vyhnaní #c[Emi]z ráje],\
   kde není už #c[Ami7]místa, #c[C7]prej něco se #c[G]chystá,#c[D]\
   #c[G]z ráje nablýskaných #c[Emi]plesů,\
   jdem zpátky do #c[Ami7]lesů #c[C7]za nějaký #c[G]čas.#c[D]
-]
+]<jdem-zpatky-do-lesu-chorus>
 
 #verse[
   #c[Ami7]Vlak nám včera ujel #c[D]ze stanice do ne#c[G]be,\
@@ -29,9 +29,7 @@
   i #c[Ami7]pes, kterej chce přízeň, napřed #c[D]svýho pána popro#c[G]sí.#c[D]
 ]
 
-#chorus[
-  Z ráje, my vyhnaní z ráje...
-]
+#chorus(ref: <jdem-zpatky-do-lesu-chorus>)
 
 #verse[
   #c[Ami7]Už tě vidím z dálky, jak #c[D]máváš na mě koru#c[G]nou,\
@@ -40,10 +38,6 @@
   #c[Ami7]v ráji není místa, možná #c[D]v pekle se nás zasta#c[G]nou.#c[D]
 ]
 
-#chorus[
-  Z ráje, my vyhnaní z ráje...
-]
+#chorus(ref: <jdem-zpatky-do-lesu-chorus>)
 
-#chorus[
-  Z ráje, my vyhnaní z ráje...
-]
+#chorus(ref: <jdem-zpatky-do-lesu-chorus>)

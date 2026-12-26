@@ -20,11 +20,11 @@
 ]
 
 #chorus[
-  Tak #c[Hmi]hrajeme dál, tak #c[A]hrajeme dál,\
+  #snip[Tak #c[Hmi]hrajeme dál], tak #c[A]hrajeme dál,\
   #c[D]ať už jsme #c[G]banditi, #c[D]šerif či #c[A]vice,\
   #c[Hmi]když přijdu o život, #c[A]tak sper to ďas,\
   #c[D]když někdo #c[G]prohraje, karty #c[A]rozdáme #c[D]zas.
-]
+]<divoky-zapad-chorus>
 
 #verse[
   Na divokém západě je pravé poledne,\
@@ -40,7 +40,5 @@
   pak lízne si Wells Fargo a zase vyhrál.
 ]
 
-#chorus[
-  Tak hrajeme dál...
-]
+#chorus(ref: <divoky-zapad-chorus>)
 

@@ -8,13 +8,13 @@
 
 
 #chorus[
-  #c[F\#mi]Projděte dům do všech #c[Hmi]koutů\
+  #snip[#c[F\#mi]Projděte dům do všech #c[Hmi]koutů]\
   #c[E]Najdete stín a jen #c[A]stín\
   #c[F\#mi]Dvě malá křídla tu #c[H]nejsou\
   Byla tu #c[E]málem a #c[D]nejsou\
   Kudy jen #c[A]bloudí a #c[D]kde jsou\
   Hnízdo je #c[Hmi]prázdné, tichý #c[F\#]klín.
-]
+]<dve-mala-kridla-chorus>
 
 #verse[
   #c[Hmi]Kdo viděl #c[E]dívku něžnou\
@@ -25,9 +25,7 @@
   #c[A]A teď se #c[C\#]hříchem zdá.
 ]
 
-#chorus[
-  Projděte dům do všech koutů...
-]
+#chorus(ref: <dve-mala-kridla-chorus>)
 
 
 #grid(

@@ -13,8 +13,8 @@
 ]
 
 #chorus[
-  Auííí...
-]
+  #snip[Auííí]
+]<serchan-uz-dnes-spi-chorus>
 
 #verse[
   Akéla, Balú, Baghíra, Háthí,\
@@ -23,9 +23,7 @@
   i Káá už dneska spí.
 ]
 
-#chorus[
-  Auííí
-]
+#chorus(ref: <serchan-uz-dnes-spi-chorus>)
 
 #verse[
   Tak honem spáti a žádné strachy,\
@@ -34,7 +32,5 @@
   vždyť Šerchán už dnes spí.
 ]
 
-#chorus[
-  Auííí...
-]
+#chorus(ref: <serchan-uz-dnes-spi-chorus>)
 

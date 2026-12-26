@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Včelín],
   author: [Čechomor],
+  url: "https://www.youtube.com/watch?v=0jloQtMSWaI",
   doc,
 )
 

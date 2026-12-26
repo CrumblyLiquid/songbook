@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Ho Ho Watanay],
   author: [Žalman \& spol.],
+  url: "https://www.youtube.com/watch?v=lG_odw0zsIs",
   doc,
 )
 

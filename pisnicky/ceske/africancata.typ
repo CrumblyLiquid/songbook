@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Afričančata],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=H4QwmmdGgnU",
   doc,
 )
 

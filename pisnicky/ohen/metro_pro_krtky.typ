@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Metro pro krtky],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=aotpwdb-fXk",
   doc,
 )
 
@@ -14,8 +15,8 @@
 ]
 
 #chorus[
-  Rrr...
-]
+  #snip[Rrr]...
+]<rrr>
 
 #verse[
   Každý, kdo si zaplatí, ohoho,\
@@ -24,7 +25,4 @@
   dál už musí každý pěšky, jé.
 ]
 
-#chorus[
-  Rrr...
-]
-
+#chorus(ref: <rrr>)

@@ -15,10 +15,10 @@
 ]
 
 #chorus[
-  #c[G\#]Medvídek z Bogoty #c[C]usnul a sní ... #c[G\#]na kříži z Golgoty #c[C]spí.\
+  #snip[#c[G\#]Medvídek z Bogoty #c[C]usnul a sní] ... #c[G\#]na kříži z Golgoty #c[C]spí.\
   Za třicet #c[Dmi]stříbrných ... z medvídka #c[G]padá sníh\
   no a ti #c[F]římští psi ... ho sjíždě#c[G]jí na saních o Vánocí#c[C]ch.
-]
+]<medvidek-chorus>
 
 #verse[
   Nesvatá hodina, medvídka proklíná, že odhodil korunu bez trnů. \
@@ -28,9 +28,7 @@
   nikdo se nedoví ... o svatozáři trnový.
 ]
 
-#chorus[
-  Medvídek z Bogoty usnul a sní...
-]
+#chorus(ref: <medvidek-chorus>)
 
 #bridge[
   #c[C]Medvídku probuď se, prober se vstaň, \
@@ -41,7 +39,5 @@
   Maxipes #c[F]Herodes vánoční #c[G]slib dal dnes.
 ]
 
-#chorus[
-  Medvídek z Bogoty usnul a sní...
-]
+#chorus(ref: <medvidek-chorus>)
 

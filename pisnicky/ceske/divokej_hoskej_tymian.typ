@@ -26,9 +26,9 @@
 
 
 #chorus[
-  #c[D7]Podí#c[G]vej, jak málo #c[D]stačí, když do #c[G]vázy natr#c[F\#mi7]hám\
+  #snip[#c[D7]Podí#c[G]vej, jak málo #c[D]stačí], když do #c[G]vázy natr#c[F\#mi7]hám\
   bílou #c[Emi]nocí k milo#c[G]vání z hor di#c[D]vokej #c[G]tymi#c[D]án.
-]
+]<divokej-hoskej-tymian-chorus>
 
 
 #verse[
@@ -39,6 +39,4 @@
   z hor divokej tymián.
 ]
 
-#chorus[
-  Podívej, jak málo stačí...
-]
+#chorus(ref: <divokej-hoskej-tymian-chorus>)

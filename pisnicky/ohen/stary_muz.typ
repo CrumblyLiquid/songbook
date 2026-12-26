@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Starý muž],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=IRcCN8r4smc",
   doc,
 )
 

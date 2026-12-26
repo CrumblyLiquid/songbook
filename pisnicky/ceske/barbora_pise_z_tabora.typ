@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Barbora píše z tábora],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=sUAdhGo1bes",
   font_size: (desktop: 0.95em),
   line_spacing: (desktop: 0.5em),
   doc,
@@ -27,13 +28,13 @@
 ]
 
 #chorus[
-  Proč jsem se #c[Emi]nenarodila #c[A]o pár let #c[D]dřív?\
+  #snip[Proč jsem se #c[Emi]nenarodila] #c[A]o pár let #c[D]dřív?\
   #c[Hmi]Dneska bych #c[Emi]krásně chodila #c[A]se Štefanem, co #c[D]řiká si Stýv.\
   #c[D7]Proč jste mě #c[Emi]prostě neměli
   #c[A]o pár let #c[Dsus2]dří#c[D]ve?\
   #c[Hmi]Řekla bych: "#c[Emi]Nebuď nesmělý,
   #c[Asus2]lí#c[A]bej mě #c[Dsus4]Stý#c[D]ve."
-]
+]<barbora-pise-z-tabora-chorus>
 
 #verse[
   Závěrem dopisu ještě trochu popisu:\
@@ -44,9 +45,7 @@
   prostě nechápu.
 ]
 
-#chorus[
-  Proč jsem se nenarodila...
-]
+#chorus(ref: <barbora-pise-z-tabora-chorus>)
 
 #verse[
   Pošlete dvě tři sta, jsem bez peněz dočista.\
@@ -57,8 +56,8 @@
   už jsem prostě nemožná.
 ]
 
-#chorus[
-  Proč jsem se nenarodila,\
-  nenarodila dřív?
+#chorus(ref: <barbora-pise-z-tabora-chorus>)[
+  Proč jsem se #c[Emi]nenarodila,\
+  #c[A]nenarodila #c[D]dřív?
 ]
 

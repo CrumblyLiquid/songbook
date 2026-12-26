@@ -40,13 +40,13 @@
 ]
 
 #chorus[
-  Já #c[C]mám Marie #c[E]rád,\
+  #snip[Já #c[C]mám Marie #c[E]rád],\
   když má #c[F]moje bytí #c[G]spád\
   býti #c[C]věčně na ces#c[E]tách\
   a k ránu #c[F]spícím plícím #c[G]život vdechovat.\
   #c[C]Nechtěj mě #c[E]milovat,\
   #c[F]nechtěj mě milovat, #c[G]nechtěj mě milovat.
-]
+]<marie-chorus>
 
 #verse[
   Copak #c[C]nemůže být mezi #c[E]ženou a mužem\
@@ -61,10 +61,6 @@
   ]
 ]
 
-#chorus[
-  Já mám Marie rád...
-]
+#chorus(ref: <marie-chorus>)
 
-#chorus[
-  Já mám Marie rád...
-]
+#chorus(ref: <marie-chorus>)

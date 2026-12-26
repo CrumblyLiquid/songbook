@@ -2,6 +2,7 @@
 
 #show: doc => song(
   title: [Narnijská (2022)],
+  font_size: (mobile: 0.99em),
   doc,
 )
 
@@ -20,7 +21,7 @@
   #c[Dmi]čtyři jsou koruny #c[Ami]zlace#c[E]né.\
   *#c[Ami]temnota slábne den #c[E]ode dne,*\
   _#c[E7]lidská krev na trůny #c[Ami]usedne._
-]
+]<narnisjak>
 
 #verse[
   Pod lampou za svítání\
@@ -34,7 +35,7 @@
   do boje s armádou Mirazovou.
 ]
 
-#chorus[
+#chorus(ref: <narnisjak>)[
   ... *Petrův meč Miraze podetne.*
 ]
 
@@ -50,7 +51,7 @@
   za modrou hvězdou.
 ]
 
-#chorus[
+#chorus(ref: <narnisjak>)[
   ... _nad obzorem je další den, vzhůru za Aslanem!_
 ]
 

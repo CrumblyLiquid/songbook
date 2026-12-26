@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Nechte zvony znít],
   author: [Marta Kubišová],
+  url: "https://www.youtube.com/watch?v=pt8cgEmduFk",
   doc,
 )
 
@@ -21,9 +22,9 @@
 ]
 
 #chorus[
-  #c[E]Jen zvony ví, co jsi mi #c[Ami]vzal,#c[Ami7]\
+  #snip[#c[E]Jen zvony ví, co jsi mi #c[Ami]vzal],#c[Ami7]\
   #c[D]jen zvony ví, co bude #c[G]dáááá#c[Dmi]ááááá#c[G]áál.
-]
+]<nechte-zvony-znit-chorus>
 
 
 #verse[
@@ -41,9 +42,7 @@
   C F B G
 ]
 
-#chorus[
-  Jen zvony ví, co jsi mi vzal...
-]
+#chorus(ref: <nechte-zvony-znit-chorus>)
 
 #verse[
   #c[C]Přijde jednou #c[G]skladatel a #c[C]básník,\

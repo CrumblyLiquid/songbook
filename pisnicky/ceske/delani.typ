@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Dělání],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=sh08yMqD64w",
   doc,
 )
 
@@ -15,17 +16,15 @@
 ]
 
 #chorus[
-  #c[C]Dělání, #c[D7]dělání #c[G]všechny smutky #c[C]zahání,\
+  #snip[#c[C]Dělání, #c[D7]dělání] #c[G]všechny smutky #c[C]zahání,\
   #c[Ami]dělání, #c[D7]dělání je #c[G]lék.#c[G7]\
   #c[C]Dělání, #c[D7]dělání #c[G]to nám úsměv #c[C]zachrání,\
   #c[Ami]dělání, #c[D7]dělání je #c[G]lék.
-]
+]<delani-chorus>
 
 #verse[
   \= 1.
 ]
 
-#chorus[
-  Dělání, dělání...
-]
+#chorus(ref: <delani-chorus>)
 

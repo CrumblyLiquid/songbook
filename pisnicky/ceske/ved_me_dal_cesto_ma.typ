@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Veď mě dál, cesto má],
   author: [Pavel Bobek],
+  url: "https://www.youtube.com/watch?v=uMQPsHTDuws",
   doc,
 )
 
@@ -18,9 +19,9 @@
 ]
 
 #chorus[
-  Veď mě #c[G]dál, cesto #c[D]má, veď mě #c[Emi]dál, vždyť i #c[C]já,\
+  #snip[Veď mě #c[G]dál, cesto #c[D]má], veď mě #c[Emi]dál, vždyť i #c[C]já,\
   tam, kde #c[G]končíš, chtěl bych #c[D]dojít, veď mě #c[C]dál, cesto #c[G]má.
-]
+]<ved-me-dal-cesto-ma-chorus>
 
 #verse[
   #c[G]Chodím dlouho, #c[Emi]po všech cestách,\
@@ -30,9 +31,7 @@
 ]
 
 
-#chorus[
-  Veď mě dál, cesto má...
-]
+#chorus(ref: <ved-me-dal-cesto-ma-chorus>)
 
 #bridge[
   #c[Emi]Pak na pat#c[D]ník posled#c[G]ní napíšu křídou\
@@ -41,13 +40,9 @@
   #c[C]dám si bandou #c[G]cvrčků hrát a #c[D]půjdu spát, půjdu #c[D7]spát.
 ]
 
-#chorus[
-  Veď mě dál, cesto má...
-]
+#chorus(ref: <ved-me-dal-cesto-ma-chorus>)
 
-#chorus[
-  Veď mě dál, cesto má...
-]
+#chorus(ref: <ved-me-dal-cesto-ma-chorus>)
 
 #chorus[
   Veď mě #c[C]dál, cesto #c[G]má,\

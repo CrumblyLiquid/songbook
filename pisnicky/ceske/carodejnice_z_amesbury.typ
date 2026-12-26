@@ -3,6 +3,7 @@
 #show: doc => song(
   title: "Čarodějnice z Amesbury",
   author: "Asonance",
+  url: "https://www.youtube.com/watch?v=hqdJUT8Im6U",
   line_spacing: (desktop: 0.5em),
   doc,
 )

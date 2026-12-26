@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Trezor],
   author: [Karel Gott],
+  url: "https://www.youtube.com/watch?v=Jd2p0HmgPBk",
   doc,
 )
 
@@ -14,10 +15,10 @@
 ]
 
 #chorus[
-  Na to že #c[D7]náhodně v krámě vášnivé dámě\
+  #snip[Na to že #c[D7]náhodně v krámě] vášnivé dámě\
   #c[G]padl jsem za tro#c[Emi]fej,\
   #c[A7]tvrdila pevně: přijdu tě levně, #c[D7]nezoufej, ó jé, jé, jé, jé.
-]
+]<trezor-chorus>
 
 #verse[
   #c[G]Jenže potom v naší vile #c[C]chovala se zhůvěřile,\
@@ -26,9 +27,7 @@
   #c[D7]jen hynu bázní, že kasař úlovek #c[C]vráááááá#c[G]tí.
 ]<v-nasi-vile>
 
-#chorus[
-  Na to že náhodně v krámě...
-]
+#chorus(ref: <trezor-chorus>)
 
 #verse(ref: <v-nasi-vile>)[
   Jenže potom v naší vile...

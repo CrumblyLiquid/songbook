@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Hudsonský šífy],
   author: [Wabi Daněk],
+  url: "https://www.youtube.com/watch?v=7prOxLY1DCo",
   line_spacing: (desktop: 0.5em),
   doc,
 )

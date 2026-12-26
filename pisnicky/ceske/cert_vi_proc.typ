@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Čert ví proč],
   author: [Zuzana Navarová],
+  url: "https://www.youtube.com/watch?v=O8b1waae_8o",
   font_size: (desktop: 0.90em),
   doc,
 )
@@ -31,11 +32,11 @@
 
 
 #chorus[
-  #c[D]Nekrmte čerty, #c[F]co se krčí v křoví,\
+  #snip[#c[D]Nekrmte čerty, #c[F]co se krčí v křoví],\
   #c[C]stejně vám #c[Ami]nikdy, #c[F]nikdy neod#c[G]poví,\
   proč #c[Ami]svět je jako #c[G]kolo#c[F]toč,\
   a jenom #c[G]řeknou, čert ví #c[C]proč.#c[Fmaj7 C Fmaj7]
-]
+]<cert-vi-proc-chorus>
 
 #verse[
   Kdo ze všech #c[C]dveří, #c[Fmaj7]poníženě cou#c[C]vá,#c[Fmaj7]\
@@ -47,9 +48,7 @@
 ]
 
 
-#chorus[
-  Nekrmte čerty, co se krčí v křoví...
-]
+#chorus(ref: <cert-vi-proc-chorus>)
 
 #solo[
   #rep[

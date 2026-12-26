@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Sbohem, galánečko],
   author: [Vlasta Redl],
+  url: "https://www.youtube.com/watch?v=kK7WUMMwP-I",
   doc,
 )
 

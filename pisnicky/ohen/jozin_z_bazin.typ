@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Jožin z bažin],
   author: [Ivan Mládek],
+  url: "https://www.youtube.com/watch?v=VjpoDmAamZw",
   doc,
 )
 
@@ -14,13 +15,13 @@
 ]
 
 #chorus[
-  #c[C]Jožin z bažin močálem se #c[G7]plíží,\
+  #snip[#c[C]Jožin z bažin] močálem se #c[G7]plíží,\
   #c[G7]Jožin z bažin k vesnici se #c[C]blíží,\
   #c[C]Jožin z bažin už si zuby #c[G7]brousí,\
   #c[G7]Jožin z bažin kouše, saje, #c[C]rdousí.\
   #c[F]Na Jožina #c[C]z bažin, #c[G]koho by to napa#c[C]dlo,\
   #c[F]platí jen a #c[C]pouze #c[G]práškovací leta#c[C]dlo.#c[E]
-]
+]<jozin-z-bazin-chorus>
 
 #verse[
   Projížděl jsem dědinou cestou na Vizovice,\
@@ -29,9 +30,7 @@
   tomu já dám za ženu dceru a půl JZD!
 ]
 
-#chorus[
-  Jožin z bažin...
-]
+#chorus(ref: <jozin-z-bazin-chorus>)
 
 #verse[
   Říkám: Dej mi, předsedo, letadlo a prášek,\
@@ -40,7 +39,7 @@
   na Jožina z letadla prášek pěkně klesl.
 ]
 
-#chorus[
+#chorus(ref: <jozin-z-bazin-chorus>)[
   Jožin z bažin už je celý bílý,\
   Jožin z bažin z močálu ven pílí,\
   Jožin z bažin dostal se na kámen,\

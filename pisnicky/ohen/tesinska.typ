@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Těšínská],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=cEwI7N4mg4Q",
   doc,
 )
 

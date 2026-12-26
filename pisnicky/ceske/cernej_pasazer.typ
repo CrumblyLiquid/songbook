@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Černej pasažér],
   author: [Traband],
+  url: "https://www.youtube.com/watch?v=w6eifEnST5k",
   doc,
 )
 
@@ -41,11 +42,11 @@
 ]
 
 #chorus[
-  Jsem černej #c[B]pasažér, #c[C]nemám cíl #c[F]ani směr,\
+  #snip[Jsem černej #c[B]pasažér], #c[C]nemám cíl #c[F]ani směr,\
   vezu se #c[B]načerno #c[C]životem a #c[F]nevím.\
   Jsem černej #c[B]pasažér, #c[C]nemám cíl #c[F]ani směr,\
   vezu se #c[B]odnikud #c[C]nikam a #c[A]nevím, kde skončím.
-]
+]<cernej-pasazer-chorus>
 
 #verse[
   Mám to všechno na barevný fotce,\
@@ -60,6 +61,4 @@
   ]
 ]
 
-#chorus[
-  Jsem černej pasažér...
-]
+#chorus(ref: <cernej-pasazer-chorus>)

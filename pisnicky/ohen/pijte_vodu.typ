@@ -3,15 +3,16 @@
 #show: doc => song(
   title: [Pijte vodu],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=rb5r3WApQ_g",
   doc,
 )
 
 #chorus[
   #rep[
-    #c[C]Pijte vodu, pijte pitnou vodu,
+    #snip[#c[C]Pijte vodu, pijte pitnou vodu],\
     #c[C]pijte vodu a #c[G]nepijte #c[C]rum!
   ]
-]
+]<pijte-vodu>
 
 #verse[
   #c[C]Jeden smutný ajznboňák\
@@ -20,9 +21,7 @@
   #c[C]diesellokomotiva ho #c[G]zabi#c[C]la.
 ]
 
-#chorus[
-  Pijte vodu...
-]
+#chorus(ref: <pijte-vodu>)
 
 #verse[
   #c[C]V rodině u Becherů\
@@ -31,9 +30,7 @@
   mají #c[C]trable s játrama a #c[G]páte#c[C]ří.
 ]
 
-#chorus[
-  Pijte vodu...
-]
+#chorus(ref: <pijte-vodu>)
 
 #verse[
   #c[C]Pil som vodku značky Gorbačov\
@@ -42,9 +39,7 @@
   teraz #c[C]pijem chlórované #c[G]pato#c[C]ky.
 ]
 
-#chorus[
-  Pijte vodu...
-]
+#chorus(ref: <pijte-vodu>)
 
 #verse[
   #c[C]Jestes my chlopci z Warszawy,\
@@ -53,9 +48,7 @@
   #c[C]bardzo fajny #c[G]kolek#c[C]tiv.
 ]
 
-#chorus[
-  Pijte vodu...
-]
+#chorus(ref: <pijte-vodu>)
 
 #verse[
   #c[C]Jedna paní v Americe\
@@ -64,9 +57,5 @@
   #c[C]poblila jim #c[G]Bílý #c[C]dům.
 ]
 
-#chorus[
-  Pijte vodu...
-]
-
-
+#chorus(ref: <pijte-vodu>)
 

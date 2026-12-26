@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Blaženo!],
   author: [Michal Horák],
+  font_size: (mobile: 0.98em),
   doc,
 )
 
@@ -14,9 +15,9 @@
 ]
 
 #chorus[
-  #c[G]Hej ty #c[C]Blaženo, já #c[G]špatnej pocit #c[D]mám.\
+  #snip[#c[G]Hej ty #c[C]Blaženo], já #c[G]špatnej pocit #c[D]mám.\
   #c[G]Okýn#c[H7]ko je #c[Emi]staže#c[C]no, však #c[G]radši #c[D]nechoď #c[G]tam.
-]
+]<blazeno-chorus>
 
 #verse[
   Koukej Blážo, máme štěstí, auto už je tu,\
@@ -25,13 +26,9 @@
   Co je to v káře za hambáře, já jim domluvím."
 ]
 
-#chorus[
-  Hej ty Blaženo...
-]
+#chorus(ref: <blazeno-chorus>)
 
-#chorus[
-  Hej ty Blaženo...
-]
+#chorus(ref: <blazeno-chorus>)
 
 #verse[
   Blažena se plíživě u auta skrčila,\
@@ -42,13 +39,9 @@
   tak, ty bábo zvědavá, a teď to dokoukáš."
 ]
 
-#chorus[
-  Hej ty Blaženo...
-]
+#chorus(ref: <blazeno-chorus>)
 
-#chorus[
-  Hej ty Blaženo...
-]
+#chorus(ref: <blazeno-chorus>)
 
 #verse[
   Asi po půl hodině se Bláža vrací zpět,\
@@ -57,11 +50,7 @@
   A do lesa na palouk už nikdy nechtěla.
 ]
 
-#chorus[
-  Hej ty Blaženo...
-]
+#chorus(ref: <blazeno-chorus>)
 
-#chorus[
-  Hej ty Blaženo...
-]
+#chorus(ref: <blazeno-chorus>)
 

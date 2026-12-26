@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mikymauz],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=YkjpsQT69T8",
   columns: (desktop: 2),
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.8em),

@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Muzeum],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=UJiMRAq_r_Y",
   doc,
 )
 

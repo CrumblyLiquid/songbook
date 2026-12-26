@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Sedí topič u piána],
   author: [Karel Plíhal],
+  url: "https://www.youtube.com/watch?v=nVak62nRvMM",
   capo: 2,
   doc,
 )

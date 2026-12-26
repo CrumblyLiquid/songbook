@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mr. Tambourine Man],
   author: [Bob Dylan],
+  url: "https://www.youtube.com/watch?v=oecX_1pqxk0",
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.89em),
   doc,

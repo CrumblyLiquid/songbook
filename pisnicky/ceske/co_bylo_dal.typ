@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Co bylo dál],
   author: [Jelen],
+  url: "https://www.youtube.com/watch?v=xWCBGmLP9R8",
   doc,
 )
 

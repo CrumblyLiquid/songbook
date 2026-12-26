@@ -14,9 +14,9 @@
 ]
 
 #chorus[
-  #c[D]Otevři #c[G]oči, ty #c[D]uspěcha#c[A]ná #c[G]dámo #c[D]uplaka#c[A]ná,\
+  #snip[#c[D]Otevři #c[G]oči, ty #c[D]uspěcha#c[A]ná] #c[G]dámo #c[D]uplaka#c[A]ná,\
   #c[G]otevři #c[D]oči, ta #c[G]hloupá noc #c[D]končí a mír je #c[A7]mezi ná#c[D]ma.
-]
+]<panenka-chorus>
 
 #verse[
   Už si oblékni šaty i řetízek zlatý\
@@ -25,7 +25,5 @@
   že dámou jsi byla a zůstáváš dál.
 ]
 
-#chorus[
-  Otevři oči...
-]
+#chorus(ref: <panenka-chorus>)
 

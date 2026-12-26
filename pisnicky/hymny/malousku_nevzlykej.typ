@@ -18,11 +18,11 @@
 ]
 
 #chorus[
-  #c[Ami Emi Ami Emi...]Prší a venku se setmělo,\
+  #snip[#c[Ami Emi Ami Emi...]Prší a venku se setmělo],\
   tato noc nebude krátká,\
   #c[Ami]oddílák #c[F]klepe si #c[Ami]na čelo,\
   #c[F]asi to... #c[Ami]nebyla #c[E]zkratka?
-]
+]<malousku-nevzlykej-chorus>
 
 #verse[
   Maloušku, pospěš si, k Tvrzi se blížíme,\
@@ -36,7 +36,5 @@
   značku jsme nenašli, zpátky už nemůžeme.
 ]
 
-#chorus[
-  Prší a venku se setmělo...
-]
+#chorus(ref: <malousku-nevzlykej-chorus>)
 

@@ -13,11 +13,11 @@
 ]
 
 #chorus[
-  #c[G]Tělem obr, #c[D]duší malej, #c[A]nikdo není #c[D]dokonalej,\
+  #snip[#c[G]Tělem obr, #c[D]duší malej], #c[A]nikdo není #c[D]dokonalej,\
   #c[G]trocha smůly #c[D]v životě a #c[A]už ho vezou do Cho#c[D]tě.\
   #c[G]Jsme však rádi, #c[D]že je s námi, #c[A]občas holt má #c[D]ňáký šrámy,\
   ale #c[G]když se nikdo #c[D]nekouká, #c[A]Bára mu je pofou#c[D]ká.
-]
+]<goli-song-chorus>
 
 #verse[
   První rok si rozříz nohu, ne však celou díky Bohu,\
@@ -26,9 +26,7 @@
   patu mu však zkrášlili a blesk mu na ani vyšili.
 ]
 
-#chorus[
-  Tělem obr, duší malej,...
-]
+#chorus(ref: <goli-song-chorus>)
 
 #verse[
   Tady čeká další sloka, pro úrazy drží fleka,\
@@ -37,7 +35,5 @@
   v Chotěboři už ho znaj, kartu už tam pro něj maj.
 ]
 
-#chorus[
-  Tělem obr, duší malej,...
-]
+#chorus(ref: <goli-song-chorus>)
 

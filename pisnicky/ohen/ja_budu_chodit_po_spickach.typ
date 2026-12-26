@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Já budu chodit po špičkách],
   author: [Petr Novák],
+  url: "https://www.youtube.com/watch?v=vNL8Sv2C49E",
   doc,
 )
 

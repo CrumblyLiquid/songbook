@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Mravenčí ukolébavka],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=2ExADYtrjM0",
   doc,
 )
 
@@ -25,16 +26,11 @@
   v hromádce u kapradí.\
   Nespinká sám, s maminkou je tam,\
   tykadlama ho hladí.
-]
+]<mravenci-ukolebavka-verse>
 
 #chorus[
   Máš nožicky uběhané...
 ]
 
-#verse[
-  Spinká a sní mravenec lesní\
-  v hromádce u kapradí.\
-  Nespinká sám, s maminkou je tam,\
-  tykadlama ho hladí.
-]
+#verse(ref: <mravenci-ukolebavka-verse>)
 

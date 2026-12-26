@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [\1. signální],
   author: [Chinaski],
+  url: "https://www.youtube.com/watch?v=RuWfykUIlrY",
   doc,
 )
 
@@ -14,14 +15,14 @@
 ]
 
 #chorus[
-  Za #c[Ami]spoustu dní, možná za #c[C]spoustu let,\
+  #snip[Za #c[Ami]spoustu dní], možná za #c[C]spoustu let,\
   až se mi #c[G]rozední, budu ti #c[D]vyprávět.\
   Na první #c[Ami]signální, jak jsem #c[C]obletěl svět,\
   jak tě to #c[G]omámí a #c[D]nepustí zpět.
 
   Jaký si to #c[F]uděláš #c[B]takový to #c[Dmi]máš,\
   jaký si to #c[F]uděláš #c[B]takový to #c[Dmi]máš.
-]
+]<1-signalni-chorus>
 
 #verse[
   Až se dneska večer budu tvářit zas jako Karel Gott,\
@@ -30,13 +31,9 @@
   jak jsem si to udělal, tak to mám.
 ]
 
-#chorus[
-  Za spoustu dní...
-]
+#chorus(ref: <1-signalni-chorus>)
 
-#chorus[
-  Za spoustu dní...
-]
+#chorus(ref: <1-signalni-chorus>)
 
 // TODO: Nějak rozumně tady udělat akordy?
 #chorus[

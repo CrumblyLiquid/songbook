@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Chci ti říct],
   author: [Mig 21],
+  url: "https://www.youtube.com/watch?v=w5fjsCoNNDo",
   font_size: (desktop: 0.89em),
   line_spacing: (desktop: 0.5em),
   doc,
@@ -20,16 +21,16 @@
 ]
 
 #prechorus[
-  Chystá #c[Dmi]se prej #c[Dsus2]konec #c[Cadd9]světa, #c[C]tramta#c[Gmi]dá\
+  #snip[Chystá #c[Dmi]se prej #c[Dsus2]konec #c[Cadd9]světa, #c[C]tramta#c[Gmi]dá]\
   #c[Dmi]mě jen #c[Dsus2]jedna #c[Cadd9]věta #c[C]napa#c[B7]dá (pojď s tim ven!)
-]
+]<chci-ti-rict-prechorus>
 
 #chorus[
-  #c[F]Chci ti říct, že #c[C]mám tě rád, že #c[Gmi]miluju tě jako blázen\
+  #snip[#c[F]Chci ti říct, že #c[C]mám tě rád], že #c[Gmi]miluju tě jako blázen\
   #c[F]Chci si nechat #c[C]tetovat jen #c[Gmi]jméno tvé, chci vypít bazén\
   #c[F]vody, kterou #c[C]plavala jsi, #c[Gmi]zasadit si tvoje vlasy,\
   #c[F]rozfoukat je #c[C]do ulic #c[Gmi]chci ti říct, že rád tě mám #c[B7]víc.
-]
+]<chci-ti-rict-chorus>
 
 #verse[
   Dýcháš na mou tvář, já na tvou dýchám\
@@ -38,9 +39,7 @@
   Nechce se z objetí, když je poslední
 ]
 
-#prechorus[
-  Chystá se prej konec světa, tramtadá...
-]
+#prechorus(ref: <chci-ti-rict-prechorus>)
 
 #verse[
   Chci ti říct, že mám tě rád...
@@ -58,9 +57,7 @@
   #c[B7]Mít tak promyšlenej plán, ale nemám ho, nemám ho, nemám (a tak!)
 ]
 
-#chorus[
-  Chci ti říct, že mám tě rád...
-]
+#chorus(ref: <chci-ti-rict-chorus>)
 
 #solo[
   #rep(4)[F C Gmi]\

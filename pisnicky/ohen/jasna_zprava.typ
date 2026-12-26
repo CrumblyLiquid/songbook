@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Jasná zpráva],
   author: [Olympic],
+  url: "https://www.youtube.com/watch?v=iZhLqDh-lVY",
   doc,
 )
 

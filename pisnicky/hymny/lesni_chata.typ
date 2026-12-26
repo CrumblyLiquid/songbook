@@ -2,6 +2,7 @@
 
 #show: doc => song(
   title: [Lesní chata (2025)],
+  font_size: (mobile: 0.92em),
   doc,
 )
 
@@ -13,11 +14,11 @@
 ]
 
 #chorus[
-  #c[Ami]Vracím se do chaty, #c[C]vracíme se do chaty,\
+  #snip[#c[Ami]Vracím se do chaty], #c[C]vracíme se do chaty,\
   #c[G]já i můj #c[D]společ#c[Emi]ník chytrák ušatý,\
   #c[Ami]dívka už není #c[D]tam,\
   (jsem) #c[Emi7]sám sám #c[C]sám, jedu tam #c[G]sám.
-]
+]<chytrak-usaty>
 
 #verse[
   Nosit dubový lístek je čest veliká,\
@@ -27,11 +28,11 @@
 ]
 
 #chorus[
-  Vracím se do chaty, vracíme se do chaty,\
+  #snip[Vracím se do chaty], vracíme se do chaty,\
   neměl jsem v úmyslu, pozdě se navrátit,\
   čas plyne rychlejš než se zdá,\
   (teď) sám, sám, sám, jsem tady sám.
-]
+]<pozde-se-navratit>
 
 #verse[
   Hraničářský sbor je pro mě rodinou,\
@@ -40,9 +41,7 @@
   když se plíží krajinou.
 ]
 
-#chorus[
-  Vracím se do chaty...
-]
+#chorus(ref: <chytrak-usaty>)
 
 #verse[
   Oběti přinášet však musí každý z nás,\
@@ -51,7 +50,5 @@
   to je zkrátka úděl náš.
 ]
 
-#chorus[
-  Vracím se do chaty...
-]
+#chorus(ref: <pozde-se-navratit>)
 

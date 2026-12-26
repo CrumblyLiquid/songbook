@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Náhrobní kámen],
   author: [Petr Novák],
+  url: "https://www.youtube.com/watch?v=kfEDkWzlSD0",
   doc,
 )
 

@@ -8,7 +8,7 @@
 
 #chorus[
   Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
-]
+]<test-chorus>
 
 #verse[
   Ut enim ad minima veniam,\
@@ -20,7 +20,5 @@
   In convallis. Duis sapien nunc, commodo et,\
   interdum suscipit, sollicitudin et, dolor.
 ]
-#chorus[
-  Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
-]
+#chorus(ref: <test-chorus>)
 

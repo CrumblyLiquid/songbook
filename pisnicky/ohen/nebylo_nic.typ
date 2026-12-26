@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Nebylo nic],
   author: [Sto zvířat],
+  font_size: (mobile: 0.90em),
   doc,
 )
 
@@ -21,11 +22,11 @@
 ]
 
 #chorus[
-  Nebylo #c[Ami]nic - já jen #c[C]kdybys měla chvíli,\
+  #snip[Nebylo #c[Ami]nic] - já jen #c[C]kdybys měla chvíli,\
   #c[D]můžem si někam #c[Ami]sednout.\
   Nebylo #c[C]nic - pár let jsme spolu nemluvili,\
   #c[D]a předtím taky ani #c[Ami]jednou.
-]
+]<nebylo-nic-chorus>
 
 #verse[
   Nikdy nic nebylo - noc jako horská dráha,\
@@ -41,9 +42,7 @@
   jen jsme šli na biják - co nikdo nenatočil.
 ]
 
-#chorus[
-  Nebylo nic...
-]
+#chorus(ref: <nebylo-nic-chorus>)
 
 #verse[
   Nikdy jsi nebyla - a naše seznámení,\
@@ -52,7 +51,5 @@
   jen jsme šli na biják, co nikdo nenatočil.
 ]
 
-#chorus[
-  Nebylo nic...
-]
+#chorus(ref: <nebylo-nic-chorus>)
 

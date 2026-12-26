@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Lodníkův lament],
   author: [Hop Trop],
+  url: "https://www.youtube.com/watch?v=gEQXZO6CBeM",
   line_spacing: (desktop: 0.56em),
   font_size: (desktop: 0.83em),
   doc,
@@ -16,15 +17,15 @@
 ]
 
 #prechorus[
-  #c[Emi]Ho, #c[D]ho, #c[G]ho, #c[D]ho, #c[G]ho, #c[C]ho, #c[G]hou.
-]
+  #snip[#c[Emi]Ho, #c[D]ho, #c[G]ho, #c[D]ho], #c[G]ho, #c[C]ho, #c[G]hou.
+]<lodnikuv-lament-prechorus>
 
 #chorus[
-  Má#c[G]ma mě doma držela a #c[D]táta na mě dřel,\
+  #snip[Má#c[G]ma mě doma držela a #c[D]táta na mě dřel],\
   já #c[D]moh' jsem jít hned študovat, kdy#c[G]bych jen #c[D]trochu #c[G]chtěl,\
   #c[G]voženit se, vzít si ňákou #c[D]trajdu copatou\
   #c[D]a za její lásku platit #c[G]celou vejplatou, #c[D]jó #c[Emi]hou.
-]
+]<lodnikuv-lament-chorus>
 
 #verse[
   Potom #c[G]do knajpy jsem #c[D]zašel a tam #c[G]usly#c[D]šel ten #c[G]žvást,\
@@ -33,13 +34,9 @@
   kde #c[G]kapitán byl #c[D]kořala a #c[Emi]řval na #c[D]nás jak #c[Emi]dráb.
 ]
 
-#prechorus[
-  Ho, ho, ho, ho...
-]
+#prechorus(ref: <lodnikuv-lament-prechorus>)
 
-#chorus[
-  Máma mě doma držela a táta na mě dřel...
-]
+#chorus(ref: <lodnikuv-lament-chorus>)
 
 #verse[
   Vlny #c[G]s kocábkou si #c[D]házely a #c[G]každej #c[D]dostal #c[G]strach\
@@ -48,13 +45,9 @@
   a #c[G]první byl hned #c[D]kapitán, kdo #c[Emi]měl kor#c[D]kovej #c[Emi]pás.
 ]
 
-#prechorus[
-  Ho, ho, ho, ho...
-]
+#prechorus(ref: <lodnikuv-lament-prechorus>)
 
-#chorus[
-  Máma mě doma držela a táta na mě dřel...
-]
+#chorus(ref: <lodnikuv-lament-chorus>)
 
 #verse[
   Kolem #c[G]zubama už #c[D]cvakali žra#c[G]loci #c[D]hlado#c[G]ví,\
@@ -63,13 +56,9 @@
   všem, co #c[G]můžou chodit #c[D]po souši, jsem #c[Emi]tolik #c[D]závi#c[Emi]děl.
 ]
 
-#prechorus[
-  Ho, ho, ho, ho...
-]
+#prechorus(ref: <lodnikuv-lament-prechorus>)
 
-#chorus[
-  Máma mě doma držela a táta na mě dřel...
-]
+#chorus(ref: <lodnikuv-lament-chorus>)
 
 #verse[
   Jako #c[G]zázrakem jsme #c[D]dojeli, byl #c[G]každý #c[D]živ a #c[G]zdráv\
@@ -78,11 +67,7 @@
   teď #c[G]lituju a #c[D]vzpomínám, jak #c[Emi]jen jsem #c[D]se moh' #c[Emi]mít.
 ]
 
-#prechorus[
-  Ho, ho, ho, ho...
-]
+#prechorus(ref: <lodnikuv-lament-prechorus>)
 
-#chorus[
-  Máma mě doma držela a táta na mě dřel...
-]
+#chorus(ref: <lodnikuv-lament-chorus>)
 

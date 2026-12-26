@@ -14,11 +14,11 @@
 ]
 
 #chorus[
-  #c[D]Z celé jižní eska#c[G]drony,#c[Emi]\
+  #snip[#c[D]Z celé jižní eska#c[G]drony],#c[Emi]\
   #c[A7]nezbyl ani jeden #c[D]muž.#c[A7]\
   #c[D]V Montgomery bijou #c[G]zvony,#c[Emi]\
   #c[A7]déšť ti smejvá ze rtů #c[D]růž.
-]
+]<montgomery-chorus>
 
 #verse[
   Na kopečku v prachu cesty,\
@@ -27,9 +27,7 @@
   ale ruka leží dál.
 ]
 
-#chorus[
-  Z celé...
-]
+#chorus(ref: <montgomery-chorus>)
 
 #verse[
   Tvář má zšedivělou strachem,\
@@ -38,9 +36,7 @@
   déšť mu slepil vlas jak jíl.
 ]
 
-#chorus[
-  Z celé...
-]
+#chorus(ref: <montgomery-chorus>)
 
 #verse[
   Déšť ti šeptá jeho jméno,\
@@ -49,7 +45,5 @@
   to ti nikdy nepoví.
 ]
 
-#chorus[
-  Z celé...
-]
+#chorus(ref: <montgomery-chorus>)
 

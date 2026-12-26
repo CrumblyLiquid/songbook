@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Pramen zdraví z Posázaví],
   author: [Zdeněk Svěrák a Jaroslav Uhlíř],
+  url: "https://www.youtube.com/watch?v=ozLAcWMNrsY",
   doc,
 )
 
@@ -18,26 +19,20 @@
 
 #verse[
   \= 1.
-]
+]<pramen-zdravi-z-posazavi-verse>
 
 #verse[
   \= 2.
-]
+]<pramen-zdravi-z-posazavi-verse-2>
 
 #chorus[
-  Výrobky #c[C]mléčné, to je #c[Ami]marné,\
+  #snip[Výrobky #c[C]mléčné], to je #c[Ami]marné,\
   jsou blaho#c[F]dárné a #c[C]věčné#c[G].
-]
+]<pramen-zdravi-z-posazavi-chorus>
 
-#chorus[
-  Výrobky mléčné...
-]
+#chorus(ref: <pramen-zdravi-z-posazavi-chorus>)
 
-#verse[
-  \= 1.
-]
+#verse(ref: <pramen-zdravi-z-posazavi-verse>)
 
-#verse[
-  \= 2.
-]
+#verse(ref: <pramen-zdravi-z-posazavi-verse-2>)
 

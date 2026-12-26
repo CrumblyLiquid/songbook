@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Zatímco se koupeš],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=Pk7oxJjH-YY",
   doc,
 )
 
@@ -23,12 +24,12 @@
 ]
 
 #chorus[
-  Nechej vodu #c[D]vodou#c[Emi] jen #c[G]ať si klidně #c[D]teče\
+  #snip[Nechej vodu #c[D]vodou]#c[Emi] jen #c[G]ať si klidně #c[D]teče\
   chápej že #c[Emi]touha je touha a #c[G]čas se pomalu #c[D]vleče\
   cigareta #c[Emi]hasne káva #c[G]stydne krev se #c[D]pění\
   bylo by to #c[Emi]krásné kdyby srdce bylo #c[G]klidné ale ono #c[D]není\
   Hmm #c[Emi]hmm
-]
+]<zatimco-se-koupes-chorus>
 
 #verse[
   #c[A7]Zatímco se #c[Hmi]koupeš #c[D] umýváš si záda\
@@ -36,9 +37,7 @@
   #c[C\#dim] a až budeš #c[Hmi]stát na prahu #c[Hdim] všechny peníze dal bych #c[A7]za odvahu
 ]
 
-#chorus[
-  Nechej vodu vodou...
-]
+#chorus(ref: <zatimco-se-koupes-chorus>)
 
 #chorus[
   Hmm #c[Emi]hmm\

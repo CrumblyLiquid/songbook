@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Let It Be],
   author: [The Beatles],
+  url: "https://www.youtube.com/watch?v=QDYfEBY9NM4",
   doc,
 )
 

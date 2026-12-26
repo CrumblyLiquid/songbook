@@ -3,6 +3,7 @@
 #show: doc => song(
   title: [Grónská písnička],
   author: [Jaromír Nohavica],
+  url: "https://www.youtube.com/watch?v=qwIeibV5lYw",
   doc,
 )
 
