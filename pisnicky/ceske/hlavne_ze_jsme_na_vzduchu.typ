@@ -23,25 +23,28 @@
   Z hlubi#c[Emi]ny, z hlubi#c[F]ny,
   vyšly #c[G]by jen bubli#c[C]ny.
 ]<hlavne-ze-jsme-na-vzduchu-chorus>
-// R1
+
 #chorus(ref: <hlavne-ze-jsme-na-vzduchu-chorus>)
+
 #verse[
-  Jen si představ milá babi,
-  že jsme dejme tomu krabi.\
-  Nebyla bys mou babičkou,
-  byla bys mořskou krabičkou.
+  #c[C]Jen si představ milá babi,
+  #c[F]že jsme dejme tomu krabi.\
+  #c[C]Nebyla bys #c[Ami]mou babičkou,
+  #c[G]byla bys mořskou krabičkou.
 ]
-// R2
+
 #chorus[
-  #snip[Buďme rádi Bohouši],
-  že žijeme na souši.\
-  Na zemi, na zemi,
-  ušmudlané sazemi.\
-  Vžij se rybě do kůže,
-  třeba ti to pomůže.\
-  I když jsi na suchu,
-  hlavně že jsi na vzduchu.
+  #secondary[
+    #snip[#c[G]Buďme #c[C]rádi Bohou#c[Emi]ši],
+    že ži#c[F]jeme na sou#c[C]ši.\
+    Na ze#c[Emi]mi, na ze#c[F]mi,
+    ušmu#c[G]dlané saze#c[C]mi.\
+    #c[G]Vžij se #c[C]rybě do ků#c[Emi]že,
+    třeba #c[F]ti to pomů#c[C]že.\
+    I když #c[Emi]jsi na su#c[F]chu,
+    hlavně #c[G]že jsi na vzdu#c[C]chu.
+  ]
 ]<hlavne-ze-jsme-na-vzduchu-chorus-2>
-// R2
+
 #chorus(ref: <hlavne-ze-jsme-na-vzduchu-chorus-2>)
 

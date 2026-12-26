@@ -11,14 +11,10 @@
 ]
 
 #verse[
-  #c[Ami]Očima uhla #c[Dmi]jsem\
-  #c[G]a nebylo to #c[Ami]studem.\
-  Peřina pohla se,\
-  nějak už bude.\
-  Lino je studený,\
-  ponožky a pak triko.\
-  A kabát přes denim\
-  a nic a ticho.
+  #c[Ami]Očima uhla #c[Dmi]jsem #c[G]a nebylo to #c[Ami]studem.\
+  Peřina pohla se, nějak už bude.\
+  Lino je studený, ponožky a pak triko.\
+  A kabát přes denim a nic a ticho.
 ]
 
 #chorus[
@@ -36,14 +32,10 @@
 ]<de-nimes-chorus-2>
 
 #verse[
-  Jen hlesnu od dveří\
-  víš, nelhala jsem dosud\
-  a jestli nevěříš\
-  zkus špičku nosu.\
-  Okna jsou zamžený,\
-  nádobí škopek plnej.\
-  Mám hrdlo stažený,\
-  hajej a nynej.
+  Jen hlesnu od dveří víš, nelhala jsem dosud\
+  a jestli nevěříš zkus špičku nosu.\
+  Okna jsou zamžený, nádobí škopek plnej.\
+  Mám hrdlo stažený, hajej a nynej.
 ]
 
 #chorus(ref: <de-nimes-chorus>)
@@ -51,14 +43,10 @@
 #chorus(ref: <de-nimes-chorus-2>)
 
 #verse[
-  Očima uhla jsem\
-  a nebylo to studem.\
-  Poznal si po hlase\
-  jak mi teď bude.\
-  Lino je studený,\
-  pod kafem stůl se kejvá.\
-  Un souvenir de Nîmes,\
-  tak už to bejvá.
+  Očima uhla jsem a nebylo to studem.\
+  Poznal si po hlase jak mi teď bude.\
+  Lino je studený, pod kafem stůl se kejvá.\
+  Un souvenir de Nîmes, tak už to bejvá.
 ]
 
 #chorus(ref: <de-nimes-chorus>)

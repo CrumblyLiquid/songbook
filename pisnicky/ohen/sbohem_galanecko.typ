@@ -16,24 +16,24 @@
   ]
 ]
 #verse[
-  #rep[Sbohem, galánečko, rozlučme sa v pánu,]\
-  #rep[
-    kyselé vínečko, kyselé vínečko,\
-    podalas' mně v džbánu.
-  ]
+  #rep[#c[C]Sbohem, galá#c[Ami]nečko, #c[Dmi]rozlučme sa v #c[G7]pá#c[C]nu,]#c[Emi]#c[G]#c[D7]\
+  #rep[#c[G]#c[Gsus4]#c[D7]#c[Ami]
+    #c[Dmi]kyselé ví#c[G]nečko, #c[C]kyselé ví#c[Dmi]neč#c[G7]ko,\
+    #c[C]podalas' mně #c[Dmi]v #c[G7]džbá#c[C]nu.#c[C]#c[G]#c[Dmi]
+  ]#c[C]#c[G7]#c[Dmi]#c[C]#c[G7]#c[Dmi]
 ]
 #verse[
-  #rep[Ač bylo kyselé, přecaj sem sa opil,]\
-  #rep[
-    eště včil sa stydím, eště včil sa stydím,\
-    co sem všecko tropil.
-  ]
+  #rep[#c[C]Ač bylo ky#c[Ami]selé, #c[Dmi]přecaj sem sa #c[G7]o#c[C]pil,]#c[G]#c[D7]\
+  #rep[#c[Ami]#c[Emi]
+    #c[Dmi]#c[G]#c[Gsus4]#c[D7]eště včil sa #c[G]stydím, #c[C]eště včil sa #c[Dmi]sty#c[G7]dím,\
+    #c[C]co sem všecko #c[Dmi G7]tro#c[C]pil.#c[Dmi]
+  ]#c[C]#c[Dmi G7]#c[C]#c[G7]#c[Dmi]#c[C]#c[G]
 ]
 #verse[
-  #rep[Ale sa něhněvám, žes' mňa ošidila,]\
-  #rep[
-    to ta moja žízeň, to ta moja žízeň,\
-    ta to zavinila.
-  ]
+  #rep[#c[C]Ale sa něh#c[Ami]něvám,#c[Dmi] žes' mňa o#c[G7]šidi#c[C]la,]#c[G]#c[D7]\
+  #rep[#c[G]#c[Gsus4]#c[D7]#c[Ami]#c[Emi]
+    #c[Dmi]to ta moja #c[G]žízeň, #c[C]to ta moja #c[Dmi]ží#c[G7]zeň,\
+    #c[C]ta to #c[Dmi]za#c[G7]vi#c[C]nila.#c[Dmi]
+  ]#c[C]#c[G7]#c[Dmi]#c[C]#c[G7]#c[Dmi]#c[C]#c[G]
 ]
 

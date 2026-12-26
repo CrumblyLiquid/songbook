@@ -22,10 +22,10 @@
 ]<prouzek-chorus>
 
 #verse[
-  Vlasy sváže do uzlu a kouká,\
-  pak vodu dlaní rozčeří,\
-  stud jí sluší, tak jako všem holkám,\
-  co na svou krásu nevěří.
+  #c[E]Vlasy sváže #c[H7]do uzlu a #c[A]kou#c[E]ká,\
+  pak #c[A]vodu dlaní #c[H7]rozče#c[E]ří,\
+  #c[E]stud jí sluší, #c[H7]tak jako všem #c[A]hol#c[E]kám,\
+  co #c[A]na svou krásu #c[H7]nevě#c[E]ří.
 ]
 
 #chorus(ref: <prouzek-chorus>)
@@ -39,14 +39,14 @@
 ]
 
 #verse[
-  Z odpadlýho kousku starý kůry\
-  srdce jsem jí udělal\
-  a večer, když už začly lítat můry,\
-  tajně jí ho do spacáku dal.
+  #c[E]Z odpadlýho #c[H7]kousku starý #c[A]ků#c[E]ry\
+  #c[A]srdce jsem jí #c[H7]udě#c[E]lal\
+  a #c[E]večer, když už #c[H7]začly lítat #c[A]mů#c[E]ry,\
+  #c[A]tajně jí ho #c[H7]do spacáku #c[E]dal.
 ]
 
 #chorus[
   Někdo škrtne sirkou...\
-  #rep[jedna holka, co mám rád]
+  #rep[#c[A]jedna holka, #c[H7]co mám #c[E]rád]#c[E]#c[H7]#c[A]
 ]
 

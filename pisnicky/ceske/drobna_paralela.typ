@@ -22,10 +22,10 @@
 ]<drobna-paralela-chorus>
 
 #verse[
-  Snad nevěříš, na tajný znamení,\
-  všechno to harampádí - balábile - mámení.\
-  Vážení platící, jak všeobecně ví se,\
-  včera i dneska, stále ta samá píseň.
+  #c[Cadd9]Snad nevě#c[G]říš, na tajný zname#c[D]ní,\
+  #c[Cadd9]všechno to harampá#c[G]dí - balábile - #c[D]mámení.\
+  #c[Cadd9]Vážení platí#c[G]cí, jak všeobecně #c[D]ví se,\
+  #c[Cadd9]včera i dneska, #c[G]stále ta samá #c[D]píseň.
 ]
 
 #chorus(ref: <drobna-paralela-chorus>)

@@ -24,10 +24,10 @@
   když vystrašenej soused na okno zaklepal:\
   "Můj syn doma leží, v horečkách vyvádí,\
   do města bych zajel, doktor snad poradí."\
-  Půjčil jsem mu koně, a když sedlo zapínal,\
-  ještě, než se rozjel, tak jsem ho varoval:\
-  "Nejezdi tou zkratkou, je tam příkrej sráz\
-  a v týhletý bouři si tam snadno zlámeš vaz, tak neriskuj!"
+  #c[C]Půjčil jsem mu koně, a když #c[G]sedlo zapínal,#c[Dmi]\
+  ještě, než se rozjel, tak jsem ho #c[G]varoval:\
+  "#c[C]Nejezdi tou zkratkou, j#c[G]e tam příkrej sráz\
+  #c[Dmi]a v týhletý bouři si tam #c[G]snadno zlámeš vaz, tak nerisk#c[Ami]uj!"
 ]
 
 #verse[
@@ -35,10 +35,10 @@
   na tu strašnou chvíli, když kůň se vrátil sám,\
   trvalo to dlouho, než se vítr utišil,\
   do ledových plání si každý pospíšil.\
-  Jeli jsme tou zkratkou až k místu, které znám,\
-  kterým bych v té bouři nejel nikdy sám,\
-  v tom ho někdo spatřil, jak tam leží pod srázem,\
-  krev nám tuhla v žilách nad tím obrazem, já klobouk sňal.
+  #c[C]Jeli jsme tou zkratkou až #c[G]k místu, které znám,\
+  #c[Dmi]kterým bych v té bouři #c[G]nejel nikdy sám,#c[C]\
+  v tom ho někdo spatřil, jak tam #c[G]leží pod srázem,\
+  #c[Dmi]krev nám tuhla v žilách nad tím obra#c[G]zem, já klobouk #c[Ami]sňal.
 ]
 
 #verse[

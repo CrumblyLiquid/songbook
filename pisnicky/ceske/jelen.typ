@@ -39,8 +39,11 @@
   #c[Dmi]Kdo pozná, čí kosti, #c[C]zapadaly sně#c[G]hem.
 ]
 
-#chorus[
+#chorus(ref: <jelen-chorus>)[
   #transpose_offset(2)[
-  #c[Dmi]Zabil jsem v lese #c[C]jele#c[F]na, #c[F]bez nenávisti, #c[C]bez jmé#c[Dmi]na,\
-  #c[Dmi]když přišel dolů k #c[C]řece #c[F]pít, #c[F]krev teče do vody, #c[C]v srdci #c[Dmi]klid.
-]]
+    #primary[
+      #c[Dmi]Zabil jsem v lese #c[C]jele#c[F]na, #c[F]bez nenávisti, #c[C]bez jmé#c[Dmi]na,\
+      #c[Dmi]když přišel dolů k #c[C]řece #c[F]pít, #c[F]krev teče do vody, #c[C]v srdci #c[Dmi]klid.
+    ]
+  ]
+]

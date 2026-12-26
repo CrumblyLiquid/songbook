@@ -26,17 +26,17 @@
 ]<zajici-chorus>
 
 #verse[
-  Zajíci naposledy potřesou si tlapkama,\
-  a potom obléknou dresy,\
-  začíná specielní slalom mezi brokama,\
-  na trati pole--louky--lesy.
+  #c[G]Zajíci naposledy #c[C]potřesou #c[G]si tlapkama,\
+  #c[Ami7]a potom #c[D]obléknou #c[G]dresy,\
+  začíná specielní #c[C]slalom mezi #c[G]brokama,\
+  #c[Ami7]na trati #c[D]pole--louky--#c[G]lesy.
 ]
 #chorus(ref: <zajici-chorus>)
 #verse[
-  Už volá hlavní zajíc: "Pravda vítězí,\
-  nohy jsou naše hlavní zbraně,\
-  až to tu skončí, sraz je v sedm večer na mezi,\
-  a teď, zajíci, hurá na ně!"
+  #c[G]Už volá hlavní zajíc: "#c[C]Pravda #c[G]vítězí,\
+  #c[Ami7]nohy jsou #c[D]naše hlavní #c[G]zbraně,\
+  až to tu skončí, sraz je #c[C]v sedm večer #c[G]na mezi,\
+  #c[Ami7]a teď, #c[D]zajíci, hurá #c[G]na ně!"
 ]
 #chorus(ref: <zajici-chorus>)
 

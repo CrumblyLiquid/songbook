@@ -17,32 +17,32 @@
 ]
 
 #chorus[
-  #snip[So kiss me and smile for me]\
-  Tell me that you'll wait for me\
-  Hold me like you'll never let me go\
-  'Cause I'm leavin' on a jet plane\
-  Don't know when I'll be back again\
-  Oh babe, I hate to go
+  #snip[So #c[G]kiss me and #c[C]smile for me]\
+  T#c[G]ell me that you'll #c[C]wait for me\
+  #c[G]Hold me like you'll #c[Ami]never let me g#c[D]o\
+  'Cause I'm #c[G]leavin' #c[C]on a jet plane\
+  #c[G]Don't know when #c[C]I'll be back again#c[G]\
+  Oh #c[Ami]babe, I hate to g#c[D]o
 ]<leaving-on-a-jetplane>
 
 #verse[
-  There's so many times I've let you down\
-  So many times I've played around\
-  I tell you now, they don't mean a thing\
-  Every place I go, I'll think of you\
-  Every song I sing, I'll sing for you\
-  When I come back, I'll bring your wedding ring
+  There's so #c[G]many times I've #c[C]let you down\
+  So #c[G]many times I've #c[C]played around\
+  I #c[G]tell you now, #c[C]they don't mean a #c[D]thing\
+  Every #c[G]place I go, I'll #c[C]think of you\
+  Every #c[G]song I sing, I'll #c[C]sing for you\
+  When #c[G]I come back, I'll #c[C]bring your wedding #c[D]ring
 ]
 
 #chorus(ref: <leaving-on-a-jetplane>)
 
 #verse[
-  Now the time has come to leave you\
-  One more time let me kiss you\
-  Then close your eyes and I'll be on my way\
-  Dream about the days to come\
-  When I won't have to leave alone\
-  About the times, I won't have to say
+  #c[G]Now the time has #c[C]come to leave you\
+  #c[G]One more time #c[C]let me kiss you\
+  Then #c[G]close your eyes and #c[C]I'll be on my #c[D]way\
+  #c[G]Dream about the #c[C]days to come\
+  When #c[G]I won't have to #c[C]leave alone\
+  A#c[G]bout the times, #c[C]I won't have to #c[D]say
 ]
 
 #chorus(ref: <leaving-on-a-jetplane>)

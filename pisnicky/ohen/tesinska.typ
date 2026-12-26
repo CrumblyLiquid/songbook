@@ -19,25 +19,25 @@
   #c[F]chy#c[E]ba lat #c[Ami]dwieščie.#c[Dmi F E Ami]
 ]
 #verse[
-  Bydleli bychom na Sachsenbergu v domě u žida Kohna,\
-  nejhezčí ze všech těšínských šperků byla by ona,\
-  mluvila by polsky a trochu česky,\
-  pár slov německy, a smála by se hezky,\
-  jednou za sto let zázrak se koná, zázrak se koná.
+  #c[Ami]Bydleli bychom na #c[Dmi]Sachsenbergu #c[F]v domě #c[E]u žida #c[Ami]Kohna,#c[Dmi F E Ami]\
+  nejhezčí ze všech #c[Dmi]těšínských šper#c[F]ků #c[E]byla by #c[Ami]ona,#c[Dmi F E Ami]\
+  #c[C]mluvila by polsky #c[Dmi]a trochu česky,\
+  #c[F]pár slov německy, a #c[C]smála by se hezky,\
+  jednou za sto let #c[Dmi]zázrak se koná, #c[F E]zázrak se #c[Ami]koná#c[Dmi F E Ami].
 ]
 #verse[
-  Kdybych se narodil před sto lety, byl bych vazačem knih,\
-  u Prohazků dělal bych od pěti do pěti a sedm zlatek za to bral bych,\
-  měl bych krásnou ženu a tři děti,\
-  zdraví bych měl a bylo by mi kolem třiceti,\
-  celý dlouhý život před sebou, celé krásné dvacáté století.
+  #c[Ami]Kdybych se narodil #c[Dmi]před sto lety, #c[F]byl bych #c[E]vazačem #c[Ami]knih,#c[Dmi F E Ami]\
+  u Prohazků dělal bych #c[Dmi]od pěti do pěti a #c[F]sedm zlatek #c[E]za to #c[Ami]bral bych,#c[Dmi F E Ami]\
+  #c[C]měl bych krásnou #c[Dmi]ženu a tři děti,\
+  #c[F]zdraví bych měl a bylo #c[C]by mi kolem třiceti,\
+  celý dlouhý život #c[Dmi]před sebou, celé #c[F]krásné #c[E]dvacáté #c[Ami]století#c[Dmi F E Ami].
 ]
 #verse[
-  Kdybych se narodil před sto lety v jinačí době,\
-  u Larischů na zahradě trhal bych květy, má lásko, tobě,\
-  tramvaj by jezdila přes řeku nahoru,\
-  slunce by zvedalo hraniční závoru\
-  a z oken voněl by sváteční oběd.
+  #c[Ami]Kdybych se narodil #c[Dmi]před sto lety#c[F] v ji#c[E]načí #c[Ami]době,#c[Dmi F E Ami]\
+  u Larischů na zahradě #c[Dmi]trhal bych květy,#c[F] má #c[E]lásko, #c[Ami]tobě,#c[Dmi F E Ami]\
+  #c[C]tramvaj by jezdila #c[Dmi]přes řeku nahoru,\
+  #c[F]slunce by zvedalo #c[C]hraniční závoru\
+  a z oken #c[Dmi]voněl by#c[F] svá#c[E]teční #c[Ami]oběd#c[Dmi F E Ami].
 ]
 #verse[
   Večer by zněla od Mojzese melodie dávnověká,\

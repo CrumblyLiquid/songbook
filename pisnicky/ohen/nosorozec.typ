@@ -19,10 +19,10 @@
 ]
 
 #verse[
-  Marně jsem se snažil Božce vnutit toho tlustokožce,\
-  originál nosorožce, co nevidíš v obchodech.\
-  Řvala na mě, že jsem bohém, pak mi řekla: padej, sbohem,\
-  zabouchla nám před nosorohem, tak tu sedím na schodech.\
+  #c[Ami]Marně jsem se snažil Božce #c[Dmi]vnutit toho #c[Ami]tlustokožce,\
+  #c[Dmi]originál #c[Ami]nosorožce, #c[D\#dim]co nevidíš #c[E]v obchodech.\
+  #c[Ami]Řvala na mě, že jsem bohém, #c[Dmi]pak mi řekla: #c[Ami]padej, sbohem,\
+  #c[Dmi]zabouchla nám před #c[Ami]nosorohem, #c[E]tak tu sedím #c[Ami]na schodech.\
   Co nevidím - souseda, jak táhne domů medvěda,\
   originál medvěda, tuším značky grizzly.\
   Už ho ženě vnucuje a už ho taky pucuje\

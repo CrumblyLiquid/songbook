@@ -35,20 +35,20 @@
 ]<we-couldve-had-it-all>
 
 #verse[
-  Baby, I have no story to be told\
-  But I've heard one on you, now I'm gonna make your head burn\
-  Think of me in the depths of your despair\
-  Make a home down there, as mine sure won't be shared
+  #c[Ami]Baby, I have no #c[Emi]story to be told\
+  #c[G]But I've heard one on you, now I'm #c[Emi]gonna make your #c[G]head burn\
+  #c[Ami]Think of me in the #c[Emi]depths of your despair\
+  #c[G]Make a home down there, as m#c[Emi]ine sure won't be #c[G]shared
 ]
 
 #for_variant((desktop: colbreak()))
 #v(2em)
 
 #prechorus[
-  (You're gonna wish you never had met me) The scars of your love remind me of us\
-  (Tears are gonna fall, rolling in the deep) They keep me thinkin' that we almost had it all\
-  (You're gonna wish you never had met me) The scars of your love, they leave me breathless\
-  (Tears are gonna fall, rolling in the deep) I can't help feeling
+  (You're gonna wish you never had met me) #c[F]The scars of your love rem#c[G]ind me of us\
+  (Tears are gonna fall, rolling in the deep) #c[Emi]They keep me thinkin' #c[F]that we almost had it all\
+  (You're gonna wish you never had met me) #c[F]The scars of your love, #c[G]they leave me breathless\
+  (Tears are gonna fall, rolling in the deep) #c[Emi]I can't #c[E]help feeling
 ]
 
 #chorus(ref: <we-couldve-had-it-all>)
@@ -56,10 +56,10 @@
 #chorus(ref: <we-couldve-had-it-all>)
 
 #bridge[
-  Throw your soul through every open door (Ooh woah, oh)\
-  Count your blessings to find what you look for (Woah)\
-  Turn my sorrow into treasured gold (Ooh woah, oh)\
-  You'll pay me back in kind and reap just what you've sown
+  #c[Ami]Throw your soul through #c[Emi]every open door (Ooh woah, oh)\
+  #c[G]Count your blessings to #c[Emi]find what you look #c[G]for (Woah)\
+  #c[Ami]Turn my sorrow #c[Emi]into treasured gold (Ooh woah, oh)\
+  #c[G]You'll pay me back in kind and #c[Emi]reap just what you've #c[G]sown
 ]
 
 #bridge[

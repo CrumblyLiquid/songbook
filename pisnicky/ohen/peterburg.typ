@@ -21,9 +21,9 @@
   ]
 ]<peterburg>
 
-#verse[
-  Nad obzorem letí ptáci slepí v záři červánků,\
-  moje duše, široširá stepi, máš na kahánku.
+#verse[#c[Ami]
+  Nad obzorem letí ptáci slepí#c[F] v záři #c[E]červá#c[Ami]nků,\
+  moje duše, široširá stepi,#c[F] máš na #c[E7]kahán#c[Ami]ku.
 ]
 
 #chorus(ref: <peterburg>)[

@@ -15,12 +15,12 @@
 ]
 
 #chorus[
-  Píšeš:\
-  #c[C]Proklí#c[G]nám, #c[Ami]ty tvoje #c[F]ústa proklí#c[C]nám,\
+  #snip[Píšeš:\
+    #c[C]Proklí#c[G]nám], #c[Ami]ty tvoje #c[F]ústa proklí#c[C]nám,\
   tvoje #c[G]oči ledo#c[Ami]vý, #c[F]v srdci jen sníh,\
   #c[C]sám a #c[G]sám, #c[Ami]ať nikdy #c[F]úsvit nespat#c[C]říš,\
   na ústa #c[G]mříž, oči oslep#c[Ami]nou, ať #c[F]do smrti seš #c[C]sám.
-]
+]<proklinam>
 
 #verse[
   #c[Ami]Tvoje oči #c[F]jsou jak stín a #c[Dmi]tvář den, když se #c[C]stmí#c[G]vá,\
@@ -29,15 +29,13 @@
   #c[Ami]potisící #c[F]čtu tvůj dopis #c[Dmi]na rozlouče#c[G Gsus4 G]nou.
 ]
 
-#chorus[
-  Píšeš: Proklínám...
-]
+#chorus(ref: <proklinam>)
 
 #section[
   _Mezihra_
 ]
 
-#chorus[
+#chorus(ref: <proklinam>)[
   Píšeš:\
   #c[C]Proklí#c[G]nám, #c[Ami]ty tvoje #c[F]ústa proklí#c[C]nám,\
   tvoje #c[G]oči ledo#c[Ami]vý, #c[F]v srdci jen sníh,\

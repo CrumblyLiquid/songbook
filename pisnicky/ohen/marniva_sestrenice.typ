@@ -15,23 +15,23 @@
 ]
 
 #verse[
-  Nutno ještě podotknouti, jéjejé,\
-  že si vlasy kulmou kroutí, jéjejé,\
-  nesuší si vlasy fénem, nýbrž jen tak nad plamenem,\
-  nýbrž jen tak nad plamenem, jéjéjé.
+  #c[G]Nutno ještě podotknouti, #c[D7]jéjejé,\
+  #c[D7]že si vlasy kulmou kroutí, #c[G]jéjejé,\
+  #c[G]nesuší si #c[G7]vlasy fénem, #c[C]nýbrž jen tak #c[Cmi]nad plamenem,\
+  #c[G]nýbrž jen tak #c[E7]nad plamenem, #c[A7]jé#c[D7]jé#c[G]jé.
 ]
 
 #verse[
-  Jednou vlasy sežehla si, jéjejé,\
-  tím pádem je konec krásy, jéjejé,\
-  když přistoupí ráno k oknu, nemá vlasy samou loknu,\
-  nemá vlasy samou loknu, jéjéjé.
+  #c[G]Jednou vlasy sežehla si, #c[D7]jéjejé,\
+  #c[D7]tím pádem je konec krásy, #c[G]jéjejé,\
+  #c[G]když přistoupí #c[G7]ráno k oknu, #c[C]nemá vlasy #c[Cmi]samou loknu,\
+  #c[G]nemá vlasy #c[E7]samou loknu, #c[A7]jé#c[D7]jé#c[G]jé.
 ]
 
 #verse[
-  O vlasy už nestará se, jéjejé,\
-  a diví se světa kráse, jéjejé,\
-  vidí plno jinejch věcí, a to za to stojí přeci,\
-  a to za to stojí přeci, jéjéjé.
+  #c[G]O vlasy už nestará se, #c[D7]jéjejé,\
+  #c[D7]a diví se světa kráse, #c[G]jéjejé,\
+  #c[G]vidí plno #c[G7]jinejch věcí, #c[C]a to za to #c[Cmi]stojí přeci,\
+  #c[G]a to za to #c[E7]stojí přeci, #c[A7]jé#c[D7]jé#c[G]jé.
 ]
 

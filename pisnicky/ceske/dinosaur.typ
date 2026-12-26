@@ -4,6 +4,9 @@
   title: [Dinosaur],
   author: [Kruh 19],
   url: "https://www.youtube.com/watch?v=0W-H1hW-uno",
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 

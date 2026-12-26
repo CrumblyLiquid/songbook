@@ -8,17 +8,17 @@
 )
 
 #verse[
-  #c[D]Kolik je na světě #c[Hmi (A)]očí\
+  #c[D]Kolik je na světě #c[Hmi]očí#c[A]\
   #c[D]kolik je na světě #c[Emi]snů\
   #c[Emi]kolik se koleček #c[F\#mi]točí\
   #c[G]kolik je nocí a #c[A]dnů.
 ]
 
 #verse[
-  Kolik je na světě moří\
-  kolik je na světě řek\
-  kolik je smutků a hoří\
-  kolik je rozlitých mlék.
+  #c[D]Kolik je na světě #c[G]moří#c[A]\
+  #c[D]kolik je na světě #c[Emi]řek\
+  #c[Emi]kolik je smutků a #c[F\#mi]hoří\
+  #c[G]kolik je rozlitých #c[A]mlék.
 ]
 
 #chorus[
@@ -29,23 +29,23 @@
 ]
 
 #verse[
-  Kolik je na světě poupat\
-  kolik je na světě knih\
-  kolik je jezevčích doupat\
-  kolik je jezevců v nich.
+  #c[D]Kolik je na světě #c[G]poupat#c[A]\
+  #c[D]kolik je na světě #c[Emi]knih\
+  #c[Emi]kolik je jezevčích #c[F\#mi]doupat\
+  #c[G]kolik je jezevců v #c[A]nich.
 ]
 
 #verse[
-  Kolik je na světě školek\
-  kolik je na světě škol\
-  kolik je kluků a holek\
-  kolik je šlapacích kol.
+  #c[D]Kolik je na světě #c[G]školek#c[A]\
+  #c[D]kolik je na světě #c[Emi]škol\
+  #c[Emi]kolik je kluků a #c[F\#mi]holek\
+  #c[G]kolik je šlapacích #c[A]kol.
 ]
 
 #chorus[
-  Toho i toho je mnoho\
-  toho i toho je moc\
-  jediné slunce je jedno\
-  a to když zajde je noc.
+  #c[D]Toho i toho je #c[A]mnoho\
+  #c[C]toho i toho je #c[G]moc\
+  #c[D]jediné slunce je #c[A]jedno\
+  a to když #c[Hmi]zajde #c[A] #c[G]je #c[D]noc.
 ]
 

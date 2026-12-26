@@ -16,52 +16,50 @@
 ]
 
 #verse[
-  Ten, kdo nepřekládal uhlí, šíf když na mělčinu vjel,\
-  málo zná, málo zná,\
-  ten, kdo neměl tělo ztuhlý, až se nočním chladem chvěl,\
-  ať se na Hudsonský šífy najmout dá, jo ho ho.
+  Ten, kdo #c[Ami]nepřekládal uhlí, šíf když na mělčinu #c[C]vjel,#c[G]\
+  málo #c[Ami]zná, málo zná,\
+  ten, kdo #c[Ami]neměl tělo ztuhlý, až se #c[G]nočním chladem chvěl,\
+  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #c[G]jo ho #c[Ami]ho.
 ]
 
 #chorus[
-  Tak #c[F]ahoj, páru tam #c[Ami]hoď, ať #c[G]do pekla se dříve dohra#c[Ami]bem,\
+  #snip[Tak #c[F]ahoj, páru tam #c[Ami]hoď], ať #c[G]do pekla se dříve dohra#c[Ami]bem,\
   #c[G]jo ho #c[Ami]ho, #c[G]jo ho #c[Ami]ho.
+]<hudsonsky-sify>
+
+#verse[
+  Ten, kdo #c[Ami]nezná noční zpěvy zaros#c[C]tenejch lodníků,\
+  jako #c[G]já, jó jako #c[Ami]já,\
+  ten, kdo #c[Ami]cejtí se bejt chlapem, umí #c[G]dělat rotyku,\
+  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #c[G]jo ho #c[Ami]ho.
 ]
 
 #verse[
-  Ten, kdo nezná noční zpěvy zarostenejch lodníků,\
-  jako já, jó jako já,\
-  ten, kdo cejtí se bejt chlapem, umí dělat rotyku,\
-  ať se na Hudsonský šífy najmout dá, jo ho ho.
+  Ten, kdo #c[Ami]má na bradě mlíko, kdo se #c[C]rumem neopil,\
+  málo #c[G]zná, jó málo #c[Ami]zná,\
+  kdo ne#c[Ami]cejtil hrůzu z vody, kde se #c[G]málem utopil,\
+  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #c[G]jo ho #c[Ami]ho.
+]
+
+#chorus(ref: <hudsonsky-sify>)
+
+#verse[
+  Kdo má #c[Ami]roztrhaný boty, kdo má #c[C]pořád jenom hlad,\
+  jako #c[G]já, jó jako #c[Ami]já,\
+  kdo chce #c[Ami]celý noci čuchat pekel#c[G]nýho vohně smrad,\
+  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #c[G]jo ho #c[Ami]ho.
 ]
 
 #verse[
-  Ten, kdo má na bradě mlíko, kdo se rumem neopil,\
-  málo zná, jó málo zná,\
-  kdo necejtil hrůzu z vody, kde se málem utopil,\
-  ať se na Hudsonský šífy najmout dá, jo ho ho.
+  Kdo chce #c[Ami]zhebnout třeba zejtra, komu #c[C]je to všechno fuk,\
+  kdo je #c[G]sám, jó jako #c[Ami]já,\
+  kdo má #c[Ami]srdce v správným místě, kdo je #c[G]prostě príma kluk,\
+  ať se #c[Ami]na Hudsonský #c[G]šífy najmout #c[Ami]dá, #c[G]jo ho #c[Ami]ho.
 ]
 
-#chorus[
-  Ahoj, páru tam hoď...
-]
-
-#verse[
-  Kdo má roztrhaný boty, kdo má pořád jenom hlad,\
-  jako já, jó jako já,\
-  kdo chce celý noci čuchat pekelnýho vohně smrad,\
-  ať se na Hudsonský šífy najmout dá, jo ho ho.
-]
-
-#verse[
-  Kdo chce zhebnout třeba zejtra, komu je to všechno fuk,\
-  kdo je sám, jó jako já,\
-  kdo má srdce v správným místě, kdo je prostě príma kluk,\
-  ať se na Hudsonský šífy najmout dá, jo ho ho.
-]
-
-#chorus[
-  Ahoj, páru tam hoď, ať do pekla se dříve dohrabem,\
-  jo ho ho, jo ho ho.\
-  jo ho ho, jo ho ho.
+#chorus(ref: <hudsonsky-sify>)[
+  A#c[F]hoj, páru tam #c[Ami]hoď, ať #c[G]do pekla se dříve dohra#c[Ami]bem,\
+  #c[G]jo #c[Ami]ho ho, #c[G]jo #c[Ami]ho ho.\
+  #c[G]jo ho #c[A]ho, jo ho ho.
 ]
 

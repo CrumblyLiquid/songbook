@@ -15,9 +15,9 @@
 ]
 
 #verse[
-  Když přichází noc, tak cítím jak moc tvé světlo mi schází\
-  Promítne krátce svůj stín někde v dálce, tvá duše se ztrácí\
-  Zdá se nezbylo nic, jenže čím dál tím víc
+  Když #c[F]přichází noc, tak cítím jak moc tvé #c[C]světlo mi schází\
+  #c[F]Promítne krátce svůj stín někde v dálce, tvá #c[C]duše se ztrácí\
+  Zdá se #c[Gmi]nezbylo nic, jenže čím dál tím víc#c[B C]
 ]
 
 #chorus[
@@ -28,9 +28,9 @@
 ]<voda-ziva-chorus>
 
 #verse[
-  Když končí se den a usne má zem, nevnímám čas\
-  Vrací se zpět můj niterní svět, snad probudí nás\
-  Zdá se nezbylo nic, jenže čím dál tím víc
+  Když #c[F]končí se den a usne má zem, #c[C]nevnímám čas\
+  #c[F]Vrací se zpět můj niterní svět, snad#c[C] probudí nás\
+  Zdá se #c[Gmi]nezbylo nic, jenže čím dál tím víc#c[B C]
 ]
 
 #chorus(ref: <voda-ziva-chorus>)

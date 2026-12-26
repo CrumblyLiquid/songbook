@@ -7,7 +7,7 @@
 )
 
 #verse[
-  #c[E]Zavolejte stráže, zbláznilo se páže\
+  #snip[#c[E]Zavolejte stráže, zbláznilo se páže]\
   #c[H]zbláznilo se páže, #c[E]prý chce dobýt hrad
 ]<zavolejte-straze-verse>
 
@@ -22,7 +22,7 @@
 ]
 
 #verse[
-  #c[E]To neznáte páže, s koulí velké ráže\
+  #snip[#c[E]To neznáte páže, s koulí velké ráže]\
   #c[H]s koulí velké ráže, #c[E]může se to stát
 ]<zavolejte-straze-verse-2>
 

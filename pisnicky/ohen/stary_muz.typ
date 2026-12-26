@@ -17,24 +17,24 @@
   a budu #c[G]starý muž,#c[Hmi Emi C D] #c[G]starý muž.#c[Hmi Emi C D]
 ]
 #verse[
-  Až budu starým mužem, pořídím si starý byt\
-  a jedno staré rádio,\
-  až budu starým mužem, budu svoje místo mít\
-  u okna kavárny Avion,\
-  koupím si pergamen, štětec a tuš\
-  a budu pozorovat lidi, kam jdou asi,\
-  a budu starý muž, a budu starý muž.
+  #c[G]Až budu starým mužem, #c[Hmi]pořídím si starý #c[Emi]byt\
+  a jedno #c[C]staré #c[D]rádio,\
+  #c[G]až budu starým mužem, #c[Hmi]budu svoje místo #c[Emi]mít\
+  u okna #c[C]kavárny #c[D]Avion,\
+  #c[G]koupím si pergamen, #c[Hmi]štětec a tuš\
+  a budu #c[Emi]pozorovat lidi, kam jdou #c[D]asi,\
+  a budu #c[G]starý #c[Hmi]muž#c[Emi C D], a budu #c[G]starý #c[Hmi]muž#c[Emi C D].
 ]
 #chorus[
   #c[C C/H Ami C/H C C/H Ami C/H C C/H Ami C/H C C/H D]Na na na ...
 ]
 #verse[
-  Až budu starým mužem, budu černý oblek mít\
-  a šedou vázanku,\
-  až budu starým mužem, budu místo vody pít\
-  lahodné víno ze džbánku,\
-  koupím si pergamen, štětec a tuš\
-  a budu mlčet, jako mlčí ti, kdo vědí už,\
-  starý muž, starý muž.
+  #c[G]Až budu starým mužem, #c[Hmi]budu černý oblek #c[Emi]mít\
+  a #c[C]šedou #c[D]vázanku,\
+  #c[G]až budu starým mužem, #c[Hmi]budu místo vody #c[Emi]pít\
+  lahodné #c[C]víno #c[D]ze džbánku,\
+  #c[G]koupím si pergamen, #c[Hmi]štětec a tuš\
+  a budu #c[Emi]mlčet, jako mlčí ti, kdo #c[C]vědí už,#c[D]\
+  #c[G]starý muž#c[G/H Emi C D], #c[G]starý muž#c[G/H Emi C D].
 ]
 

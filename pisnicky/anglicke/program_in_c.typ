@@ -30,7 +30,7 @@
   Don't sink your #c[C]app with runtime #c[D]bloat,\
   software in #c[Emi]C will stay afloat#c[A7]!\
   Do what you #c[C]want there, close to the #c[D]hardware, program in #c[G]C!
-]
+]<program>
 
 #verse[
   With C all the coders' happy, as its all procedural\
@@ -39,7 +39,7 @@
   But when you abuse the memory, you're bottlenecked, that's a fact!
 ]
 
-#chorus[
+#chorus(ref: <program>)[
   Oh well, program in C! Program in C!\
   Nobody's faster, -O2's the master indubitably!\
   We what the coders like to roast\
@@ -47,7 +47,7 @@
   Pure satisfaction, little abstraction, Program in C!
 ]
 
-#chorus[
+#chorus(ref: <program>)[
   Program in C! Program in C!\
   Neither exceptions, nor your contemption, can bother me!\
   Windows and Linux demonstrate,\

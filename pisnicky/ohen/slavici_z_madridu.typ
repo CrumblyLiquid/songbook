@@ -21,17 +21,17 @@
   #c[Ami]Nanana...
 ]<slavici-z-madridu-chorus>
 #verse[
-  Ženy jsou krásný a cudný, mnohá se ve mně zhlídla,\
-  oči jako dvě studny, vlasy jak havraní křídla,\
-  dobře vím, co znamená pád do nástrah dívčího klína,\
-  někdo má pletky rád, já si dám sklenici vína.
+  #c[Emi]Ženy jsou krásný a c#c[H7]udný, mnohá se ve mně #c[Emi]zhlídla,\
+  oči jako dvě #c[H7]studny, vlasy jak havraní #c[Emi]křídla,\
+  dobře vím, co znamená #c[H7]pád do nástrah dívčího #c[Emi]klína,\
+  někdo má pletky #c[H7]rád, já si dám sklenici #c[Emi]vína#c[E7].
 ]
 #chorus(ref: <slavici-z-madridu-chorus>)
 #verse[
-  Nebe je modrý a zlatý, ženy krásný a cudný,\
-  mantily, sváteční šaty, oči jako dvě studny,\
-  zmoudřel jsem stranou od lidí, jsem jak ta zahrada stinná,\
-  kdo chce, ať mi závidí, já si dám sklenici vína.
+  #c[Emi]Nebe je modrý a z#c[H7]latý, ženy krásný a #c[Emi]cudný,\
+  mantily, sváteční #c[H7]šaty, oči jako dvě #c[Emi]studny,\
+  zmoudřel jsem stranou od l#c[H7]idí, jsem jak ta zahrada #c[Emi]stinná,\
+  kdo chce, ať mi zá#c[H7]vidí, já si dám sklenici #c[Emi]vína#c[E7].
 ]
 #chorus(ref: <slavici-z-madridu-chorus>)
 

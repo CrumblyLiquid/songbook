@@ -30,9 +30,9 @@
 
 
 #verse[
-  Já pozval jsem Tě k sobě domů, tenkrát se to ještě smělo,\
-  a tam jsem zjistil, že máš hladký, bílý, smělý tělo,\
-  a k tomu jsme popíjeli svoje oblíbený Malagelo.
+  Já #c[G]pozval jsem Tě k sobě domů, #c[C]tenkrát #c[D]se to ještě #c[G]smělo,#c[C D]\
+  a #c[G]tam jsem zjistil, že máš hladký, #c[C]bílý, #c[D]smělý #c[G]tělo,#c[C D]\
+  a #c[G]k tomu jsme popíjeli svoje #c[C]oblíbený #c[D]Mala#c[G]gelo.
 ]
 
 
@@ -49,24 +49,24 @@
 #solo[#rep(4)[G C D]]
 
 #verse[
-  Já potkal jsem Tě na ulici, byla jsi zase jako dělo\
-  a do tmy svítilo tvoje mladý bílý smělý čelo\
-  a v tašce sis nesla svoje oblíbený Malagelo.
+  Já #c[G]potkal jsem Tě na ulici, byla jsi #c[C]zase ja#c[D]ko dělo#c[G C D]\
+  a #c[G]do tmy svítilo tvoje mladý #c[C]bílý #c[D]smělý čelo#c[G C D]\
+  a #c[G]v tašce sis nesla svoje #c[C]oblíbený #c[D]Mala#c[G]gelo.
 ]
 
 #chorus(ref: <malagelo-chorus>)
 
 #bridge[
-  Tak puč mi puč, Malagelo,\
+  Tak #c[G]pu#c[G]#c[D]#c[C]č mi pu#c[G]#c[D]#c[C]č, #c[C]Mala#c[D]ge#c[G]lo#c[C D],\
   #rep(3)[puč mi puč, Malagelo]\
 ]
 
-#chorus[
-  Mala, mala, mala, mala, mala, Malagelo,\
-  mala a mala, mala, Malagelo,\
-  #rep(2)[mala, mala, mala, Malagelo,]\
-  #rep(2)[mala a mala, Malagelo,]\
-  mala, mala, mala, mala, Malagééééélóóó.
+#chorus(ref: <malagelo-chorus>)[
+  #c[G]Mala, mala, mala, mala, #c[C]mala, Mala#c[D]gelo,\
+  #c[G]mala a mala, #c[C]mala, Mala#c[D]gelo,#c[G]\
+  #rep(2)[#c[G]#c[D]#c[C]mala, mala, mala, #c[C]Mala#c[D]gelo,]#c[G]\
+  #rep(2)[#c[G]#c[D]#c[C]mala a mala, #c[C]Mala#c[D]gelo,]#c[G]\
+  mala, mala, #c[C]mala, mala, Mala#c[D]gééééé#c[G]ló#c[D]óó.
 ]
 
 #bridge(ref: <malagelo-bridge>)

@@ -23,10 +23,10 @@
 ]<az-se-k-nam-pravo-vrati-chorus>
 
 #verse[
-  Kam chci, tam půjdu, a co chci, budu číst,\
-  _až se k nám právo vrátí,_\
-  a na co mám chuť, to budu jíst,\
-  _až se k nám právo vrátí._
+  Kam #c[Dmi]chci, tam #c[Dmi7/C]půjdu, a #c[G/H]co chci, budu #c[Gmi/B]číst,\
+  _#c[A7]až se k nám právo #c[Dmi]vrátí,_\
+  a #c[Dmi]na co mám #c[Dmi7/C]chuť, to #c[G/H]budu #c[Gmi/B]jíst,\
+  _#c[A7]až se k nám právo #c[Dmi]vrátí._#c[Dmi]#c[A7]#c[Gmi/B]#c[G/H]#c[Dmi7/C]#c[Dmi]#c[Dmi]#c[A7]#c[Gmi/B]#c[G/H]#c[Dmi7/C]#c[Dmi]
 ]
 
 #verse[
@@ -40,9 +40,9 @@
 #chorus(ref: <az-se-k-nam-pravo-vrati-chorus>)
 
 #verse[
-  Chci klidně chodit spát a beze strachu vstávat,\
-  _až se k nám právo vrátí,_\
-  své děti po svém vychovávat,\ _až se k nám právo vrátí._
+  Chci #c[Dmi]klidně chodit #c[Dmi7/C]spát a #c[G/H]beze strachu #c[Gmi/B]vstávat,\
+  _#c[A7]až se k nám právo #c[Dmi]vrátí,_\
+  #c[Dmi]své děti #c[Dmi7/C]po svém #c[G/H]vycho#c[Gmi/B]vávat,\ _#c[A7]až se k nám právo #c[Dmi]vrátí._#c[Dmi]#c[A7]#c[Gmi/B]#c[G/H]#c[Dmi7/C]#c[Dmi]#c[Dmi]#c[A7]#c[Gmi/B]#c[G/H]#c[Dmi7/C]#c[Dmi]
 ]
 
 #verse[

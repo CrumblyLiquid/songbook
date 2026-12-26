@@ -18,10 +18,10 @@
   #c[Ami7]starší jsme jen o pár #c[D]let.#c[Dsus4 D]
 ]
 #verse[
-  Tenkrát byly děti malý,\
-  ale život utíká,\
-  už na "táto" slyší jinej,\
-  i když si tak neříká.
+  Tenkrát byly děti #c[G]malý,\
+  ale život #c[Hmi]utíká,#c[Bmi]\
+  #c[Ami]už na "táto" slyší #c[G]jinej,\
+  i #c[Ami]když si tak neří#c[D]ká.
 ]
 
 #chorus[
@@ -32,24 +32,24 @@
 ]
 
 #verse[
-  Kluci tenkrát, co tě znali,\
-  všude, kde jsem s tebou byl,\
-  "Amazonka" říkávali,\
-  a já hrdě přisvědčil.
+  Kluci tenkrát, co tě #c[G]znali,\
+  všude, kde jsem s tebou #c[Hmi]byl,#c[Bmi]\
+  "#c[Ami]Amazonka" říká#c[G]vali,\
+  a #c[Ami]já hrdě přisvěd#c[D]čil.
 ]
 
 #verse[
-  Tvoje strachy, že ti mládí\
-  pod rukama utíká\
-  vedly k tomu, že ti nikdo\
-  "Amazonka" neříká.
+  Tvoje strachy, že ti #c[G]mládí\
+  pod rukama utí#c[Hmi]ká#c[Bmi]\
+  #c[Ami]vedly k tomu, že ti #c[G]nikdo\
+  "Ama#c[Ami]zonka" neří#c[D]ká.
 ]
 
 #verse[
-  Zlatý kráse cingrlátek,\
-  jak sis časem myslela\
-  vadil možná trampskej šátek,\
-  nosit dáls' ho nechtěla.
+  Zlatý kráse cingr#c[G]látek,\
+  jak sis časem mysle#c[Hmi]la#c[Bmi]\
+  #c[Ami]vadil možná trampskej #c[G]šátek,\
+  nosit #c[Ami]dáls' ho nechtě#c[D]la.
 ]
 
 #chorus[

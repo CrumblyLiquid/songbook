@@ -10,11 +10,11 @@
 
 #chorus[
   #rep[
-    Budu se #c[C]dívat, jak vstáváš a #c[Emi]jdeš,\
+    #snip[Budu se #c[C]dívat, jak vstáváš a #c[Emi]jdeš],\
     rovnáš si #c[D]záda, čistí tě #c[Ami]déšť.\
     Za chvíli #c[C]na mě zapome#c[Emi]neš a na strachy #c[D]taky.
   ]
-]
+]<jericho>
 
 #verse[
   Nenech se #c[D]mást, to všechno co vidíš se #c[A]zdá.\
@@ -24,10 +24,10 @@
 ]
 
 
-#chorus[
+#chorus(ref: <jericho>)[
   #snip[Budu se dívat, jak vstáváš a jdeš]...\
   ...na bolest.
-]<jericho-chorus>
+]<jericho-na-bolest>
 
 #solo[
   D A Emi G D A
@@ -40,7 +40,7 @@
   na nejhlubším místě teď #c[Emi]bolí mě, tvá #c[G]poslední #c[D]dobrá rá#c[A]na.
 ]
 
-#chorus(ref: <jericho-chorus>)
+#chorus(ref: <jericho>)
 
 #bridge[
   #c[F]Všichni to říkali #c[Ami]my se jim vysmáli.\
@@ -49,7 +49,7 @@
   #c[G]od tebe hnala mě #c[Dmi]pryč vina má.
 ]
 
-#chorus[
+#chorus(ref: <jericho>)[
   #rep[
     Chtěl jsem se #c[C]dívat, jak vstáváš a #c[Emi]jdeš,\
     rovnáš si #c[D]záda, čistí tě #c[Ami]déšť.\

@@ -4,7 +4,9 @@
   title: [Marie],
   author: [Tomáš Klus],
   url: "https://www.youtube.com/watch?v=8kgtZNUglnA",
-  line_spacing: (desktop: 0.60em),
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.90em),
   doc,
 )
 

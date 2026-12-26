@@ -43,10 +43,10 @@
 ]
 
 #verse[
-  Říkáš, že svět je krásnej, svět je zlej,
-  až naše hvězda zhasne, haudy, haudy, heéééj.\
-  Štěstím se lůza brodí, naříká,
-  hledá a pravdu rodí, neví, nesvlíká, se lásko.\
+  #c[F]Říkáš, že svět je krásnej,#c[Ami] svět je zlej,
+  #c[Dmi]až naše hvězda zhasne, #c[B]haudy, haudy, heéééj.\
+  #c[F]Štěstím se lůza brodí,#c[Ami] naříká,
+  #c[Dmi]hledá a pravdu rodí, #c[B]neví, nesvlíká, se lásko.\
   A hrubý síly vzývám, snídám bezpráví,\
   tvý oči v hlavě vídám, je to všechno jedna velká síla.
 ]

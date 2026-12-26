@@ -30,9 +30,9 @@
 #verse[
   Už dlouho šlapu po světě a čekám, co se ještě stane,\
   mám pořád duši dítěte a říkají mi starý pane.\
-  Já citově jsem založen, při smutných filmech slzy roním\
-  a měl jsem taky málo žen, teď už to asi nedohoním,\
-  už to nedohoním.
+  Já cito#c[C]vě jsem založen, při smutných #c[F]filmech slzy roním\
+  a měl jsem #c[Ami]taky málo žen, teď už to #c[G]asi nedohoním,\
+  už to nedo#c[C]honím.
 ]
 
 #chorus(ref: <ani-k-staru>)[

@@ -12,7 +12,7 @@
   snad se mi #c[E]zdáš, nebo nechápu nic,\
   snad jsem jen #c[F\#mi]blázen, co chtěl by #c[D]víc,\
   ty můj #c[A]vánku, skládanko #c[Hmi]hezká z kouzelnejch #c[E]chvil.
-]
+]<skladanka>
 
 #verse[
   Do závě#c[A]sů nutí se #c[Hmi]den a my máme #c[A]půlnoc,\
@@ -30,8 +30,9 @@
   tak zase #c[A]zítra, ty můj #c[Hmi]vánku milova#c[E]ný.
 ]
 
-#verse[
-  \= \1\.\
+#verse(ref: <skladanka>)[
+  Tak od dneška vím, jak zavíráš oči...
+
   ...milova#c[A]ná
 ]
 

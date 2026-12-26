@@ -6,6 +6,7 @@
   // TODO: Default transposition
   transpose: -3,
   capo: 3,
+  columns: (desktop: 2),
   doc,
 )
 
@@ -20,14 +21,17 @@
   #c[B]Zvládl #c[B/D]jsem kurz #c[D\#]sváře#c[F7]cí,\
   #c[B]uva#c[B/D]řit si #c[D\#]kuře#c[F7]cí,\
   #c[B]stihl #c[D7]jsem i #c[Gmi]tele#c[B7/F]cí,\
-  ale #c[D\#]z diplomky #c[F]nemám #c[B]nic. Nanana nanana.
+  ale #c[D\#]z diplomky #c[F]nemám #c[B]nic.\
+  Nanana nanana.
 ]
 
 #chorus[
   #snip[#c[B]Nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic],\
-  #c[C7]a tak zpívám #c[F]z plných #c[B]plic, nanana nana\
+  #c[C7]a tak zpívám #c[F]z plných #c[B]plic,\
+  nanana nana\
   že #c[B]nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic,\
-  to #c[C7]bude sranda #c[F]u stát#c[B]nic. Nanana.
+  to #c[C7]bude sranda #c[F]u stát#c[B]nic.\
+  Nanana.
 ]<z-diplomky-nemam-nic-chorus>
 
 #verse[
@@ -41,7 +45,8 @@
   #c[B]Stih jsem #c[B/D]usnout #c[D\#]na se#c[F7]ně,\
   #c[B]ocho#c[B/D]čit si #c[D\#]tule#c[F7]ně,\
   #c[B]oho#c[D7]lit si #c[Gmi]hole#c[B7/F]ně,\
-  ale #c[D\#]z diplomky #c[F]nemám #c[B]nic. Nanana nanana.
+  ale #c[D\#]z diplomky #c[F]nemám #c[B]nic.\
+  Nanana nanana.
 ]
 
 #chorus(ref: <z-diplomky-nemam-nic-chorus>)
@@ -50,7 +55,8 @@
   #c[D]Termín se neúprosně #c[Gmi]blíží,\
   #c[C7]chodím už jen s hlavou svěše #c[Fmaj]nou,\
   #c[D]termín už se neúprosně #c[Gmi]blí#c[F\#7]ží,\
-  #c[B/F]stih jsem dohrát GTÁčko, #c[F7]tak si ho dám ještě jednou.
+  #c[B/F]stih jsem dohrát GTÁčko,\
+  #c[F7]tak si ho dám ještě jednou.
 ]
 
 #verse[
@@ -69,7 +75,7 @@
 
 #chorus(ref: <z-diplomky-nemam-nic-chorus>)
 
-#chorus[
+#chorus(ref: <z-diplomky-nemam-nic-chorus>)[
   #c[B]Nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic,\
   #c[C7]a tak zpívám #c[F]z plných #c[B]plic,\
   že #c[B]nic, #c[D]nic, #c[Gmi]nemám #c[B7/F]nic,\

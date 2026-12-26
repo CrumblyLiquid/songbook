@@ -18,10 +18,10 @@
 ]
 
 #verse[
-  Ptala se máma, zajímalo to tetu\
-  i zoufalýho dějepisáře v kabinetu\
-  jo, kdyby na mě dneska stejnej dotaz měl\
-  moc rád bych mu odpověděl... (já pane učitel)
+  #c[C]Ptala se máma, zají#c[Dmi]malo to tetu\
+  #c[G]i zoufalýho dějepi#c[C]sáře v kabinetu\
+  #c[Ami]jo, kdyby na mě dneska #c[Dmi]stejnej dotaz měl\
+  moc #c[G]rád bych mu odpově#c[C]děl... (já pane učitel)
 ]
 
 #chorus[
@@ -34,17 +34,17 @@
 ]
 
 #verse[
-  Občas se zdá že účel dospívání\
-  je úspěšně se vyvinout ve vzorný plátce daní\
-  možná by ale někdy stálo za to říct,\
-  že život je i něco víc.
+  #c[C]Občas se zdá že #c[Dmi]účel dospívání\
+  je #c[G]úspěšně se vyvinout ve #c[C]vzorný plátce daní\
+  #c[Ami]možná by ale někdy #c[Dmi]stálo za to říct,\
+  že #c[G]život je i něco #c[C]víc.
 ]
 
 #verse[
-  Víc než do kanclu z kanclu splácet hypotéku\
-  a ke kafi si ráno dát tři cukry a hrst léků\
-  život je dar tak žij ho než uteče ti\
-  čekáním na důchod ve stopěti
+  Víc než #c[C]do kanclu z kanclu #c[Dmi]splácet hypotéku\
+  a #c[G]ke kafi si ráno dát tři #c[C]cukry a hrst léků\
+  #c[Ami]život je dar tak žij ho #c[Dmi]než uteče ti\
+  čekáním #c[G]na důchod ve stopě#c[C]ti
 ]
 
 #chorus[

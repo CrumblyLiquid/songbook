@@ -13,8 +13,8 @@
 ]<neni-nutno-verse>
 
 #verse[
-  Chceš-li, trap se, že ti v kapse zlaté mince nechřestí,\
-  nemít žádné kamarády, tomu já říkám neštěstí.
+  #c[A]Chceš-li, trap se, že ti v kapse zlaté mince nechřes#c[Hmi]tí,\
+  #c[E7]nemít žádné kamarády, #c[E7]tomu já říkám neštěs#c[A]tí.
 ]
 
 #chorus[

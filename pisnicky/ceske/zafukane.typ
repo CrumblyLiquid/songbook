@@ -24,23 +24,23 @@
 ]<zafukane-solo>
 
 #verse[
-  Už vašu chalupu z dálky vidím, srdce sa ozvalo, bit ho slyším,\
-  snáď enom pár kroků mi zostává, a budu u Tvého okénka stát.
+  #c[Ami]Už vašu #c[Asus2]chalupu #c[Ami]z dálky vi#c[Asus2]dím, #c[Ami]srdce sa #c[C]ozvalo, #c[G]bit ho sly#c[Ami]ším,\
+  #c[C]snáď enom #c[G]pár kroků mi zostá#c[C]vá, #c[F]a budu #c[C]u Tvého #c[E]okénka #c[Ami]stát#c[Fmaj7 Ami Esus4].
 ]
 
 #chorus[
-  #rep[Zafúkané, zafúkané, okénko k Tobě je zafúkané.]
+  #rep[#c[Ami]Zafúka#c[C]né, #c[G]zafúka#c[C]né, #c[F]okénko #c[C]k Tobě je #c[Dmi]zafúka#c[E]né.]#c[Ami]#c[E]#c[Dmi]#c[F]#c[C]#c[G]#c[C]#c[Ami]
 ]
 
 #solo(ref: <zafukane-solo>)
 
 #verse[
-  Od Tvého okna sa smutný vracám, v závějoch zpátky dom cestu hledám,\
-  spadl sněh na srdce zatúlané, aj na mé stopy - sú zafúkané.
+  #c[Ami]Od Tvého #c[Asus2]okna sa #c[Ami]smutný vra#c[Asus2]cám, #c[Ami]v závějoch #c[C]zpátky dom #c[G]cestu hle#c[Ami]dám,\
+  #c[C]spadl sněh #c[G]na srdce zatúla#c[C]né, #c[F]aj na mé #c[C]stopy - sú #c[E]zafúka#c[Ami]né#c[Fmaj7 Ami Esus4].
 ]
 
 #chorus[
-  #rep[Zafúkané, zafúkané, mé stopy k Tobě sú zafúkané.]
+  #rep[#c[Ami]Zafúka#c[C]né, #c[G]zafúka#c[C]né, #c[F]mé stopy #c[C]k Tobě sú #c[Dmi]zafúka#c[E]né.]#c[Ami]#c[E]#c[Dmi]#c[F]#c[C]#c[G]#c[C]#c[Ami]
 ]
 
 #solo(ref: <zafukane-solo>)

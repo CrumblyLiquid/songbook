@@ -14,22 +14,22 @@
   Je válka #c[Dmi]růží, #c[Gmi]derry, derry, #c[A]derry down-a-#c[Dmi]down.
 ]
 #verse[
-  Nečekej soucit od rváče, derry down, hej, down-a-down,\
-  kdo zabíjí ten nepláče, derry down,\
-  na těle mrtvé krajiny se mečem píšou dějiny,\
-  je válka růží, down, derry, derry, derry down, a-down.
+  Ne#c[Dmi]čekej soucit #c[G]od rváče, #c[Dmi]derry down, hej, #c[A]down-a-down,\
+  #c[Dmi]kdo zabíjí ten #c[G]nepláče, derry #c[Dmi]down,#c[A]\
+  na #c[F]těle mrtvé #c[C]krajiny#c[A] se #c[Dmi]mečem #c[Dmi7/C]píšou #c[Gmi/B]dějiny,#c[A]\
+  je válka #c[Dmi]růží, down, #c[Gmi]derry, derry, #c[A]derry down, a-#c[Dmi]down.#c[G/D Dmi G/D]
 ]
 #verse[
-  Dva erby, dvojí korouhev, derry down, hej, down-a-down,\
-  dva rody živí jeden hněv, derry down,\
-  kdo změří, kam se nahnul trůn, zda k Yorkům nebo k\
-  Lancastrům,\
-  je válka růží, down, derry, derry, derry down, a-down.
+  Dva #c[Dmi]erby, dvojí #c[G]korouhev, #c[Dmi]derry down, hej, #c[A]down-a-down,\
+  #c[Dmi]dva rody živí #c[G]jeden hněv, derry #c[Dmi]down,#c[A]\
+  kdo #c[F]změří, kam se #c[C]nahnul #c[A]trůn, zda k #c[Dmi]Yorkům#c[Dmi7/C] nebo k\
+  #c[Gmi/B]Lanca#c[A]strům,\
+  je válka #c[Dmi]růží, down, #c[Gmi]derry, derry, #c[A]derry down, a-#c[Dmi]down.
 ]
 #verse[
-  Dva erby, dvojí korouhev, derry down, hej, down-a-down,\
-  však hlína pije jednu krev, derry down,\
-  ať ten či druhý přežije, vždy nejvíc ztratí Anglie,\
-  je válka růží, down, derry, derry, derry down, a-down.
+  Dva #c[Dmi]erby, dvojí #c[G]korouhev, #c[Dmi]derry down, hej, #c[A]down-a-down,\
+  #c[Dmi]však hlína pije jednu #c[G]krev, derry #c[Dmi]down,#c[A]\
+  ať #c[F]ten či druhý #c[C]přežije#c[A], vždy #c[Dmi]nejvíc #c[Dmi7/C]ztratí #c[Gmi/B]Angli#c[A]e,\
+  je válka #c[Dmi]růží, down, #c[Gmi]derry, derry, #c[A]derry down, a-#c[Dmi]down.#c[G/D Dmi G/D Dmiadd9]
 ]
 

@@ -3,7 +3,9 @@
 #show: doc => song(
   title: [Princezna ze Mlejna],
   author: [Radek Valenta],
-  spread: true,
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.95em),
   doc,
 )
 

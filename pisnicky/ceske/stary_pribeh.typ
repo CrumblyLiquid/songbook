@@ -20,10 +20,10 @@
 ]
 
 #chorus[
-  A #c[D]kdo se bojí vodou jít,\
+  #snip[A #c[D]kdo se bojí vodou jít],\
   ten podle tónů faraónů musí #c[A7]žít.\
   #c[D]Má#c[D7]vá, #c[G]mává nám #c[D]všem svo#c[A7]bodná #c[D]zem.
-]
+]<kdo-se-boji>
 
 #verse[
   Až #c[D]první krůček bude jednou za námi,\
@@ -37,9 +37,7 @@
   #c[D]Má#c[D7]vá, #c[G]mává nám #c[D]všem svo#c[A7]bodná #c[D]zem.
 ]
 
-#chorus[
-  Kdo se bojí vodou jít...
-]
+#chorus(ref: <kdo-se-boji>)
 
 #verse[
   Ten #c[D]starý příběh z knížky vám tu vykládám,\
@@ -47,6 +45,5 @@
   #c[D]Má#c[D7]vá, #c[G]mává nám #c[D]všem svo#c[A7]bodná #c[D]zem.
 ]
 
-#chorus[
-  Kdo se bojí vodou jít...
-]
+#chorus(ref: <kdo-se-boji>)
+

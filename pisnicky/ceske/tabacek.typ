@@ -4,10 +4,9 @@
   title: [Tabáček],
   author: [Chinaski],
   url: "https://www.youtube.com/watch?v=_nKNpSgEyMM",
+  line_spacing: (desktop: 0.5em),
   doc,
 )
-
-#let nchorus = chorus
 
 #verse[
   Ha#c[C]ló, kdo je tam, po zaznění tónu,\
@@ -16,7 +15,7 @@
   #c[F]volané číslo vám #c[G]neodpovídá.
 ]
 
-#nchorus[
+#chorus[
   #c[Dmi]Polevím z vysokejch #c[G]otáček, #c[C]pohoda, klídek a #c[Ami]tabáček\
   půl dne #c[Dmi]noviny číst a pak #c[G]cigáro, #c[C]pohoda klídek a #c[Ami]leháro\
   #c[Dmi]nejspíš jsem jenom #c[G]línej čím dál #c[C]víc.
@@ -29,8 +28,8 @@
   #c[F]neřešte to, pane, tohle #c[G]nemá řešení.
 ]
 
-#nchorus[
-  #c[Dmi]Polevím z vysokejch #c[G]otáček, #c[C]pohoda, klídek a #c[Ami]tabáček\
+#chorus[
+  #snip[#c[Dmi]Polevím z vysokejch #c[G]otáček], #c[C]pohoda, klídek a #c[Ami]tabáček\
   #c[Dmi]vzpomínat na to, co se #c[G]událo, #c[C]chci to tak mít nejmíň #c[Ami]na stálo\
   #c[Dmi]nejspíš jsem jenom #c[G]línej čím dál #c[C]víc.
 ]<co-se-udalo>
@@ -42,17 +41,15 @@
   #c[F]vymažte ze svýho #c[G]adresáře.
 ]
 
-#nchorus[
+#chorus[
   A #c[Dmi]pokuste se tvářit #c[G]nešťastně všude se #c[C]dočítám, že umřu #c[Ami]předčasně\
   a taky #c[Dmi]vím, že obtěžuju #c[G]okolí, čekám #c[C]konec, zatím nic #c[Ami]nebolí\
   #c[Dmi]Víceméně se to dobře #c[G]vyvíjí, život je #c[C]návykovej a někdy #c[Ami]zabíjí
 ]<umru-predcasne>
 
-#nchorus(ref: <co-se-udalo>)[
-  Polevím z vysokejch otáček...
-]
+#chorus(ref: <co-se-udalo>)
 
-#nchorus(ref: <umru-predcasne>)[
+#chorus(ref: <umru-predcasne>)[
   A pokuste se tvářit nešťastně...\
   #c[Dmi]Víceméně se to dobře #c[G]vyvíjí, život je #c[C]návykovej a někdy....
 ]

@@ -16,10 +16,10 @@
 
 
 #verse[
-  Ten, kdo jí klid navždy vzal, odešel si bůhvíkam,\
-  Dajána má v srdci žal, žije marným vzpomínkám,\
-  předstírá-li ve dne smích, pláče v nocích bezesných,\
-  krásná, bláhová Dajána.
+  #c[G]Ten, kdo jí klid #c[Emi]navždy vzal, #c[C]odešel si #c[D7]bůhvíkam,\
+  #c[G]Dajána má v #c[Emi]srdci žal, #c[C]žije marným vz#c[D7]pomínkám,\
+  #c[G]předstírá-li #c[Emi]ve dne smích, #c[C]pláče v nocích #c[D7]bezesných,\
+  #c[G]krás#c[Emi]ná, #c[C]bláho#c[D7]vá Da#c[G]jána.#c[Emi C D7]
 ]
 
 #chorus[
@@ -28,15 +28,15 @@
 ]
 
 #verse[
-  Ospalá jde ulicí, nezbaví se lásky pout,\
-  sny, jež voní skořicí, sny, jež nelze obejmout,\
-  navždy bude sama snít, nenalezne nikdy klid,\
-  krásná, bláhová Dajána.
+  #c[G]Ospalá jde #c[Emi]ulicí, #c[C]nezbaví se #c[D7]lásky pout,\
+  #c[G]sny, jež voní #c[Emi]skořicí, #c[C]sny, jež nelze #c[D7]obejmout,#c[G]\
+  navždy bude #c[Emi]sama snít, #c[C]nenalezne #c[D7]nikdy klid,\
+  #c[G]krás#c[Emi]ná, #c[C]bláho#c[D7]vá Da#c[G]jána.#c[Emi C D7]
 ]
 
 #chorus[
-  Srdce které zastesklo si, s úsměvem teď žal svůj nosí\
-  stále čeká, čeká dál, o-o, o-o, o-o-o-o-o-o-o-o-o
+  #c[G7]S#c[C]rdce které #c[Cmi]zastesklo si, #c[G]s úsměvem teď #c[G7]žal svůj nosí\
+  #c[C]stále čeká, #c[Cmi]čeká dál, o-#c[D]o, o-o, o-#c[D7]o-o-o-o-o-o-o-o
 ]
 
 #verse[

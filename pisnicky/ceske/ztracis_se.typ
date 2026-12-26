@@ -45,13 +45,13 @@
 
 #chorus(ref: <ztracis-se-chorus>)
 
-#for_variant((desktop: colbreak()))
+#for_variant((desktop: chord_colbreak()))
 
 #verse[
-  #c[F]Já přece vím, že jsem ten, co chybuje, a marně #c[G]doufá...\
+  #snip[#c[F]Já přece vím, že jsem ten], co chybuje, a marně #c[G]doufá...\
   #c[F]Já přece vím, že jsem ten, co chybuje,\
   a ke dnu #c[G]stoupá, ke dnu stoupá...
-]
+]<ja-prece-vim>
 
 #verse[
   #c[Ami]Stoupám ze dna vzhůru,\
@@ -71,7 +71,5 @@
 
 #chorus(ref: <ztracis-se-chorus>)
 
-#verse[
-  \= 4.
-]
+#verse(ref: <ja-prece-vim>)
 

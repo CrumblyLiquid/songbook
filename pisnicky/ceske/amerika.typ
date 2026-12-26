@@ -27,8 +27,8 @@
 #chorus(ref: <amerika>)
 
 #verse[
-  Na obloze křídla tažnejch ptáků, tak už na svý bráchy zavolej.\
-  Na tváře ti padaj slzy z mraků a bůh nám sebral beznaděj.\
+  #c[G]Na obloze #c[D]křídla tažnejch #c[Ami]ptáků, #c[Ami]tak už na svý bráchy zavo#c[G]lej.\
+  #c[G]Na tváře ti #c[D]padaj slzy z #c[Ami]mraků #c[Ami]a bůh nám sebral #c[G]beznaděj.\
   V duši zbylo světlo z jedný holky, do vrásek stromů padá déšť.\
   Poslední dny, hodiny a roky, do vlasů ti zabroukám ... pá pa pá pá
 ]

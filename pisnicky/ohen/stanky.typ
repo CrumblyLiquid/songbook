@@ -14,9 +14,9 @@
 ]
 
 #verse[
-  Skleniček pár a pár tahů z trávy,\
-  uteče den jak večerní zprávy,\
-  neuměj' žít a bouřej' se a neposlouchaj'.
+  #c[D]Skleniček pár a #c[G]pár tahů z trávy,\
+  #c[D]uteče den jak#c[Gmi] večerní zprávy,\
+  #c[D]neuměj' žít a#c[A7] bouřej' se a neposlouchaj'.#c[D D7]
 ]
 
 #chorus[
@@ -26,9 +26,9 @@
 ]<stanky-chorus>
 
 #verse[
-  U stánků na levnou krásu\
-  postávaj', a ze slov a hlasů\
-  poznávám, jak málo jsme jim stačili dát.
+  #c[D]U stánků#c[G] na levnou krásu\
+  #c[D]postávaj', a #c[Gmi]ze slov a hlasů\
+  #c[D]poznávám, jak #c[A7]málo jsme jim stačili dát#c[D].#c[D7]
 ]
 
 #chorus(ref: <stanky-chorus>)

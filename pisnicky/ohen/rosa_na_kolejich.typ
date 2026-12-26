@@ -24,10 +24,10 @@
 ]<rosa-na-kolejich-chorus>
 
 #verse[
-  Pajda dobře hlídá pocestný, co se nocí toulaj',\
-  co si radši počkaj', až se stmí, a pak šlapou dál,\
-  po kolejích táhnou bosí a na špagátě nosí\
-  celej svůj dům, deku a rum.
+  Pajda dobře #c[Fmi]hlídá po#c[F\#mi]cest#c[Gmi7]ný, co se nocí #c[D\#]toulaj',\
+  co si radši #c[Fmi]počkaj', až #c[F\#mi]se #c[Gmi7]stmí, a pak šlapou #c[D\#]dál,\
+  po kolejích #c[Fmi]táhnou #c[B6]bosí a #c[Cmi]na špagátě #c[Cdim]nosí\
+  celej svůj #c[Fmi]dům,#c[F\#mi Gmi7] deku a #c[D\#]rum.
 ]
 
 #chorus(ref: <rosa-na-kolejich-chorus>)

@@ -2,6 +2,9 @@
 
 #show: doc => song(
   title: [Včelí medvídci],
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 
@@ -41,6 +44,7 @@
   budem bydlet v divukrásném doupěti.
 ]
 
+#for_variant((desktop: chord_colbreak()))
 
 #verse[
   Podej kládu kamarádu a ty dojdi pro pití.\

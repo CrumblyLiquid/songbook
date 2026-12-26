@@ -17,17 +17,17 @@
   #c[D]není, #c[A]není #c[D]tu.
 ]<zabili-zabili-chorus>
 #verse[
-  Špatně ho zabili, špatně pochovali,\
-  vlci ho pojedli, ptáci rozklovali.
+  #c[D]Špatně ho #c[G]zabili, #c[Emi]špatně #c[G]pochovali,#c[D]\
+  #c[D]vlci ho #c[G]pojedli, #c[Emi]ptáci #c[G]rozklovali#c[D].
 ]
 #chorus(ref: <zabili-zabili-chorus>)
 #verse[
-  Vítr ho roznesl po dalekém kraji,\
-  havrani pro něho po poli krákají.
+  #c[D]Vítr ho #c[G]roznesl #c[Emi]po da#c[G]lekém kraji,#c[D]\
+  #c[D]havrani #c[G]pro něho #c[Emi]po po#c[G]li krákají#c[D].
 ]
 #chorus(ref: <zabili-zabili-chorus>)
 #verse[
-  Kráká starý havran, krákat nepřestane,\
-  dokud v Koločavě živý chlap zůstane.
+  #c[D]Kráká starý #c[G]havran, #c[Emi]krákat #c[G]nepřestane,#c[D]\
+  #c[D]dokud v Kolo#c[G]čavě #c[Emi]živý #c[G]chlap zůstane.#c[D]#c[G]#c[D Emi]#c[G]#c[Emi]#c[D]
 ]
 

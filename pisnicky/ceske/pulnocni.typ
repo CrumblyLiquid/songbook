@@ -15,7 +15,7 @@
 ]
 
 #bridge[
-  Hale#c[D]luja, Hale#c[Hmi]lu-u-u-u-u-#c[G]ja
+  #snip[Hale#c[D]luja], Hale#c[Hmi]lu-u-u-u-u-#c[G]ja
 ]<pulnocni-bridge>
 
 #verse[
@@ -23,14 +23,14 @@
   #c[D]Na ty co v zázrak uvěří, na ty co zpíva#c[G A]jí.
 ]
 
-#bridge[
-  #rep[Haleluja, Halelu-u-u-u-u-ja]
-]<pulnocni-bridge-2>
+#bridge(ref: <pulnocni-bridge>)
+
+#bridge(ref: <pulnocni-bridge>)
 
 #chorus[
   Beránku #c[D A]náš na nebe#c[Hmi G]sích\
   Stůj při #c[D A]nás, až přijde #c[C2]tma
-]
+]<beranku-nas>
 
 #bridge(ref: <pulnocni-bridge>)
 
@@ -39,18 +39,20 @@
   #c[D]Z kříže zbyl jenom stín, ale přesto sly#c[G A]ším.
 ]
 
-#bridge(ref: <pulnocni-bridge-2>)
+#bridge(ref: <pulnocni-bridge>)
 
-#chorus[
+#bridge(ref: <pulnocni-bridge>)
+
+#chorus(ref: <beranku-nas>)[
   Beránku #c[D A]náš na nebe#c[Hmi G]sích,\
   stůj při #c[D A]nás, až přijde #c[C2]tma.\
   Beránku #c[D A]náš na nebe#c[Hmi G]sích,\
   neopouštěj #c[D A]nás, až začnem se #c[C2]bá-á-át, bá-á-át.
 ]
 
-#bridge[
-  Haleluja, Halelu-u-u-u-u-ja\
-  Haleluja, Halelu-u-u-u-u-ja.\
+#bridge(ref: <pulnocni-bridge>)[
+  Halel#c[D]uja, Halel#c[Hmi]u-u-u-u-u-#c[G]ja#c[A]\
+  Halel#c[D]uja, Halel#c[Hmi]u-u-u-u-u-#c[G]ja.#c[A]\
   Haleluja, Halelu-u-u-u-u-ja,\
   Haleluja, Halelu-u-u-u-u-ja,\
   Haleluja

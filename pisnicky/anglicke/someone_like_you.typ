@@ -35,10 +35,10 @@
 ]<never-mind>
 
 #verse[
-  You know how the time flies,
-  only yesterday was the time of our lives\
-  We were born and raised in a summer haze,
-  bound by the surprise of our glory days
+  You #c[G]know how the #c[D]time flies,
+  only #c[Emi]yesterday was the #c[C]time of our lives\
+  We were #c[G]born and raised in a #c[D]summer haze,
+  bound #c[Emi]by the surprise of our #c[C]glory days
 ]
 
 #prechorus(ref: <someone-like-you-prechorus>)

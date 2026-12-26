@@ -16,10 +16,10 @@
   #c[D7]všechno platím, a tak: #c[G]o co vlastně kráčí.
 ]
 #verse[
-  Jídlo je nejlepší lék na lásku,\
-  v tomhle tom mám už trochu školu,\
-  když jsem ho našel, jeho život visel na vlásku,\
-  vrhnul se v zoufalosti ze psacího stolu.
+  #c[C]Jídlo je nejlepší lék #c[G/H]na lásku,\
+  #c[Ami]v tomhle tom mám už trochu #c[Emi]školu,\
+  #c[Ami]když jsem ho #c[F]našel, jeho #c[C]život #c[Emi7]visel #c[A7]na vlásku,\
+  #c[D7]vrhnul se v zoufalosti #c[G]ze psacího stolu.
 ]
 #chorus[
   #snip[#c[F]Srdce má #c[G]rozervané] #c[C]na had#c[Ami]ry\
@@ -33,16 +33,16 @@
   ale sádra #c[C]ne.
 ]<v-bufetu-chorus>
 #verse[
-  Tak, prosím, nechte toho Ondřeje,\
-  jen ať si dá, co hrdlo ráčí,\
-  když už mu osud v lásce zrovna dvakrát nepřeje,\
-  všechno platím, a tak: o co vlastně kráčí.
+  #c[C]Tak, prosím, nechte toho #c[G/H]Ondřeje,\
+  #c[Ami]jen ať si dá, co hrdlo #c[Emi]ráčí,\
+  #c[Ami]když už mu #c[F]osud #c[C]v lásce #c[Emi7]zrovna dvakrát #c[A7]nepřeje,\
+  #c[D7]všechno platím, a tak: #c[G]o co vlastně kráčí.
 ]
 #verse[
-  Ať jsme velký nebo maličký,\
-  na jedný lodi všichni plujem,\
-  koukejte, jak mu jedou laskonky a chlebíčky,\
-  než končit s životem, je lepší dostat průjem.
+  #c[C]Ať jsme velký nebo #c[G/H]maličký,\
+  #c[Ami]na jedný lodi všichni #c[Emi]plujem,\
+  #c[Ami]koukejte, #c[F]jak mu #c[C]jedou la#c[Emi7]skonky a #c[A7]chlebíčky,\
+  #c[D7]než končit s životem, je #c[G]lepší dostat průjem.
 ]
 #chorus(ref: <v-bufetu-chorus>)
 

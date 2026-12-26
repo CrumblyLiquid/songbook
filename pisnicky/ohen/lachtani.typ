@@ -5,6 +5,7 @@
   author: [Jaromír Nohavica],
   url: "https://www.youtube.com/watch?v=sTKLQI0gzIg",
   columns: (desktop: 2),
+  gutter: (desktop: 0em),
   font_size: (desktop: 0.9em),
   doc,
 )
@@ -27,14 +28,14 @@
 #chorus(ref: <lachlach>)
 
 #verse[
-  Na jižním pólu je nehezky\
-  a tak lachtani si vyjeli na grotesky,\
-  těšili se, jak bude veselo,\
-  když zazněl gong a v sále se setmělo,\
-  co to ale vidí jejich lachtaní zraky:\
-  sníh a mráz a sněhové mraky,\
-  pro veliký úspěch změna programu,\
-  dnes dáváme film ze života lachtanů, ó.
+  #c[C]Na jižním pólu je #c[F]nehez#c[C]ky\
+  a tak #c[Ami]lachtani si vyjeli na #c[G]grote#c[C]sky,\
+  #c[C]těšili se, jak bude #c[F]vese#c[C]lo,\
+  když #c[Ami]zazněl gong a v sále se #c[G]setmě#c[C]lo,\
+  #c[G]co to ale vidí jejich #c[C]lachtaní zraky:\
+  #c[G]sníh a mráz a #c[C]sněhové #c[G]mraky,\
+  #c[C]pro veliký úspěch změna #c[F]progra#c[C]mu,\
+  dnes #c[Ami]dáváme film ze života #c[G]lachta#c[C]nů, ó.
 ]
 
 #chorus(ref: <lachlach>)
@@ -42,14 +43,14 @@
 #for_variant((desktop: chord_colbreak()))
 
 #verse[
-  Táta lachtan vyskočil ze sedadla\
-  nevídaná zlost ho popadla:\
-  "Proto jsem se netrmácel přes celý svět,\
-  abych tady v kině mrznul jako turecký med.\
-  Tady zima, doma zima, všude jen chlad,\
-  kde má chudák lachtan relaxovat?"\
-  Nedivte se té lachtaní rodině,\
-  že pak rozšlapala arašidy po kině, jé.
+  #c[C]Táta lachtan vyskočil ze #c[F]seda#c[C]dla\
+  #c[Ami]nevídaná zlost ho #c[G]popa#c[C]dla:\
+  "#c[C]Proto jsem se netrmácel #c[F]přes celý #c[C]svět,\
+  abych #c[Ami]tady v kině mrznul jako #c[G]turecký #c[C]med.\
+  #c[G]Tady zima, doma zima, #c[C]všude jen chlad,\
+  #c[G]kde má chudák lachtan #c[C]relaxo#c[G]vat?"\
+  #c[C]Nedivte se té lachtaní #c[F]rodi#c[C]ně,\
+  že pak #c[Ami]rozšlapala arašidy #c[G]po ki#c[C]ně, jé.
 ]
 
 #chorus(ref: <lachlach>)

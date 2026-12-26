@@ -22,17 +22,17 @@
 ]
 
 #verse[
-  Někde ve vzpomínkách stojí dům,\
-  ještě vidím, jak se kouří z komína.\
-  V tom domě pro mě prostřený stůl,\
-  tam já a moje rodina.
+  Někde #c[Dmi]ve vzpomínkách stojí #c[A]dům,\
+  ještě vidím, jak se kouří z komí#c[Dmi]na.\
+  V tom #c[Dmi]domě pro mě prostřený #c[A]stůl,\
+  tam já a moje rodi#c[Dmi]na.
 ]
 
 #verse[
-  Moje minulost se na mě šklebí\
-  a srdce bolí, když si vzpomenu,\
-  že stromy, který měly dorůst k nebi,\
-  tu leží vyvrácený z kořenů.
+  Moje #c[Dmi]minulost se na mě #c[A]šklebí\
+  a srdce bolí, když si vzpome#c[Dmi]nu,\
+  že #c[Dmi]stromy, který měly dorůst #c[A]k nebi,\
+  tu leží vyvrácený z koře#c[Dmi]nů.
 ]
 
 #bridge[
@@ -49,10 +49,10 @@
 ]<cernej-pasazer-chorus>
 
 #verse[
-  Mám to všechno na barevný fotce,\
-  někdy z minulýho století.\
-  Tu jedinou a pocit bezdomovce\
-  si sebou nesu stále v paměti.
+  #c[Dmi]Mám to všechno na barevný #c[A]fotce,\
+  někdy z minulýho stole#c[Dmi]tí.\
+  Tu #c[Dmi]jedinou a pocit bezdo#c[A]movce\
+  si sebou nesu stále v pamě#c[Dmi]ti.
 ]
 
 #bridge[

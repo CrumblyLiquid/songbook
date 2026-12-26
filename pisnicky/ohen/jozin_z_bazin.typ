@@ -24,27 +24,27 @@
 ]<jozin-z-bazin-chorus>
 
 #verse[
-  Projížděl jsem dědinou cestou na Vizovice,\
-  přivítal mě předseda, řek' mi u slivovice:\
-  Živého či mrtvého Jožina kdo přivede,\
-  tomu já dám za ženu dceru a půl JZD!
+  #c[Ami]Projížděl jsem dědinou #c[E]cestou na Vi#c[Ami]zovice,\
+  #c[Ami]přivítal mě předseda, #c[E]řek' mi u sli#c[Ami]vovice:\
+  #c[G7]Živého či #c[C]mrtvého #c[G7]Jožina kdo #c[C]přive#c[E]de,\
+  #c[Ami]tomu já dám za ženu #c[E]dceru a půl #c[Ami]JZ#c[G7]D!
 ]
 
 #chorus(ref: <jozin-z-bazin-chorus>)
 
 #verse[
-  Říkám: Dej mi, předsedo, letadlo a prášek,\
-  Jožina ti přivedu, nevidím v tom háček.\
-  Předseda mi vyhověl, ráno jsem se vznesl,\
-  na Jožina z letadla prášek pěkně klesl.
+  #c[Ami]Říkám: Dej mi, předsedo, #c[E]letadlo a #c[Ami]prášek,\
+  #c[Ami]Jožina ti přivedu, #c[E]nevidím v tom #c[Ami]háček.\
+  #c[G7]Předseda mi #c[C]vyhověl, #c[G7]ráno jsem se #c[C]vzne#c[E]sl,\
+  #c[Ami]na Jožina z letadla #c[E]prášek pěkně #c[Ami]kle#c[G7]sl.
 ]
 
 #chorus(ref: <jozin-z-bazin-chorus>)[
-  Jožin z bažin už je celý bílý,\
-  Jožin z bažin z močálu ven pílí,\
-  Jožin z bažin dostal se na kámen,\
-  Jožin z bažin - tady je s ním amen!\
-  Jožina jsem dostal, už ho držím, johoho,\
-  dobré každé lóve, prodám já ho do ZOO.
+  #c[C]Jožin z bažin už je celý #c[G7]bílý,\
+  #c[G7]Jožin z bažin z močálu ven #c[C]pílí,\
+  #c[C]Jožin z bažin dostal se na #c[G7]kámen,\
+  #c[G7]Jožin z bažin - tady je s ním #c[C]amen!\
+  #c[F]Jožina jsem #c[C]dostal, #c[G]už ho držím, joho#c[C]ho,\
+  #c[F]dobré každé #c[C]lóve, #c[G]prodám já ho do ZO#c[C]O#c[E].
 ]
 

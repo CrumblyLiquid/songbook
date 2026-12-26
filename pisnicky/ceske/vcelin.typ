@@ -16,45 +16,39 @@
 
 #chorus[
   #rep[
-    #c[Ami]Dóle dole dole dole, #c[C]dole dole dóle,\
+    #snip[#c[Ami]Dóle dole dole dole], #c[C]dole dole dóle,\
     #c[G]hej dole dole dole, dole u vče#c[Ami]lína.
   ]
-]
+]<vcelin>
 
 #verse[
   #rep[
-    Líčka jako růže máš, já tě musím dostat.\
-    Nic ti nepomůže spát - skočím třeba do sna.
-  ]
+    #c[Ami]Líčka jako růže máš, já tě musím dostat.\
+    Nic ti nepomůže spát - #c[G]skočím třeba #c[Ami]do sna.#c[Ami]
+  ]#c[Ami]#c[G]
 ]
 
-#chorus[
-  Dóle dole dole...
-]
+#chorus(ref: <vcelin>)
 
 #verse[
   #rep[
-    Ať v poledne radost má, slunko hezky hřeje,\
-    když se na mě podívá, dám jí co si přeje
-  ]
+    #c[Ami]Ať v poledne radost má, slunko hezky hřeje,\
+    když se na mě podívá, #c[G]dám jí co si #c[Ami]přeje#c[Ami]
+  ]#c[Ami]#c[G]
 ]
 
-#chorus[
-  Dóle dole dole...
-]
+#chorus(ref: <vcelin>)
 
 #verse[
   #rep[
-    Líčka jako růže máš, zajdu k panu králi,\
-    ať přikázat vašim dá, aby mi tě dali
-  ]
+    #c[Ami]Líčka jako růže máš, zajdu k panu králi,\
+    ať přikázat vašim dá, #c[G]aby mi tě #c[Ami]dali#c[Ami]
+  ]#c[Ami]#c[G]
 ]
 
-#chorus[
-  Dóle dole dole...
-]
+#chorus(ref: <vcelin>)
 
-#chorus[
+#chorus(ref: <vcelin>)[
   Dóle dole dole...\
   Hej, hej, hej!
 ]

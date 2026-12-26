@@ -17,12 +17,12 @@
 ]
 
 #verse[
-  I'm drivin' around in my car\
-  I'm drivin' too fast, I'm drivin' too far\
-  I'd like to change my point of view\
-  I feel so lonely, I'm waitin' for you\
-  But nothing ever happens\
-  And I wonder
+  I'm #c[Ami]drivin' around #c[Emi]in my car\
+  I'm #c[Ami]drivin' too fast, I'm #c[Emi]drivin' too far\
+  I'd #c[Ami]like to change my #c[Emi]point of view\
+  I #c[Dmi]feel so lonely, I'm #c[Emi]waitin' for you\
+  But #c[Dmi]nothing ever happens#c[Emi]\
+  And I #c[Ami]wonder
 ]
 
 #chorus[
@@ -58,10 +58,10 @@
 ]
 
 #verse[
-  I'm steppin' around in the desert of joy\
-  Maybe, anyhow, I'll get another toy\
-  And everything will happen\
-  And you wonder
+  I'm #c[Ami]steppin' around in the #c[Emi]desert of joy\
+  #c[Ami]Maybe, anyhow, I'll get a#c[Emi]nother toy\
+  And #c[Dmi]everything will happen#c[Emi]\
+  And you w#c[Ami]onder
 ]
 
 #chorus(ref: <lemon-tree>)[

@@ -28,10 +28,10 @@
 ]
 #chorus(ref: <sarajevo-chorus>)
 #verse[
-  Postavím ti dům z bílého kamení,\
-  dubovými prkny on bude roubený,\
-  aby každý věděl, že jsem tě měl rád,\
-  postavím ho pevný, navěky bude stát.
+  #c[Emi]Postavím ti dům z bí#c[D7/F\#]lého kamení,\
+  #c[H7]dubovými prkny on #c[Emi]bude roubený,\
+  aby každý věděl, #c[D7/F\#]že jsem tě měl rád,\
+  #c[H7]postavím ho pevný, na#c[Emi]věky bude stát.
 ]
 #chorus(ref: <sarajevo-chorus>)
 

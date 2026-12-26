@@ -25,10 +25,10 @@
 ]<1-signalni-chorus>
 
 #verse[
-  Až se dneska večer budu tvářit zas jako Karel Gott,\
-  budu zpívat vampam pidampam.\
-  Všechna sláva, polní tráva, ale peníz přijde vhod,\
-  jak jsem si to udělal, tak to mám.
+  Až se #c[G]dneska večer #c[Csus2]budu tvářit #c[Emi]zas jako Karel Gott,\
+  #c[G]budu zpívat #c[Csus2]vampam pidam#c[Emi]pam.\
+  Všechna #c[G]sláva, polní #c[Csus2]tráva, ale #c[Emi]peníz přijde vhod,\
+  #c[G]jak jsem si to #c[Csus2]udělal, tak to #c[Emi]mám.
 ]
 
 #chorus(ref: <1-signalni-chorus>)
@@ -37,8 +37,8 @@
 
 // TODO: Nějak rozumně tady udělat akordy?
 #chorus[
-  #rep(4)[Ná, na, na, ná, na, na, ná, na, na, ná, na, na]
-
-  Jaký si to uděláš, takový to máš,\
-  jaký si to uděláš, takový to máš.
+  #rep(4)[#c[Ami]Ná, na, na, ná, na, na, ná, na, na, ná, na, na]
+#c[Csus2]
+  #c[D]#c[G]#c[Csus2]#c[Ami]#c[Dsus2]#c[G]Jaký si to #c[F]uděláš, #c[Badd9]takový to #c[Dmi7]máš,\
+  jaký si to #c[F]uděláš, #c[Badd9]takový to #c[Dmi7]máš.
 ]

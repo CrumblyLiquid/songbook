@@ -8,18 +8,18 @@
 )
 
 #verse[
-  #c[D]Malé #c[Hmi]kotě, #c[Emi]mňau, #c[A7]mňau,\
+  #snip[ #c[D]Malé #c[Hmi]kotě], #c[Emi]mňau, #c[A7]mňau,\
   #c[D]spalo v #c[Hmi]botě, #c[Emi]mňau, #c[A7]mňau,\
   #c[D]nehas, #c[Hmi]co tě, #c[Emi]mňau, #c[A7]mňau,\
   #c[D]ne#c[G]pá, #c[D]ne#c[G]pá#c[D]lí.
-]
+]<nehas-co-te>
 
 #verse[
-  My jsme kotě, mňau, mňau,\
+  #snip[My jsme kotě], mňau, mňau,\
   spáti v botě, mňau, mňau,\
   po robotě, mňau, mňau,\
   necha, nechali.
-]
+]<po-robote>
 
 #bridge[
   #c[A7]To, co kotě poví #c[D]ti jedním pohledem,\
@@ -40,19 +40,13 @@
   #c[D]nebuďte #c[G]nevlídní a #c[D]hned vás #c[A7]přejde #c[D]zlost.
 ]<male-kote-chorus>
 
-#verse[
-  \= 1.
-]
+#verse(ref: <nehas-co-te>)
 
-#verse[
-  \= 2.
-]<male-kote-verse>
+#verse(ref: <po-robote>)
 
 #chorus(ref: <male-kote-chorus>)
 
-#verse[
-  \= 1.\
-]
+#verse(ref: <nehas-co-te>)
 
-#verse(ref: <male-kote-verse>)
+#verse(ref: <po-robote>)
 

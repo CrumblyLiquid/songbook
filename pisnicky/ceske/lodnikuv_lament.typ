@@ -4,8 +4,8 @@
   title: [Lodníkův lament],
   author: [Hop Trop],
   url: "https://www.youtube.com/watch?v=gEQXZO6CBeM",
-  line_spacing: (desktop: 0.56em),
-  font_size: (desktop: 0.83em),
+  line_spacing: (desktop: 0.45em),
+  font_size: (desktop: 0.84em),
   doc,
 )
 

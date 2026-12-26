@@ -4,6 +4,9 @@
   title: [Vodácká holka],
   author: [Hop Trop],
   url: "https://www.youtube.com/watch?v=Cepd65VrxK4",
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.95em),
   doc,
 )
 
@@ -36,6 +39,8 @@
   Jí #c[C]poctivě #c[Dmi]odevz#c[C]dá#c[G]vej\
   #c[C]A lásku za #c[Dmi]lásku #c[F]dá#c[G C]vej
 ]<vodacka-holka-chorus>
+
+#for_variant((desktop: chord_colbreak()))
 
 #verse[
   Kdo #c[C]připálí #c[Dmi]rejži a #c[F]přesolí #c[G]čaj\

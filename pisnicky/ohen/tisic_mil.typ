@@ -14,27 +14,27 @@
 ]
 
 #chorus[
-  Těch tisíc mil, těch tisíc mil\
-  má jeden směr a jeden cíl,\
-  jeden cíl, to malý bílý stavení.
+  Těch tisíc #c[C]mil, těch tisíc #c[Ami]mil\
+  má jeden #c[Dmi]směr a jeden #c[F]cíl,\
+  jeden cíl#c[Dmi], to malý b#c[G7]ílý stave#c[C]ní.
 ]<bily-staveni>
 
 #verse[
-  Je tam stráň a příkrej sráz,\
-  modrá tůň a bobří hráz,\
-  táta s mámou, kteří věřej' dětskejm snům.
+  Je tam #c[C]stráň a příkrej #c[Ami]sráz,\
+  modrá #c[Dmi]tůň a bobří #c[F]hráz,\
+  táta s #c[Dmi]mámou, kteří #c[G7]věřej' dětskejm sn#c[C]ům.
 ]
 
 #chorus[
-  Těch tisíc mil, těch tisíc mil\
-  má jeden směr a jeden cíl,\
-  jeden cíl, ten starej známej bílej dům.
+  Těch tisíc #c[C]mil, těch tisíc #c[Ami]mil\
+  má jeden #c[Dmi]směr a jeden #c[F]cíl,\
+  jeden #c[Dmi]cíl, ten starej z#c[G7]námej bílej #c[C]dům.
 ]<bilej-dum>
 
 #verse[
-  V nohách mám už tisíc mil,\
-  teď mi zbejvá jen pár chvil,\
-  cestu znám, a ta se k nám nemění.
+  V nohách #c[C]mám už tisíc #c[Ami]mil,\
+  teď mi #c[Dmi]zbejvá jen pár #c[F]chvil,\
+  cestu #c[Dmi]znám, a ta se#c[G7] k nám nemě#c[C]ní.
 ]
 
 #chorus(ref: <bily-staveni>)[
@@ -42,9 +42,9 @@
 ]
 
 #verse[
-  Kousek dál, a já to vím,\
-  uvidím už stoupat dým,\
-  šikmej štít střechy čnít k nebesům.
+  Kousek #c[C]dál, a já to #c[Ami]vím,\
+  uvi#c[Dmi]dím už stoupat #c[F]dým,\
+  šikmej #c[Dmi]štít střechy #c[G7]čnít k nebesům.
 ]
 
 #chorus(ref: <bilej-dum>)[

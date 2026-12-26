@@ -23,9 +23,9 @@
 #verse[
   Nesvatá hodina, medvídka proklíná, že odhodil korunu bez trnů. \
   Medvídek ospalý pod křížem pokleká, chce pít.\
-  Kalichem sladkosti, medvídka napustí, do bříška, jak to má rád.\
-  Koruna plyšová, vánoční cukroví,\
-  nikdo se nedoví ... o svatozáři trnový.
+  #c[G]Ka#c[G]li#c[G]chem #c[Gsus4]sladkosti, #c[G]med#c[G]víd#c[G]ka #c[Gsus4]napustí, #c[G]do #c[G]bříš#c[G]ka, #c[Gsus4]jak to má #c[G]rád.#c[G G]\
+  #c[Gsus4]Koruna #c[Ami]ply#c[Ami]šo#c[Ami]vá, #c[Ami]vánoční #c[D]cu#c[D]kro#c[D]ví,\
+  #c[D]nikdo se #c[C]ne#c[C]do#c[C]ví ... o #c[C]svato#c[D]záři #c[D]trno#c[D]vý.#c[D]
 ]
 
 #chorus(ref: <medvidek-chorus>)

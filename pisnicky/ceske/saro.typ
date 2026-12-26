@@ -5,7 +5,7 @@
   author: [Traband],
   url: "https://www.youtube.com/watch?v=rrtThz7taFA",
   line_spacing: (desktop: 0.6em),
-  font_size: (desktop: 0.98em),
+  font_size: (desktop: 0.95em),
   doc,
 )
 
@@ -50,7 +50,7 @@
   teď #c[F]hraju o tvé #c[C]srdce a chci #c[F]mít tě na do#c[G]sah
 ]
 
-#chorus[
+#chorus(ref: <saro-chorus>)[
   #c[Ami]Sáro, #c[Emi]Sáro, #c[F]pomalu a #c[C]líně\
   #c[F]s hlavou na tvém #c[C]klíně #c[F]chci se probou#c[G]zet\
   #c[Ami]Sáro, Sáro, #c[Emi]Sáro, Sáro, #c[F]rosa padá #c[C]ráno\

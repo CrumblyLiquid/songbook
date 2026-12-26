@@ -17,10 +17,10 @@
 ]
 
 #verse[
-  Kněz-ďábel, co mši slouží, z oprátky má štolu,\
-  pod fialovou komží láhev vitriolu,\
-  pach síry z hmoždířů se valí k rudé kápi\
-  #rep[prvního z rytířů, hle: Veličenstvo Kat.]
+  #c[Dmi]Kněz-ďábel, co mši slouží, #c[C]z oprátky má #c[Dmi]štolu,\
+  #c[F]pod fialovou komží #c[Gmi]láhev vitri#c[A]olu,\
+  #c[Dmi]pach síry z #c[B]hmoždířů se #c[C]valí k rudé #c[F]kápi#c[C]\
+  #rep[#c[Gmi]prvního z #c[Dmi]rytířů, hle: #c[A7]Veličenstvo #c[Dmi]Kat.]#c[Dmi]#c[A7]#c[Dmi]#c[Gmi]
 ]
 
 #chorus[
@@ -31,17 +31,17 @@
 ]<velicenstvo-kat-chorus>
 
 #verse[
-  Král klečí před Satanem na žezlo se těší\
-  a lůza pod platanem radu moudrých věší\
-  a zástup kacířů se raduje a jásá,\
-  #rep[vždyť prvním z rytířů je Veličenstvo Kat.]
+  #c[Dmi]Král klečí před Satanem #c[C]na žezlo se #c[Dmi]těší\
+  #c[F]a lůza pod platanem #c[Gmi]radu moudrých #c[A]věší\
+  #c[Dmi]a zástup #c[B]kacířů se #c[C]raduje a #c[F]jásá,#c[C]\
+  #rep[#c[Gmi]vždyť prvním z#c[Dmi] rytířů je #c[A7]Veličenstvo #c[Dmi]Kat.]#c[Dmi]#c[A7]#c[Dmi]#c[Gmi]
 ]
 
 #verse[
-  Na rohu ulice vrah o morálce káže,\
-  před vraty věznice se procházejí stráže,\
-  z vojenských pancířů vstříc černý nápis hlásá,\
-  #rep[že prvním z rytířů je Veličenstvo Kat.]
+  #c[Dmi]Na rohu ulice #c[C]vrah o morálce #c[Dmi]káže,\
+  #c[F]před vraty věznice se #c[Gmi]procházejí #c[A]stráže,\
+  #c[Dmi]z vojenských #c[B]pancířů vstříc #c[C]černý nápis #c[F]hlásá,#c[C]\
+  #rep[#c[Gmi]že prvním z#c[Dmi] rytířů je #c[A7]Veličenstvo #c[Dmi]Kat.]#c[Dmi]#c[A7]#c[Dmi]#c[Gmi]
 ]
 
 #chorus(ref: <velicenstvo-kat-chorus>)[
@@ -52,16 +52,16 @@
 ]
 
 #verse[
-  Byl hrozný tento stát, když musel jsi se dívat,\
-  jak zakázali psát a zakázali zpívat,\
-  a bylo jim to málo, poručili dětem\
-  #rep[modlit se jak si přálo Veličenstvo Kat.]
+  #c[Dmi]Byl hrozný tento stát, když #c[C]musel jsi se #c[Dmi]dívat,\
+  #c[F]jak zakázali psát a #c[Gmi]zakázali #c[A]zpívat,\
+  #c[Dmi]a bylo #c[B]jim to málo, #c[C]poručili#c[F] dětem#c[C]\
+  #rep[#c[Gmi]modlit se #c[Dmi]jak si přálo #c[A7]Veličenstvo #c[Dmi]Kat.]#c[Dmi]#c[A7]#c[Dmi]#c[Gmi]
 ]
 
 #verse[
-  S úšklebkem Ďábel viděl pro každého podíl,\
-  syn otce nenáviděl, bratr bratru škodil,\
-  jen motýl smrtihlav se nad tou zemí vznáší,\
-  #rep[kde v kruhu tupých hlav dlí Veličenstvo Kat.]
+  #c[Dmi]S úšklebkem Ďábel viděl #c[C]pro každého #c[Dmi]podíl,\
+  #c[F]syn otce nenáviděl, #c[Gmi]bratr bratru #c[A]škodil,\
+  #c[Dmi]jen motýl #c[B]smrtihlav se #c[C]nad tou zemí #c[F]vzná#c[C]ší,\
+  #rep[#c[Gmi]kde v kruhu #c[Dmi]tupých hlav dlí #c[A7]Veličenstvo #c[Dmi]Kat.]#c[Dmi6]#c[Dmi]#c[A7]#c[Dmi]#c[Gmi]
 ]
 

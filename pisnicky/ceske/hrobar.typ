@@ -14,27 +14,27 @@
 ]
 
 #verse[
-  Jezdit s hlínou, jezdit s vozíkem,\
-  s černou rakví, s bílým pomníkem,\
-  toho bych se nikdy nenadál.
+  #c[G]Jezdit s hlínou, jezdit s vozíkem,\
+  #c[Emi]s černou rakví, s bílým pomníkem,\
+  #c[C]toho bych se nikdy nena#c[D7]dál.
 ]
 
 #verse[
-  Že do módy přijde kremace,\
-  černý hrobař bude bez práce,\
-  toho bych se nikdy nenadál.
+  #c[G]Že do módy přijde kremace,\
+  #c[Emi]černý hrobař bude bez práce,\
+  #c[C]toho bych se nikdy nena#c[D7]dál.
 ]
 
 #verse[
-  Kolem projel vůz milionáře,\
-  záblesk světel pad' mi do tváře,\
-  marně skřípěj' kola brzdící.
+  #c[G]Kolem projel vůz milionáře,\
+  #c[Emi]záblesk světel pad' mi do tváře,\
+  #c[C]marně skřípěj' kola brzdí#c[D7]cí.
 ]
 
 #verse[
-  Stoupám vzhůru, stoupám ke hvězdám,\
-  tam se s černou rakví neshledám,\
-  sbohem, bílé město zářící.
+  #c[G]Stoupám vzhůru, stoupám ke hvězdám,\
+  #c[Emi]tam se s černou rakví neshledám,\
+  #c[C]sbohem, bílé město září#c[D7]cí.
 ]
 
 #verse[

@@ -8,9 +8,9 @@
 )
 
 #verse[
-  #snip[Když se #c[C]zamiluje kůň] #c[Ami]tam někde #c[G]v pastvinách,\
-  láskou #c[F]hlubokou jak tůň #c[G]tam někde #c[C]v pastvinách,\
-  když se #c[C]zamiluje kůň #c[C7]koňskou #c[F]láskou,\
+  #snip[Když se #c[C]zamiluje kůň] #c[Ami] tam někde #c[G]v pastvinách,\
+  láskou #c[F]hlubokou jak tůň #c[G7] tam někde #c[C]v pastvinách,\
+  když se #c[C]zamiluje kůň #c[C7] koňskou #c[F]láskou,\
   zpívejte #c[C]písničku pro jeho #c[G]klisničku, nechte ho #c[C]jít.
 ]<zamiluje-kun>
 
@@ -19,22 +19,22 @@
 #chorus[
   #snip[#c[G]Nekrásnější zvíře], #c[F]zvíře pro rytíře, #c[C]jmenuje se kůň,\
   #c[G]važte si ho lidé, #c[F]ať nám jich pár zbyde, #c[C]jmenuje se kůň,\
-  #c[G]jmenuje se kůň.
+  #c[G]jmenuje se kůň.#c[G7]
 ]<kdyz-se-zamiluje-kun-chorus>
 
 #verse[
-  Slečna s bílou lysinkou tam někde v pastvinách,\
-  bude brzy maminkou tam někde v pastvinách,\
-  vždyť se zamiloval kůň koňskou láskou,\
-  hřívu si navlnil, aby ji oslnil a cválá k ní.
+  Slečna #c[C]s bílou lysinkou #c[Ami] tam někde #c[G]v pastvinách,\
+  bude #c[Dmi]brzy maminkou #c[G7] tam někde #c[C]v pastvinách,\
+  vždyť se #c[C]zamiloval kůň #c[C7] koňskou #c[F]láskou,\
+  hřívu si #c[C]navlnil, aby ji #c[G7]oslnil a cválá #c[C]k ní.
 ]
 
 #chorus(ref: <kdyz-se-zamiluje-kun-chorus>)
 
 #verse(ref: <zamiluje-kun>)[
-  Když se zamiluje kůň tam někde v pastvinách,\
-  láskou hlubokou jak tůň tam někde v pastvinách,\
-  když se zamiluje kůň koňskou láskou,\
-  #rep[zpívejte písničku pro jeho klisničku, nechte ho jít.]
+  Když se #c[C]zamiluje kůň #c[Ami] tam někde #c[G]v pastvinách,\
+  láskou #c[F]hlubokou jak tůň #c[G7] tam někde #c[C]v pastvinách,\
+  když se #c[C]zamiluje kůň #c[C7] koňskou #c[F]láskou,\
+  #rep[zpívejte #c[C]písničku pro jeho #c[G]klisničku, nechte ho #c[C]jít.]
 ]
 

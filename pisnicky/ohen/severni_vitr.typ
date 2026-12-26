@@ -14,10 +14,10 @@
   se #c[F]leskne a #c[G7]třpytí můj #c[C]sen.
 ]
 #verse[
-  Kraj pod sněhem mlčí, tam stopy jsou vlčí,\
-  tam zbytečně budeš mi psát,\
-  sám v dřevěné boudě sen o zlaté hroudě\
-  já nechám si tisíckrát zdát.
+  #c[C]Kraj pod sněhem mlčí, tam #c[Ami]stopy jsou vlčí,\
+  tam #c[F]zbytečně budeš mi #c[C]psát,\
+  sám v dřevěné boudě sen #c[Ami]o zlaté hroudě\
+  já #c[F]nechám si #c[G7]tisíckrát #c[C]zdát.
 ]
 #chorus[
   #snip[#c[C]Severní #c[C7]vítr je #c[F]krutý],\
@@ -26,16 +26,16 @@
   #c[F]nebo se #c[C]vůbec #c[G7]nevrá#c[C]tím.
 ]<severni-vitr-chorus>
 #verse[
-  Tak zarůstám vousem a vlci už jdou sem,\
-  už slyším je výt blíž a blíž,\
-  už mají mou stopu, už větří, že kopu\
-  svůj hrob a že stloukám si kříž.
+  Tak #c[C]zarůstám vousem a #c[Ami]vlci už jdou sem,\
+  už #c[F]slyším je výt blíž a #c[C]blíž,\
+  už mají mou stopu, už #c[Ami]větří, že kopu\
+  svůj#c[F] hrob a že #c[G7]stloukám si #c[C]kříž.
 ]
 #verse[
-  Zde leží ten blázen, chtěl dům a chtěl bazén\
-  a opustil tvou krásnou tvář,\
-  má plechovej hrnek, v něm pár zlatej zrnek\
-  a nad hrobem polární zář.
+  Zde #c[C]leží ten blázen, chtěl #c[Ami]dům a chtěl bazén\
+  a #c[F]opustil tvou krásnou t#c[C]vář,\
+  má plechovej hrnek, v něm #c[Ami]pár zlatej zrnek\
+  a #c[F]nad hrobem #c[G7]polární #c[C]zář.
 ]
 #chorus(ref: <severni-vitr-chorus>)
 

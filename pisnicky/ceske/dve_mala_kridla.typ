@@ -3,6 +3,8 @@
 #show: doc => song(
   title: [Dvě malá křídla],
   author: [Helena Vondráčková],
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
   doc,
 )
 
@@ -27,34 +29,27 @@
 
 #chorus(ref: <dve-mala-kridla-chorus>)
 
+#for_variant((desktop: chord_colbreak()))
 
-#grid(
-  columns: for_variant((desktop: 2, mobile: 1)),
-  [
-    #verse[
-      Jen lékař napsal krátkou\
-      Svou zprávu úřední\
-      O někom zmínka první\
-      Zmínka poslední\
-      Už nejsi dívko matkou\
-      A ptáček nezpívá.
-    ]
-    #chorus[
-      Projděte dům do všech koutů...
-    ]
-  ],
-  [
-    #verse[
-      Jdou mámy večer z jeslí\
-      Kol hřišť a nároží\
-      Do bílých cích\
-      Dvě bílá křídla uloží\
-      A dívka prstem kreslí\
-      Psaní podivná.
-    ]
-    #chorus[
-      Projděte dům do všech koutů...
-    ]
-  ],
-)
+#verse[
+  Jen lékař napsal krátkou\
+  Svou zprávu úřední\
+  O někom zmínka první\
+  Zmínka poslední\
+  Už nejsi dívko matkou\
+  A ptáček nezpívá.
+]
+
+#chorus(ref: <dve-mala-kridla-chorus>)
+
+#verse[
+  Jdou mámy večer z jeslí\
+  Kol hřišť a nároží\
+  Do bílých cích\
+  Dvě bílá křídla uloží\
+  A dívka prstem kreslí\
+  Psaní podivná.
+]
+
+#chorus(ref: <dve-mala-kridla-chorus>)
 

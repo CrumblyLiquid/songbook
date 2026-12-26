@@ -9,12 +9,12 @@
 )
 
 #verse[
-  #c[D]Nad stádem #c[A]koní,#c[Emi]\
+  #c[D]Nad stádem #c[Asus4 A Emi]koní,\
   podkovy #c[G]zvoní, zvoní,#c[D]\
-  černý vůz vlečou,\
-  a slzy tečou a já volám:\
-  Tak neplač můj kamaráde\
-  náhoda je blbec když krade.
+  černý vůz #c[Asus4 A Emi]vlečou,\
+  a slzy #c[G]tečou a já volám#c[D]:\
+  #c[D]Tak neplač #c[Asus4]můj #c[A]kamará#c[Emi]de\
+  náhoda je #c[G]blbec když krade#c[D].
 ]
 
 #verse[
@@ -25,31 +25,31 @@
 ]
 
 #verse[
-  Vždycky si přál, až bude popel,\
-  i s kytarou, hou,\
-  Vodou ať plavou, jen žádný hotel,\
-  s křížkem nad hlavou.
+  #c[D]Vždycky si #c[Asus4]přál#c[A], až bude #c[Emi]popel,\
+  i s kyta#c[G]rou, hou,#c[D]\
+  Vodou ať #c[Asus4]plavou#c[A], jen žádný #c[Emi]hotel,\
+  s křížkem nad #c[G]hlavou#c[D].
 ]
 
 #verse[
-  Až najdeš místo, kde je ten pramen,\
-  a kámen co praská.\
-  Budeš mít jisto, patří sem popel,\
-  a každá láska.\
+  #c[D]Až najdeš #c[Asus4]místo#c[A], kde je ten #c[Emi]pramen,\
+  a kámen co #c[G]praská.#c[D]\
+  Budeš mít #c[Asus4]jisto, patří sem #c[Emi]popel,\
+  a každá #c[G]láska.\
   No tak co, tak co, tak co.
 ]
 
 #verse[
-  Nad stádem koní,\
-  podkovy zvoní, zvoní,\
-  černý vůz vlečou,\
-  a slzy tečou a já šeptám:
+  #c[D]Nad stádem #c[Asus4]koní,#c[A Emi]\
+  podkovy #c[G]zvoní, zvoní,#c[D]\
+  černý vůz #c[Asus4]vlečou,#c[A Emi]\
+  a slzy #c[G]tečou a já šeptám#c[D]:
 ]
 
 #verse[
-  Vysyp ten popel, kamaráde,\
-  do bílé vody, vody.\
-  Vyhasnul kotel a náhoda\
-  je štěstí od podkovy.
+  #c[D]Vysyp ten #c[Asus4]popel, #c[A]kamará#c[Emi]de,\
+  do bílé #c[G]vody, vody.#c[D]\
+  Vyhasnul #c[Asus4]kotel#c[A] a náhoda\
+  #c[Emi]je štěstí od podko#c[G]vy#c[D/F\# G D/F\# G].
 ]
 

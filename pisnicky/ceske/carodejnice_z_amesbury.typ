@@ -16,51 +16,51 @@
 ]
 
 #verse[
-  Onoho léta náhle mor dobytek zachvátil\
-  a pověrčivý lid se na pastora obrátil,\
-  že znají tu moc nečistou, jež krávy zabíjí,\
-  a odkud ta moc vychází, to každý dobře ví.
+  Onoho #c[Dmi]léta náhle #c[C]mor dobytek #c[Dmi]zachvátil\
+  a pověr#c[F]čivý lid se #c[C]na pastora #c[Dmi]obrátil,\
+  že #c[F]znají tu moc #c[C]nečistou, jež #c[Dmi]krávy zabí#c[Ami]jí,\
+  a #c[B]odkud ta moc #c[Ami]vychází, to #c[B]každý #c[C]dobře #c[Dmi]ví.
 ]
 
 #verse[
-  Tak Zuzanu hned před tribunál předvést nechali,\
-  a když ji vedli městem, všichni kolem volali\
-  "Už konec je s tvým řáděním, už nám neuškodíš,\
-  teď na své cestě poslední do pekla poletíš!"
+  Tak Zuza#c[Dmi]nu hned před tri#c[C]bunál předvést #c[Dmi]nechali,\
+  a když ji #c[F]vedli městem, #c[C]všichni kolem #c[Dmi]volali\
+  "Už #c[F]konec je s tvým #c[C]řáděním, už #c[Dmi]nám neuško#c[Ami]díš,\
+  teď #c[B]na své cestě #c[Ami]poslední do #c[B]pekla #c[C]pole#c[Dmi]tíš!"
 ]
 
 #verse[
-  Dosvědčil jeden sedlák, že zná její umění,\
-  ďábelským kouzlem prý se v netopýra promění\
-  a v noci nad krajinou létává pod černou oblohou,\
-  sedlákům krávy zabíjí tou mocí čarovnou.
+  Dosvědčil #c[Dmi]jeden sedlák, #c[C]že zná její #c[Dmi]umění,\
+  ďábelským #c[F]kouzlem prý se v #c[C]netopýra #c[Dmi]promění\
+  a v noci #c[F]nad krajinou #c[C]létává pod #c[Dmi]černou oblo#c[Ami]hou,\
+  se#c[B]dlákům krávy #c[Ami]zabíjí tou #c[B]mocí #c[C]čarov#c[Dmi]nou.
 ]
 
 #verse[
-  Jiný zas na kříž přísahal, že její kouzla zná,\
-  v noci se v černou kočku mění dívka líbezná,\
-  je třeba jednou provždy ukončit ďábelské řádění,\
-  a všichni křičeli jako posedlí: "Na šibenici s ní!"
+  Jiný zas #c[Dmi]na kříž přísa#c[C]hal, že její #c[Dmi]kouzla zná,\
+  v noci se v #c[F]černou kočku #c[C]mění dívka #c[Dmi]líbezná,\
+  je třeba #c[F]jednou provždy #c[C]ukončit ďá#c[Dmi]belské řádě#c[Ami]ní,\
+  a všichni #c[B]křičeli jako #c[Ami]posedlí: "Na #c[B]šibe#c[C]nici s #c[G]ní!"
 ]
 
 #verse[
-  Spektrální důkazy pečlivě byly zváženy,\
-  pak z tribunálu povstal starý soudce vážený:\
-  "Je přece v knize psáno: nenecháš čarodějnici žít\
-  a před ďáblovým učením budeš se na pozoru mít!"
+  Spektrální #c[Dmi]důkazy peč#c[C]livě byly #c[Dmi]zváženy,\
+  pak z tribu#c[F]nálu povstal #c[C]starý soudce #c[Dmi]vážený:\
+  "Je přece v #c[F]knize psáno: #c[C]nenecháš ča#c[Dmi]rodějnici #c[Ami]žít\
+  a #c[B]před ďáblovým #c[Ami]učením budeš se #c[B]na po#c[C]zoru #c[Dmi]mít!"
 ]
 
 #verse[
-  Zuzana stála krásná s hlavou hrdě vztyčenou\
-  a její slova zněla klenbou s tichou ozvěnou:\
-  "Pohrdám vámi, neznáte nic nežli samou lež a klam,\
-  pro tvrdost vašich srdcí jen, jen pro ni umírám!"
+  Zuzana #c[Dmi]stála krásná s #c[C]hlavou hrdě #c[Dmi]vztyčenou\
+  a její #c[F]slova zněla #c[C]klenbou s tichou #c[Dmi]ozvěnou:\
+  "Pohrdám #c[F]vámi, nezná#c[C]te nic nežli #c[Dmi]samou lež a #c[Ami]klam,\
+  pro #c[B]tvrdost vašich #c[Ami]srdcí jen, jen #c[B]pro ni #c[C]umí#c[G]rám!"
 ]
 
 #verse[
-  Tak vzali Zuzanu na kopec pod šibenici\
-  a všude kolem ní se sběhly davy běsnící,\
-  a ona stála bezbranná, však s hlavou vztyčenou,\
-  zemřela tiše samotná pod letní oblohou..
+  Tak vzali #c[Dmi]Zuzanu na #c[C]kopec pod ši#c[Dmi]benici\
+  a všude #c[F]kolem ní se #c[C]sběhly davy #c[Dmi]běsnící,\
+  a ona #c[F]stála bezbran#c[C]ná, však s #c[Dmi]hlavou vztyče#c[Ami]nou,\
+  zem#c[B]řela tiše #c[Ami]samotná pod #c[B]letní #c[C]oblo#c[Dmi]hou..
 ]
 

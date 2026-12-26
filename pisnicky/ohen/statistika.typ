@@ -20,15 +20,15 @@
 ]<statistika>
 
 #verse[
-  Když drak si z nosu síru pouští a Honza na něj číhá v houští,\
-  pak statistika předpovídá, že nestvůra už neposnídá.
+  Když #c[C]drak si z nosu síru pouští a #c[Ami]Honza na něj číhá v houští,\
+  pak #c[C]statistika předpovídá, že #c[Ami]nestvůra už neposnídá.
 ]
 
 #chorus(ref: <statistika>)
 
 #verse[
-  Tak vyřiďte to ctěné sani, že záleží to čistě na ní,\
-  když nepustí ji choutky dračí, tak bude o hlavičku kratší.
+  Tak #c[C]vyřiďte to ctěné sani, že #c[Ami]záleží to čistě na ní,\
+  když #c[C]nepustí ji choutky dračí, tak #c[Ami]bude o hlavičku kratší.
 ]
 
 #chorus(ref: <statistika>)

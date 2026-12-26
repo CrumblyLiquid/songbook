@@ -44,7 +44,7 @@
 
 #chorus(ref: <ved-me-dal-cesto-ma-chorus>)
 
-#chorus[
+#chorus(ref: <ved-me-dal-cesto-ma-chorus>)[
   Veď mě #c[C]dál, cesto #c[G]má,\
   veď mě #c[D]dál, cesto #c[G]má.
 ]

@@ -30,11 +30,11 @@
   In my #c[Ami]throat, 'cause #c[G]you're gonna sing the wo#c[C]rds wrong
 ]<riptide>
 
-#verse[
-  Here's this movie that I think you'll like\
-  This guy decides to quit his job and heads to New York City\
-  This cowboy's running from himself\
-  And she's been living on the highest shelf\
+#verse[#c[Ami]
+  Here's this movie#c[G] that I think you'll#c[C] like\
+  This#c[Ami] guy decides to#c[G] quit his job and#c[C] heads to New York City\
+  This#c[Ami] cowboy's#c[G] running from#c[C] himself\
+  And#c[Ami] she's been living#c[G] on the highest#c[C] shelf\
 ]
 
 #prechorus(ref: <riptide-prechorus>)

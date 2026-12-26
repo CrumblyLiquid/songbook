@@ -11,21 +11,19 @@
 
 #chorus[
   #rep[
-    Já mám #c[G]kocábku #c[G]náram-#c[D7]náram-#c[G]náram, kocábku #c[G]náram-#c[D7]náram#c[G]nou
+    #snip[Já mám #c[G]kocábku] #c[G]náram-#c[D7]náram-#c[G]náram, kocábku #c[G]náram-#c[D7]náram#c[G]nou
   ]
-]
+]<kocabka-chorus>
 
 #verse[
   #c[G]Pršelo a blejskalo se sedm neděl, kocábku #c[G]náram-#c[D7]náram#c[G]nou.\
   #c[G]Noe nebyl překvapenej, on to věděl, kocábku #c[G]náram-#c[D7]náram#c[G]nou.
 ]
 
-#chorus[
-  Já mám kocábku..
-]<kocabka-chorus>
+#chorus(ref: <kocabka-chorus>)
 
 #bridge[
-  #c[G]Archa má cíl, archa má směr, #c[G]plaví se k Araratu #c[D7]na se#c[G]ver.
+  #snip[#c[G]Archa má cíl, archa má směr], #c[G]plaví se k Araratu #c[D7]na se#c[G]ver.
 ]<kocabka-bridge>
 
 #chorus(ref: <kocabka-chorus>)

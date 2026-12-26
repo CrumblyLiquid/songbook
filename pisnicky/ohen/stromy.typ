@@ -15,23 +15,23 @@
 ]<stromy-chorus>
 #chorus(ref: <stromy-chorus>)
 #verse[
-  Topoly, topoly, topůlky,\
-  zatím jste vyrostli do půlky,\
-  až budete jako svíce,\
-  bude nám o pár let více.
+  #c[G]Topoly, #c[Cmaj7]topoly, #c[G]topůlky,\
+  #c[G]zatím jste #c[Cmaj7]vyrostli #c[D]do půlky,\
+  #c[D]až bude#c[D7/C]te jako #c[G/H]sví#c[C]ce,\
+  #c[G/D]bude nám #c[Cmaj7/D]o pár let #c[G]více.
 ]
 #verse[
-  Sotva vás deštíček zaleje,\
-  budou z vás vysoké aleje,\
-  kterými jednoho rána\
-  já budu kráčeti vdaná.
+  #c[G]Sotva vás #c[Cmaj7]deštíček #c[G]zaleje,\
+  #c[G]budou z vás #c[Cmaj7]vysoké #c[D]aleje,\
+  #c[D]kterými #c[D7/C]jednoho #c[G/H]rá#c[C]na\
+  #c[G/D]já budu #c[Cmaj7/D]kráčeti #c[G]vdaná.
 ]
 #chorus(ref: <stromy-chorus>)
 #verse[
-  Stojím tu s otázkou nevinnou,\
-  jestli bych nechtěl být dřevinou.\
-  Na sobě mít šaty z kůry,\
-  dívat se na všechno shůry.
+  #c[G]Stojím tu s #c[Cmaj7]otázkou #c[G]nevinnou,\
+  #c[G]jestli bych #c[Cmaj7]nechtěl být #c[D]dřevinou.\
+  #c[D]Na sobě #c[D7/C]mít šaty z #c[G/H]ků#c[C]ry,\
+  #c[G/D]dívat se #c[Cmaj7/D]na všechno #c[G]shůry.
 ]
 #chorus(ref: <stromy-chorus>)
 

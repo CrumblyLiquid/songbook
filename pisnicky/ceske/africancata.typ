@@ -15,10 +15,10 @@
 ]
 
 #verse[
-  Děvčata tam honí kluky a kluci zase děvčata,\
-  k nám to mají trochu z ruky, Afričančata,\
-  přes moře a přes potoky, dva tisíce šestset mil,\
-  na kole tak dva-tři roky, no a pěšky ještě dýl.
+  #c[C]Děvčata tam honí kluky#c[Ami] a kluci #c[Dmi]zase #c[G]děvča#c[C]ta,\
+  k #c[C]nám to mají trochu z ruky, #c[Ami]Afri#c[Dmi]čan#c[G]ča#c[C]ta,\
+  #c[F]přes moře a #c[G]přes potoky, #c[C]dva ti#c[Dmi]síce šestset #c[G]mil,\
+  #c[C]na kole tak dva-tři roky, #c[Ami]no a #c[Dmi]pěšky #c[G]ještě #c[C]dýl.
 ]
 
 #verse[

@@ -14,11 +14,11 @@
   #c[Ami]North Korea, South Korea, #c[C]Marilyn Monroe
 ]
 
-#verse[
-  Rosenbergs, H-bomb, Sugar Ray, Panmunjom\
-  Brando, "The King and I", and "The Catcher in the Rye"\
-  Eisenhower, Vaccine, England's got a new queen\
-  Marciano, Liberace, Santayana, goodbye
+#verse[#c[G]
+  #c[G]#c[G D Emi C]#c[C]#c[Emi]#c[D]#c[G]#c[C]#c[Emi]#c[D]Rosenbergs, H-bomb, #c[D]Sugar Ray, Panmunjom\
+  #c[Emi]Brando, "The King and I", #c[C]and "The Catcher in the Rye"\
+  #c[G]Eisenhower, Vaccine, #c[D]England's got a new queen\
+  #c[Emi]Marciano, Liberace, #c[C]Santayana, goodbye
 ]
 
 #chorus[
@@ -29,60 +29,60 @@
 ]<we-didnt-start-the-fire>
 
 #verse[
-  Joseph Stalin, Malenkov, Nasser and Prokofiev\
-  Rockefeller, Campanella, Communist Bloc\
-  Roy Cohn, Juan Peron, Toscanini, Dacron\
-  Dien Bien Phu falls, "Rock Around the Clock"
+  #c[G]Joseph Stalin, Malenkov, #c[D]Nasser and Prokofiev\
+  #c[Emi]Rockefeller, Campanella, #c[C]Communist Bloc\
+  #c[G]Roy Cohn, Juan Peron, #c[D]Toscanini, Dacron\
+  #c[Emi]Dien Bien Phu falls, "#c[C]Rock Around the Clock"#c[C]#c[Emi]#c[D]#c[G]#c[C]#c[Emi]#c[D]#c[G]
 ]
 
-#verse[
-  Einstein, James Dean, Brooklyn's got a winning team\
-  Davy Crockett, Peter Pan, Elvis Presley, Disneyland\
-  Bardot, Budapest, Alabama, Krushchev\
-  Princess Grace, Peyton Place, Trouble in the Suez
+#verse[#c[G]
+  #c[G]#c[C]#c[Emi]#c[D]#c[G]#c[C]#c[Emi]#c[D]Einstein, James Dean, #c[D]Brooklyn's got a winning team\
+  #c[Emi]Davy Crockett, Peter Pan, #c[C]Elvis Presley, Disneyland\
+  #c[G]Bardot, Budapest, #c[D]Alabama, Krushchev\
+  #c[Emi]Princess Grace, Peyton Place, #c[C]Trouble in the Suez
 ]
 
 #chorus(ref: <we-didnt-start-the-fire>)
 
 #verse[
-  Little Rock, Pasternak, Mickey Mantle, Kerouac\
-  Sputnik, Chou En-Lai, "Bridge on the River Kwai"\
-  Lebanon, Charles de Gaulle, California baseball\
-  Starkweather homicide, children of thalidomide
+  #c[C]Little Rock, Pasternak, #c[Ami]Mickey Mantle, Kerouac\
+  #c[Emi]Sputnik, Chou En-Lai, "#c[D]Bridge on the River Kwai"\
+  #c[C]Lebanon, Charles de Gaulle, #c[Ami]California baseball\
+  #c[Emi]Starkweather homicide, #c[D]children of thalidomide
 ]
 
 #for_variant((desktop: colbreak()))
 #v(2em)
 
 #verse[
-  Buddy Holly, Ben Hur, space monkey, mafia\
-  Hula hoops, Castro, Edsel is a no-go\
-  U2, Syngman Rhee, Payola and Kennedy\
-  Chubby Checker, Psycho, Belgians in the Congo
+  #c[G]Buddy Holly, Ben Hur, #c[D]space monkey, mafia\
+  #c[Emi]Hula hoops, Castro, #c[C]Edsel is a no-go\
+  #c[G]U2, Syngman Rhee, #c[D]Payola and Kennedy\
+  #c[Emi]Chubby Checker, Psycho, #c[C]Belgians in the Congo
 ]
 
 #chorus(ref: <we-didnt-start-the-fire>)
 
 #verse[
-  Hemingway, Eichmann, "Stranger in a Strange Land"\
-  Dylan, Berlin, Bay of Pigs invasion\
-  "Lawrence of Arabia", British Beatlemania\
-  Ole Miss, John Glenn, Liston beats Patterson\
-  Pope Paul, Malcolm X, British politician sex\
-  JFK – blown away, what else do I have to say?
+  #c[G]Hemingway, Eichmann, "#c[D]Stranger in a Strange Land"\
+  #c[Emi]Dylan, Berlin, #c[C]Bay of Pigs invasion\
+  "#c[G]Lawrence of Arabia", #c[D]British Beatlemania\
+  #c[Emi]Ole Miss, John Glenn, #c[C]Liston beats Patterson\
+  #c[G]Pope Paul, Malcolm X, #c[D]British politician sex\
+  #c[Emi]JFK – blown away, #c[C]what else do I have to say?
 ]
 
 #chorus(ref: <we-didnt-start-the-fire>)
 
 #verse[
-  Birth control, Ho Chi Minh, Richard Nixon back again\
-  Moonshot, Woodstock, Watergate, punk rock\
-  Begin, Reagan, Palestine, terror on the airline\
-  Ayatollah's in Iran, Russians in Afghanistan\
-  "Wheel of Fortune", Sally Ride, heavy metal suicide\
-  Foreign debts, homeless vets, AIDS, crack, Bernie Goetz\
-  Hypodermics on the shore, China's under martial law\
-  Rock and roller, cola wars, I can't take it anymore
+  #c[G]Birth control, Ho Chi Minh, #c[D]Richard Nixon back again\
+  #c[Emi]Moonshot, Woodstock, #c[C]Watergate, punk rock\
+  #c[G]Begin, Reagan, Palestine, #c[D]terror on the airline\
+  #c[Emi]Ayatollah's in Iran, #c[C]Russians in Afghanistan\
+  "#c[G]Wheel of Fortune", Sally Ride, #c[D]heavy metal suicide\
+  #c[Emi]Foreign debts, homeless vets, #c[C]AIDS, crack, Bernie Goetz\
+  #c[G]Hypodermics on the shore, #c[D]China's under martial law\
+  #c[Emi]Rock and roller, cola wars, #c[C]I can't take it anymore
 ]
 
 #chorus(ref: <we-didnt-start-the-fire>)[

@@ -14,7 +14,7 @@
 ]
 
 #chorus[
-  #c[Ami]Oh Aberdeen, you've been #c[C]calling to #c[G]me\
+  #snip[#c[Ami]Oh Aberdeen], you've been #c[C]calling to #c[G]me\
   #c[C]Calling me to #c[G]make my way back #c[Ami]home\
   To that #c[Ami]cool summer breeze\
   And those #c[C]old ever#c[G]greens\

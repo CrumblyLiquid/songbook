@@ -18,13 +18,13 @@
 ]
 
 #verse[
-  Zeptej se ryb, kde je jim líp,
-  zeptej se plameňáků,\
-  kdo závidí, nic nevidí
-  z té krásy zpod oblaků.\
-  Až spatříš nad sebou stín,
-  věz, že ti mává sám pan Jurij Gagarin,\
-  vlaštovko, leť, nás, chudé, veď.
+  #c[D]Zeptej se ryb, #c[Hmi]kde je jim líp,
+  #c[Gmaj7]zeptej se plameňáků,#c[A]\
+  #c[D]kdo závidí, #c[Hmi]nic nevidí
+  #c[G]z té krásy zpod oblaků.#c[A]\
+  #c[F\#mi]Až spatříš nad sebou #c[Hmi]stín,
+  #c[Gmaj7]věz, že ti mává #c[A]sám pan Jurij Gagarin,\
+  #c[D]vlaštovko, leť, #c[Hmi]nás, chudé, veď#c[G A7 D].
 ]
 
 #verse[

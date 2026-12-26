@@ -36,13 +36,13 @@
 ]
 
 #verse[
-  Tell her to reap it with a sickle of leather\
+  #c[Emi]Tell her to reap it with a #c[D]sickle of #c[Emi]leather\
   (War bellows blazing in scarlet battalions)\
-  Parsley, sage, rosemary, and thyme\
+  #c[G]Parsley, #c[Emi]sage, rose#c[G]ma#c[A]ry, and #c[Emi]thyme\
   (Generals order their soldiers to kill)\
-  And gather it all in a bunch of heather\
+  And #c[Emi]gather it #c[G]all in a #c[G D/F\#]bunch #c[Emi]of #c[D]heather\
   (And to fight for a cause they've long ago forgotten)\
-  Then she'll be a true love of mine
+  #c[Emi]Then she'll #c[D]be a true love of #c[Emi]mine
 ]
 
 #verse(ref: <scarborough-fair-verse>)

@@ -25,16 +25,16 @@
   Je to v suchu, vichry už nedujou, (_vichry už nedujou_)\
   Nahlas (_nahlas_)\
   nebo v duchu, lidi se radujou, (_lidi se radujou_)
-]
+]<jaro>
 
 #verse[
-  U dopravní cedule, vyrostly dvě bledule.\
-  Blízko telegrafní tyče, vyrostli dva petrklíče.\
-  Mravenci už pracujou, holky sukně zkracujou.\
-  Slunce svítí, led je tenký, jaro, vem si podkolenky.\
+  #c[G]U dopravní cedule, vyrostly dvě bledule.\
+  #c[G]Blízko telegrafní #c[D]tyče, #c[D]vyrostli dva petr#c[G]klíče.\
+  #c[G]Mravenci už pracujou, holky sukně zkracujou.\
+  #c[G]Slunce svítí, led je #c[D]tenký, #c[D]jaro, vem si podko#c[G]lenky.\
 ]
 
-#chorus[
+#chorus(ref: <jaro>)[
   Jaro! (_Jaro!_)\
   Je to v suchu, zima už nemůže, (_zima už nemůže_)\
   Stoupá (_Stoupá_)\

@@ -5,6 +5,7 @@
   author: [Jaromír Nohavica],
   url: "https://www.youtube.com/watch?v=YkjpsQT69T8",
   columns: (desktop: 2),
+  gutter: (desktop: 0em),
   line_spacing: (desktop: 0.5em),
   font_size: (desktop: 0.8em),
   doc,
@@ -18,10 +19,10 @@
 ]
 
 #verse[
-  Není co, není jak, není proč, není kam,\
-  není s kým, není o čem, každý je v době sám,\
-  vyzáblý Don Quijote sedlá svou Rosinantu\
-  a Bůh je slepý řidič sedící u volantu.
+  #c[Ami]Není co, není jak, není #c[G]proč, #c[Emi7]není kam,\
+  #c[F]není s kým, #c[E]není o čem, #c[F]každý je v #c[E]době sám,\
+  #c[Ami]vyzáblý Don Quijote #c[G]sedlá svou #c[Emi7]Rosinantu\
+  #c[F]a Bůh je #c[E]slepý řidič #c[F]sedící #c[E]u volantu#c[Ami].
 ]
 
 #chorus[
@@ -33,39 +34,39 @@
 ]
 
 #verse[
-  Dobrý muž v rádiu pouští Chick Coreu,\
-  opravdu veselo je, asi jako v mauzoleu,\
-  ve frontě na mumii mám kruhy pod očima,\
-  růžový rozbřesk fakt už mě nedojímá.
+  #c[Ami]Dobrý muž v rá#c[G]diu pouští #c[Emi7]Chick Coreu,\
+  #c[F]opravdu #c[E]veselo je, #c[F]asi jako v #c[E]mauzoleu,\
+  #c[Ami]ve frontě na mumii #c[G]mám kruhy #c[Emi7]pod očima,\
+  #c[F]růžový #c[E]rozbřesk fakt #c[F]už mě #c[E]nedojímá#c[Ami].
 ]
 
 #verse[
-  Povídáš něco o tom, co bychom dělat měli,\
-  pomalu vychládají naše důlky na posteli,\
-  všechno se halí v šeru, čí to bylo vinou,\
-  že dřevorubec máchl mezi nás širočinou.
+  #c[Ami]Povídáš něco o tom, #c[G]co bychom #c[Emi7]dělat měli,\
+  #c[F]pomalu #c[E]vychládají #c[F]naše důlky #c[E]na posteli,\
+  #c[Ami]všechno se halí v šeru,#c[G] čí to #c[Emi7]bylo vinou,\
+  #c[F]že dřevo#c[E]rubec máchl #c[F]mezi nás #c[E]širočinou.#c[Ami]
 ]
 
 #chorus[
-  Postele rozdělené na dva suverénní státy,\
-  ozdoby na tapetách jsou jak pohraniční dráty,\
-  ve spánku nepřijde to, spánek je sladká mdloba,\
-  že byla ve mně láska, je jenom pustá zloba,\
-  dráty bych zrušil.
+  #c[E]Postele #c[F]rozdělené #c[Dmi]na dva suve#c[E]rénní státy,\
+  ozdoby #c[F]na tapetách #c[Dmi]jsou jak pohra#c[E]niční dráty,\
+  #c[Dmi]ve spánku nepřijde to, #c[G]spánek je sladká mdloba,\
+  #c[C]že byla ve mně láska, #c[E7]je jenom pustá zloba,\
+  #c[Ami]dráty #c[Gadd9]bych #c[Fmaj7]zrušil#c[Emi7 Ami].
 ]
 
 #verse[
-  Prokletá hodina, ta minuta, ta krátká chvíle,\
-  kdy věci nejsou černé, ale nejsou ani bílé,\
-  kdy není tma, ale ještě ani vidno není,\
-  bdění je bolest bez slastného umrtvení.
+  #c[Ami]Prokletá hodina, #c[G]ta minuta, ta #c[Emi7]krátká chvíle,\
+  #c[F]kdy věci #c[E]nejsou černé, #c[F]ale nejsou #c[E]ani bílé,\
+  #c[Ami]kdy není tma, ale #c[G]ještě ani #c[Emi7]vidno není,\
+  #c[F]bdění je #c[E]bolest #c[F]bez slastného #c[E]umrtvení#c[Ami].
 ]
 
 #verse[
-  Zběsile mi to tepe a tupě píchá v třísle,\
-  usnout a nevzbudit se, nemuset na nic myslet,\
-  opřený o kolena poslouchám tvoje slzy,\
-  na život je už pozdě a na smrt ještě brzy.
+  #c[Ami]Zběsile mi to tepe#c[G] a tupě #c[Emi7]píchá v třísle,\
+  #c[F]usnout a #c[E]nevzbudit se, #c[F]nemuset #c[E]na nic myslet,\
+  #c[Ami]opřený o kolena #c[G]poslouchám #c[Emi7]tvoje slzy,\
+  #c[F]na život je #c[E]už pozdě #c[F]a na smrt #c[E]ještě brzy#c[Ami].
 ]
 
 #for_variant((desktop: colbreak()))
@@ -79,25 +80,25 @@
 ]
 
 #verse[
-  Povídáš o naději a slova se ti pletou,\
-  jak špionážní družice letící nad planetou,\
-  svlíknout se z pyžama, to by šlo ještě lehce,\
-  dvacet let mluvil jsem a teď už se mi mluvit nechce.
+  #c[Ami]Povídáš o naději#c[G] a slova #c[Emi7]se ti pletou,\
+  #c[F]jak špio#c[E]nážní druži#c[F]ce letící #c[E]nad planetou,\
+  #c[Ami]svlíknout se z pyžama,#c[G] to by šlo #c[Emi7]ještě lehce,\
+  #c[F]dvacet let #c[E]mluvil jsem a #c[F]teď už se mi #c[E]mluvit nechce#c[Ami].
 ]
 
 #verse[
-  Z plakátu na záchodě prasátko vypasené\
-  kyne mi, zatímco se kolem voda dolů žene,\
-  všechno je vyřčeno a odnášeno do septiku,\
-  jenom mně tady zbývá prodýchat pár okamžiků.
+  #c[Ami]Z plakátu na záchodě#c[G] prasátko #c[Emi7]vypasené\
+  #c[F]kyne mi, #c[E]zatímco se #c[F]kolem voda #c[E]dolů žene,\
+  #c[Ami]všechno je vyřčeno a #c[G]odnášeno #c[Emi7]do septiku,\
+  #c[F]jenom mně #c[E]tady zbývá #c[F]prodýchat pár #c[E]okamžiků#c[Ami].
 ]
 
 #chorus[
-  Sahám si na zápěstí a venku už je zítra,\
-  hodiny odbíjejí signály Dobrého jitra,\
-  jsem napůl bdělý a napůl ještě v noční pauze,\
-  měl bych se smát, ale mám úsměv Mikymauze,\
-  lásku bych zrušil.
+  #c[E]Sahám si #c[F]na zápěstí#c[Dmi] a venku #c[E]už je zítra,\
+  hodiny #c[F]odbíjejí #c[Dmi]signály Do#c[E]brého jitra,\
+  #c[Dmi]jsem napůl bdělý a #c[G]napůl ještě v noční pauze,\
+  #c[C]měl bych se smát, ale #c[E7]mám úsměv Mikymauze,\
+  #c[Ami]lásku #c[Gadd9]bych #c[Fmaj7]zrušil#c[Emi7 Ami].
 ]
 
 #verse[

@@ -15,20 +15,20 @@
 ]
 
 #verse[
-  A v jedné zvláště slabé chvíli, za noci silných úkladů,\
-  ti dva se spolu oženili, bez požehnání úřadů.\
-  Ať vám to je či není milé, měla ho ráda, měl ji rád.\
-  Odpusťte dívce provinilé, jestli vám o to bude stát.
+  #c[C]A v jedné zvláště slabé #c[Ami]chvíli, #c[F]za noci silných úkla#c[Ami]dů,#c[G7]\
+  #c[C]ti dva se spolu ože#c[Ami]nili, #c[F]bez požehnání úřa#c[Ami]dů.\
+  #c[F]Ať vám to #c[Dmi]je či není #c[Emi]milé, #c[F]měla ho ráda, měl ji #c[G7]rád.\
+  #c[C]Odpusťte dívce provi#c[Ami]nilé, #c[F]jestli vám o to bude #c[Ami]stát.
 ]
 
 #verse[
-  Ať vám to je či není milé, měla ho ráda, měl ji rád.\
-  bylo by moc pošetilé, pro život hledat jízdní řád.
+  #c[F]Ať vám to #c[Dmi]je či není #c[Emi]milé, #c[F]měla ho ráda, měl ji #c[G7]rád.\
+  #c[C]A bylo by moc poše#c[Ami]tilé, #c[F]pro život hledat jízdní #c[Ami]řád.
 ]
 
 #verse[
-  Tak jeden mladík s jednou slečnou, se spolu sešli na trati.\
-  Kéž dojedou až na konečnou, kéž na trati se neztratí,\
-  kéž na trati se neztratí.
+  #c[C]Tak jeden mladík s jednou #c[Ami]slečnou, #c[F]se spolu sešli na tra#c[Ami]ti.#c[G7]\
+  #c[C]Kéž dojedou až na ko#c[Ami]nečnou, #c[F]kéž na trati se neztra#c[Ami]tí,\
+  #c[F]kéž na trati se neztra#c[Ami]tí.
 ]
 

@@ -42,10 +42,10 @@
   (A pak si ji přidám na fejsbuku.)
 ]
 
-#chorus[
+#chorus(ref: <v-725-chorus>)[
   V sedm dvacet pět...
 
-  Ná ná na na ná... snad ji potkám v sedm dvacet pět.
+  Ná ná na na#c[G] ná...#c[E] snad ji potkám v sedm dvacet #c[Ami]pět.
 ]
 
 

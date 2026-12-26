@@ -4,14 +4,11 @@
   title: [Vlaštovky],
   author: [Traband],
   url: "https://www.youtube.com/watch?v=rP2EfJGQY3A",
+  columns: (desktop: 2),
   line_spacing: (desktop: 0.55em),
   font_size: (desktop: 0.91em),
   doc,
 )
-
-#show: doc => {
-  columns(2, doc)
-}
 
 #solo[
   #snip[#c[Dmi Ami B F Dmi Ami B F]Óóó]...\
@@ -36,9 +33,9 @@
   divokých #c[Fmaj7]řekách,\
   o vysokých #c[Dmi]horách,\
   které je #c[C]nutné přelét#c[Ami]nout.
-]
+]<vlastovky-chorus>
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]O nebeských #c[Ami]stezkách,\
   zářících #c[Bmaj7]hvězdách,\
   o cestách #c[Fmaj7]domů,\
@@ -60,7 +57,7 @@
   #c[Dmi]ze vzpomínek, #c[C]snů a z příbě#c[Ami]hů.
 ]
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]Jsme jako ti #c[Ami]ptáci,\
   z papíru #c[Bmaj7]draci,\
   létáme v #c[Fmaj7]mracích\
@@ -68,7 +65,7 @@
   #c[C]tam, kde připoutaní #c[Ami]jsme.
 ]
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]Jsme lidské by#c[Ami]tosti\
   z masa a #c[Bmaj7]kostí,\
   jsme jenom #c[Fmaj7]hosti\
@@ -76,7 +73,7 @@
   přichá#c[C]zíme, odchází#c[Ami]me.
 ]
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]A chceme mít #c[Ami]jisto,\
   že někde #c[Bmaj7]místo,\
   že někde je #c[Fmaj7]hnízdo,\
@@ -84,7 +81,7 @@
   a kam zas #c[C]potom půjdeme #c[Ami]spát.
 ]
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]Že někde je #c[Ami]domov,\
   že někde je #c[Bmaj7]hnízdo,\
   útulno #c[Fmaj7]čisto,\
@@ -92,7 +89,7 @@
   kdo čeká #c[C]na nás, na ná#c[Ami]vrat.
 ]
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]Tam v dalekých #c[Ami]krajích,\
   v hlubokých #c[Bmaj7]mořích,\
   v divokých #c[Fmaj7]řekách,\
@@ -100,15 +97,15 @@
   které je #c[C]nutné přelét#c[Ami]nout.
 ]
 
-#chorus[
-  #c[Dmi]Tam v nebeských #c[Ami]stezkách,\
+#chorus(ref: <vlastovky-chorus>)[
+  #snip[#c[Dmi]Tam v nebeských #c[Ami]stezkách],\
   v zářících #c[Bmaj7]hvězdách,\
   na cestách #c[Fmaj7]domů,\
   v korunách #c[Dmi]stromů,\
   kde je #c[C]možné odpoči#c[Ami]nout.
-]<vlastovky-chorus>
+]<vlastovky-chorus-2>
 
-#chorus[
+#chorus(ref: <vlastovky-chorus>)[
   #c[Dmi]Tam v dalekých krajích,\
   v hlubokých mořích,\
   v divokých řekách,\
@@ -116,6 +113,6 @@
   které je nutné přelétnout.
 ]
 
-#chorus(ref: <vlastovky-chorus>)
+#chorus(ref: <vlastovky-chorus-2>)
 
 #solo(ref: <vlastovky-solo>)

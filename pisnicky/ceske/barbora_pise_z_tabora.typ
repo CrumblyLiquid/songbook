@@ -19,12 +19,12 @@
 ]
 
 #verse[
-  Myslela jsem prostě, že budou různé soutěže,\
-  slibili bojovku, pak jsme hráli vybíjenou,\
-  na ovce a na schovku.\
-  Štefan, hlavní vedoucí, chodí s naší vedoucí,\
-  která je příšera, scházejí se, líbají se\
-  u totemu za šera.
+  #c[D]Myslela jsem prostě, že budou různé #c[A]soutěže,\
+  #c[A]slibili bojovku, pak jsme hráli vybíjenou,\
+  #c[A]na ovce a na schov#c[D]ku.\
+  #c[D]Štefan, hlavní vedoucí, chodí s naší #c[A]vedoucí,\
+  #c[A]která je příšera, scházejí se, líbají se\
+  #c[A]u totemu za še#c[D]ra.
 ]
 
 #chorus[
@@ -37,23 +37,23 @@
 ]<barbora-pise-z-tabora-chorus>
 
 #verse[
-  Závěrem dopisu ještě trochu popisu:\
-  ta bréca vedoucí je tlustá jak dvě normální\
-  oddílové vedoucí.\
-  Když běží po lese, všechno na ní třese se.\
-  Užívá make-upu, co na ní ten Štefan vidí, to já\
-  prostě nechápu.
+  #c[D]Závěrem dopisu ještě trochu #c[A]popisu:\
+  #c[A]ta bréca vedoucí je tlustá jak dvě normální\
+  #c[A]oddílové vedou#c[D]cí.\
+  #c[D]Když běží po lese, všechno na ní #c[A]třese se.\
+  #c[A]Užívá make-upu, co na ní ten Štefan vidí, #c[A]to já\
+  prostě nechá#c[D]pu.
 ]
 
 #chorus(ref: <barbora-pise-z-tabora-chorus>)
 
 #verse[
-  Pošlete dvě tři sta, jsem bez peněz dočista.\
-  Pojedem do Písku, máme v plánu zastavit se\
-  v jitexovém středisku.\
-  Když jsme se koupali, všichni na mě koukali.\
-  Je to tím, že možná v jednodílných plávkách už jsem\
-  už jsem prostě nemožná.
+  #c[D]Pošlete dvě tři sta, jsem bez peněz #c[A]dočista.\
+  #c[A]Pojedem do Písku, máme v plánu zastavit #c[A]se\
+  v jitexovém středis#c[D]ku.\
+  #c[D]Když jsme se koupali, všichni na mě #c[A]koukali.\
+  #c[A]Je to tím, že možná v jednodílných plávkách už jsem\
+  #c[A]už jsem prostě nemož#c[D]ná.
 ]
 
 #chorus(ref: <barbora-pise-z-tabora-chorus>)[

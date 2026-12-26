@@ -46,7 +46,7 @@
   #rep[#c[C]Brána je #c[C7]zřícená, #c[F]ať stojí #c[G]celá.]
 ]
 
-#chorus[
+#chorus(ref: <skritkove-zednici-chorus>)[
   #rep[
     #c[C]Šupy dupy dup, #c[Ami]raz dva tři, hej rup!
     #c[F]Už to máme #c[G]pod střechou.\

@@ -4,6 +4,9 @@
   title: [Srdce jako kníže Rohan],
   author: [Richard Müller],
   url: "https://www.youtube.com/watch?v=m-8UfwUml-E",
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 
@@ -26,7 +29,7 @@
   #c[Ami]Dej si prachy do pořádný r#c[G]uličky\
   #c[F]Co je na tom, že to není\
   #c[C]Extra nóbl byt? #c[Ami]Srdce jako kníže Rohan #c[G]musíš mít#c[F C Ami G]
-]
+]<knize-rohan>
 
 #verse[
   #c[F]Ať jsi přes den docent nebo #c[C]tunelář\
@@ -36,7 +39,7 @@
   Říkaj, že
 ]
 
-#chorus[
+#chorus(ref: <knize-rohan>)[
   #c[F]Když je valcha u starýho R#c[C]ůžičky\
   #c[Ami]Budou vcelku na nic všechny ř#c[G]ečičky\
   #c[F]Buďto trefa, nebo kufr\
@@ -44,14 +47,17 @@
   #c[Ami]Jen to srdce jako Rohan #c[G]musíš mít
 ]
 
+#for_variant((desktop: chord_colbreak()))
+
 #verse[
   #c[F]Kdo se bojí, má jen hnědý k#c[C]aliko\
   #c[Ami]Možná občas nebudeš mít na #c[G]mlíko\
   #c[F]Jistě ale poznáš, #c[C]co jsi vlastně zač\
-  #c[Ami]Svět nepatřil nikomu #c[G]kdo nebyl hráč. A proto
+  #c[Ami]Svět nepatřil nikomu #c[G]kdo nebyl hráč.\
+  A proto!
 ]
 
-#chorus[
+#chorus(ref: <knize-rohan>)[
   #c[F]Ať je valcha u starýho R#c[C]ůžičky\
   #c[Ami]Nebo pouť až k tváři Boží rod#c[G]ičky\
   #c[F]Ať je válka, červen, mlha\
@@ -59,7 +65,7 @@
   #c[Ami]Srdce jako kníže Rohan #c[G]musíš mít
 ]
 
-#chorus[
+#chorus(ref: <knize-rohan>)[
   #c[F]Dnes je valcha u starýho R#c[C]ůžičky\
   #c[Ami]Když jsi malej, tak si stoupni na #c[G]špičky\
   #c[F]Malej nebo nachlapenej\
@@ -67,7 +73,7 @@
   #c[Ami]Srdce jako kníže Rohan #c[G]musíš mít
 ]
 
-#chorus[
+#chorus(ref: <knize-rohan>)[
   #c[F]Dnes je valcha u starýho R#c[C]ůžičky.\
   #c[Ami]Dej si prachy do pořádný r#c[G]uličky\
   #c[F]Co je na tom, že to není\

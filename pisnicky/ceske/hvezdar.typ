@@ -16,37 +16,33 @@
 
 #bridge[
   #rep[
-    Ve vínu #c[D]dávno nic, ve vínu #c[A]dávno nic nehle#c[Emi Cmaj7]dám.
+    #snip[Ve vínu #c[D]dávno nic], ve vínu #c[A]dávno nic nehle#c[Emi Cmaj7]dám.
   ]
 ]<hvezdar-bridge>
 
 #chorus[
   #rep[
-    Jak luna #c[D]mizíš s nocí v bělostných #c[A]šatech pro nemocné,\
+    #snip[Jak luna #c[D]mizíš s nocí] v bělostných #c[A]šatech pro nemocné,\
     prosit je #c[Emi]zvláštní pocit, jen ať je #c[Cmaj7]den noc ne.
   ]
-]
+]<hvezdar-chorus>
 
 #bridge[
   #rep[
-    Od proseb dávno nic, od proseb dávno nic nečekám.
-  ]
+    Od proseb #c[D]dávno nic, od proseb #c[A]dávno nic neče#c[Emi]kám.#c[G]
+  ]#c[G]#c[Emi]#c[A]#c[D]
 ]
 
 #verse[
-  Na chodbách v bludných kruzích zářivka vyhasíná,\
-  já ti do infuzí chci přilít trochu vína.\
+  Na chodbách v #c[D]bludných kruzích zářivka #c[A]vyhasíná,\
+  já ti #c[Emi]do infuzí chci přilít #c[G]trochu vína.\
   Na nebi jiných sluncí, jak se tam asi cítíš,\
   s nebeskou interpunkcí, jiným tulákům svítíš.
 ]
 
 #bridge(ref: <hvezdar-bridge>)
 
-#chorus[
-  #rep[
-    Jak luna mizíš s nocí...
-  ]
-]
+#chorus(ref: <hvezdar-chorus>)
 
 #bridge[
   #rep(3)[

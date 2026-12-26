@@ -19,29 +19,29 @@
 ]
 
 #chorus[
-  #c[Ami]Jít a hledat Eldo#c[G]rádo, zbave#c[C]né vší #c[D]bídy člově#c[G]čí,#c[E]\
+  #snip[#c[Ami]Jít a hledat Eldo#c[G]rádo], zbave#c[C]né vší #c[D]bídy člově#c[G]čí,#c[E]\
   #c[Ami]jít a hledat Eldo#c[G]rádo, kde je #c[C]láska, #c[D]mír a bezpe#c[Emi]čí.
 ]<eldorado-chorus>
 
 // TODO: Scoped transposition
 #transpose_offset(2)[
-#verse[
-  #c[Ami]Báchorce #c[G]té uvě#c[Ami]ří, #c[Ami]dávno #c[G]už jen někte#c[Ami]ří,\
-  #c[Ami]spíš než #c[C]zlatonosný #c[D]štít, #c[F]nám dnes #c[C]rozum káže #c[G]jít.#c[E]
-]
+  #verse[
+    #c[Ami]Báchorce #c[G]té uvě#c[Ami]ří, #c[Ami]dávno #c[G]už jen někte#c[Ami]ří,\
+    #c[Ami]spíš než #c[C]zlatonosný #c[D]štít, #c[F]nám dnes #c[C]rozum káže #c[G]jít.#c[E]
+  ]
 
-#chorus(ref: <eldorado-chorus>)
+  #chorus(ref: <eldorado-chorus>)
 
-// TODO: Recitation block
-#section[
-  _#c[Ami]Protože my už dávno víme, že nad zlato a #c[G]bohatství je moudrost a uvážlivý čin,\
-  #c[C]že Eldorádo není kdesi v #c[D]dálce, ale docela #c[G]blízko, v našich\
-  srdcích #c[E]a v našem myšlení. #c[Ami]A že pravé jméno je svoboda, #c[G]pravda a porozumění\
-  Nosíme je v sobě #c[C]a ptát se na ně #c[D]je naše přirozená #c[Emi]povinnost._
-]
+  // TODO: Recitation block
+  #section[
+    _#c[Ami]Protože my už dávno víme, že nad zlato a #c[G]bohatství je moudrost a uvážlivý čin,\
+    #c[C]že Eldorádo není kdesi v #c[D]dálce, ale docela #c[G]blízko, v našich\
+    srdcích #c[E]a v našem myšlení. #c[Ami]A že pravé jméno je svoboda, #c[G]pravda a porozumění\
+    Nosíme je v sobě #c[C]a ptát se na ně #c[D]je naše přirozená #c[Emi]povinnost._
+  ]
 
-#chorus[
-  Jít a hledat Eldorádo... (2x)
-]
+  #chorus(ref: <eldorado-chorus>)
+
+  #chorus(ref: <eldorado-chorus>)
 ]
 

@@ -22,15 +22,15 @@
 ]
 
 #verse[
-  Náš ostrov vzdálený, z vln se vynoří,\
-  z příboje snů našich, pustý kraj.\
-  Zátoku písčitou úsvit odhalí,\
-  háj palem, útesy bílých skal.
+  #c[Ami]Náš ostrov vzdálený, #c[Dmi]z vln se #c[Ami]vynoří,\
+  #c[Ami]z příboje snů našich, #c[G]pustý #c[Ami]kraj.\
+  #c[Ami]Zátoku písčitou #c[Dmi]úsvit #c[Ami]odhalí,\
+  #c[Ami]háj palem, útesy #c[G]bílých #c[Ami]skal.
 ]
 
 #chorus[
-  Příď krájí vlny i tvůj čas, srdce tvé tluče rázně,\
-  nástrahy moře, nebezpečí, s přáteli zvládneš vždy snáz.\
-  V přátelství najdeš pevnou hráz, zbaví tě smutku, bázně,\
-  zítra až naše cesta skončí, staneš se jedním z nás.
+  #c[F]Příď #c[G]krájí vlny #c[Ami]i tvůj čas, #c[F]srdc#c[G]e tvé tluče #c[Ami]rázně,\
+  #c[Dmi]nástrahy moře, #c[Ami]nebezpečí, #c[Dmi]s přáteli zvládneš vždy #c[E]snáz.\
+  #c[F]V přátels#c[G]tví najdeš #c[Ami]pevnou hráz, #c[F]zbaví #c[G]tě smutku, #c[Ami]bázně,\
+  #c[Dmi]zítra až naše #c[Ami]cesta skončí, #c[Dmi]staneš se #c[E]jedním z #c[Ami]nás.
 ]

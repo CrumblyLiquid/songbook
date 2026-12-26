@@ -33,10 +33,10 @@
 ]<chci-ti-rict-chorus>
 
 #verse[
-  Dýcháš na mou tvář, já na tvou dýchám\
-  Chvěješ se myšlenkou, že se rozední\
-  Děláš jako že nespěcháš, já že nepospíchám\
-  Nechce se z objetí, když je poslední
+  #c[Gmi7]Dýcháš #c[C7]na mou tvář, #c[Gmi7]já na tvou #c[C7]dýchám\
+  #c[Gmi7]Chvěješ se #c[C7]myšlenkou, #c[Gmi7]že se roze#c[C7]dní\
+  Děláš #c[Gmi7]jako že #c[C7]nespěcháš, #c[Gmi7]já že nepo#c[C7]spíchám\
+  #c[Gmi7]Nechce se #c[C7]z objetí, #c[Gmi7]když je posled#c[C7]ní
 ]
 
 #prechorus(ref: <chci-ti-rict-prechorus>)

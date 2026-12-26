@@ -22,27 +22,27 @@
   lodní #c[Dmi]deník, co #c[Ami]sám do něj #c[Dmi]psal.
 ]<tri-krize-chorus>
 #verse[
-  První kříž má pod sebou jen hřích,\
-  samý pití a rvačky jen,\
-  chřestot nožů, při kterým přejde smích,\
-  srdce-kámen a jméno Stan.
+  #c[Dmi]První kříž má #c[C]pod sebou jen #c[Ami]hřích,\
+  samý #c[Dmi]pití a r#c[C]vačky #c[Dmi]jen,\
+  chřestot nožů, při #c[C]kterým přejde s#c[Ami]mích,\
+  srdce-#c[Dmi]kámen a #c[C]jméno S#c[Dmi]tan.
 ]
 #chorus(ref: <tri-krize-chorus>)
 #verse[
-  Já, Bob Green, mám tváře zjizvený,\
-  štěkot psa zněl, když jsem se smál,\
-  druhej kříž mám a spím pod zemí,\
-  že jsem falešný karty hrál.
+  #c[Dmi]Já, Bob Green, mám #c[C]tváře zjizve#c[Ami]ný,\
+  štěkot #c[Dmi]psa zněl, #c[C]když jsem se #c[Dmi]smál,\
+  druhej kříž mám #c[C]a spím pod ze#c[Ami]mí,\
+  že jsem #c[Dmi]falešný#c[C] karty #c[Dmi]hrál.
 ]
 #chorus(ref: <tri-krize-chorus>)
 #verse[
-  Třetí kříž snad vyvolá jen vztek,\
-  Fatty Rogers těm dvoum život vzal,\
-  svědomí měl, vedle nich si klek'...\
+  #c[Dmi]Třetí kříž snad #c[C]vyvolá jen v#c[Ami]ztek,\
+  Fatty #c[Dmi]Rogers těm #c[C]dvoum život #c[Dmi]vzal,\
+  svědomí měl, #c[C]vedle nich si #c[Ami]klek'...#c[Dmi]\
   Rec: Snad se chtěl modlit:\
-  "Vím, trestat je lidský,\
-  ale odpouštět božský,\
-  snad mi tedy Bůh odpustí..."
+  "Vím, trestat je #c[C]lidský,\
+  ale #c[Ami]odpouštět božsk#c[Dmi]ý,\
+  sn#c[C]ad mi tedy Bůh odpustí..."#c[Dmi]
 ]
 #chorus(ref: <tri-krize-chorus>)[
   Jen tři kříže z bílýho kamení\

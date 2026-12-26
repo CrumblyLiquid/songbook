@@ -29,11 +29,11 @@
 
 #chorus(ref: <tresne-zraly-chorus>)
 
-#verse[
-  Řekla, že už dlouho mě má ráda, dlouho mě má ráda,\
-  dlouho mě má ráda, abych prej si ji vzal,\
-  ať nechám ty svý stáda, že léta pilně střádá,\
-  jen abych ji měl rád a žil s ní jako král.
+#verse[#c[A7]
+  Řekla, #c[D]že už dlouho mě má ráda, #c[A7]dlouho mě má #c[D]ráda,\
+  #c[D]dlouho #c[F\#7]mě má #c[Hmi]ráda, a#c[G]bych prej #c[A7]si ji #c[D]vzal,#c[A7]\
+  ať #c[D]nechám ty svý stáda, že #c[A7]léta pilně #c[D]střádá,\
+  jen #c[D]abych #c[F\#7]ji měl #c[Hmi]rád a #c[G]žil s ní #c[A7]jako #c[D]král#c[A7].
 ]
 
 #chorus(ref: <tresne-zraly-chorus>)
@@ -48,9 +48,9 @@
 #chorus(ref: <tresne-zraly-chorus>)
 
 #verse[
-  Jó, u tý skály dál třešně zrály,\
-  sladký třešně zrály a vlahej vítr vál,\
-  a já k horám v dáli, k modrejm horám v dáli,\
-  sluncem, který pálí, jsem hnal svý stádo dál.
+  #c[C]Jó, u tý skály dál třešně zrály,#c[G7]\
+  #c[C]#c[C]sladký #c[A\#7]třešně #c[Ami]zrály a #c[F]vlahej #c[G7]vítr #c[C]vál,#c[G7]\
+  #c[C]a já k horám v dáli, k #c[G7]modrejm horám v #c[C]dáli,\
+  #c[C]sluncem, #c[A\#7]který #c[Ami]pálí, jsem #c[F]hnal svý #c[G7]stádo #c[C]dál#c[G7].
 ]
 

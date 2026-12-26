@@ -4,7 +4,8 @@
   title: [Lokomotiva],
   author: [Poletíme?],
   url: "https://www.youtube.com/watch?v=iKpdb2ffNHE",
-  line_spacing: (desktop: 0.6em),
+  line_spacing: (desktop: 0.5em),
+  font_size: (desktop: 0.96em),
   doc,
 )
 
@@ -16,7 +17,7 @@
 ]
 
 #chorus[
-  #c[G]Jsi loko#c[D]motiva, kte#c[Emi]rá se řítí #c[C]tmou,\
+  #snip[#c[G]Jsi loko#c[D]motiva], kte#c[Emi]rá se řítí #c[C]tmou,\
   #c[G]jsi indi#c[D]áni, kteří #c[Emi]prérií je#c[C]dou,\
   #c[G]jsi kulka #c[D]vystřelená #c[Emi]do mojí hla#c[C]vy,\
   #c[G]jsi prezi#c[D]dent a já tvé #c[Emi]spojené stá#c[C]ty.
@@ -31,9 +32,7 @@
   může#c[Emi]me si takhle vždycky volat, #c[C]když budeme chtít.
 ]
 
-#chorus(ref: <lokomotiva>)[
-  Jsi lokomotiva...
-]
+#chorus(ref: <lokomotiva>)
 
 #solo[G D Emi C ~~ G D Emi C _(sólo trumpeta)_]
 
@@ -44,9 +43,7 @@
   já to #c[Emi]každej večer spláchnu, půl#c[C]nočním expresem.
 ]
 
-#chorus(ref: <lokomotiva>)[
-  Jsi lokomotiva...
-]
+#chorus(ref: <lokomotiva>)
 
 #solo[G D Emi C ~~ G D Emi C _(sólo banjo)_]
 
@@ -57,9 +54,7 @@
   stále #c[Emi]dokážeš mě chytit lasem #c[C]a přitáhnout na terasu.
 ]
 
-#chorus(ref: <lokomotiva>)[
-  Jsi lokomotiva...
-]
+#chorus(ref: <lokomotiva>)
 
 #chorus(ref: <lokomotiva>)[
   Jsi lokomotiva... _(a capella - jen bicí)_

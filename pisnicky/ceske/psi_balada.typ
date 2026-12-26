@@ -4,10 +4,14 @@
   title: [Psí balada],
   author: [Michal Horák],
   url: "https://www.youtube.com/watch?v=sPApWvFVGAg",
+  columns: (desktop: 2),
+  gutter: (desktop: 0em),
+  font_size: (desktop: 0.9em),
   doc,
 )
 
 #section[
+  #set text(size: 0.8em)
   _Původně jsem s tímhle songem nechtěl jít vůbec ven,\
   protože jsem nechtěl aby si lidi mysleli že zpívám jenom\
   o mrtvejch zvířatech, ačkoli vlastně je to docela pravda.\
@@ -75,6 +79,6 @@
   #c[Gmi]představa, jak #c[Dmi]kluk si ten můj #c[A]kufr otví#c[Dmi]rá.
 ]
 
-#chorus[
+#chorus(ref: <psi-balada-chorus>)[
   #c[Dmi]Pa pa #c[B]já pa dá pa #c[C]ja pa pa da #c[Dmi]pa.
 ]

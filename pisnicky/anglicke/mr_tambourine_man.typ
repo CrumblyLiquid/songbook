@@ -28,22 +28,22 @@
 #chorus(ref: <mr-tambourine-man>)
 
 #verse[
-  Take me on a trip upon your magic swirling ship\
-  My senses have been stripped, My hands can't feel to grip, My toes too numb to step\
-  Wait only for my boot heels to be wandering\
-  I'm ready to go anywhere, I'm ready for to fade, Into my own parade\
-  Cast your dancing spell my way, I promise to go under it
+  #c[G/H]Take me on a #c[A]trip upon your #c[D]magic swirling #c[G/H]ship\
+  My #c[D]senses have been #c[G/H]stripped, My #c[D]hands can't feel to #c[G/H]grip, My #c[D]toes too numb to #c[G/H]step\
+  Wait #c[D]only for my #c[Emi]boot heels to be #c[A]wandering\
+  I'm #c[G/H]ready to go #c[A]anywhere, I'm #c[D]ready for to #c[G/H]fade, In#c[D]to my own pa#c[G/H]rade\
+  Cast your #c[D]dancing spell my #c[G/H]way, I #c[Emi]promise to go #c[A]under it
 ]
 
 #chorus(ref: <mr-tambourine-man>)
 
 #verse[
-  Though you might hear laughing, spinning, swinging madly across the sun\
-  It's not aimed at anyone, It's just escaping on the run\
-  And but for the sky there are no fences facing\
-  And if you hear vague traces of skipping reels of rhyme\
-  To your tambourine in time, It's just a ragged clown behind, I wouldn't pay it any mind\
-  It's just a shadow you're seeing that he's chasing
+  Though you #c[G/H]might hear laughing, #c[A]spinning, swinging #c[D]madly across the #c[G/H]sun\
+  It's not #c[D]aimed at any#c[G/H]one, It's just es#c[D]caping on the #c[G/H]run\
+  And but #c[D]for the sky there #c[G/H]are no #c[Emi]fences #c[A]facing\
+  And #c[G/H]if you hear vague #c[A]traces of #c[D]skipping reels of #c[G/H]rhyme\
+  To your #c[D]tambourine in #c[G/H]time, It's just a #c[D]ragged clown be#c[G/H]hind, I wouldn't #c[D]pay it any #c[G/H]mind\
+  It's just a #c[D]shadow you're #c[Emi]seeing that he's #c[A]chasing
 ]
 
 #chorus(ref: <mr-tambourine-man>)

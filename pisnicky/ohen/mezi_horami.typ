@@ -13,18 +13,18 @@
 ]<mezi-horami>
 
 #verse[
-  Keď ho zabili, zamordovali,\
-  na jeho hrobě, na jeho hrobě, kříž postavili.
+  #rep[#c[Ami]Keď ho #c[G]zabi#c[Ami]li, zamor#c[G]dova#c[Ami]li,]\
+  #rep[#c[C]na jeho hrobě, #c[G]na jeho #c[Ami]hrobě, kříž po#c[G]stavi#c[Ami]li.]
 ]
 
 #verse[
-  Ej, křížu, křížu, ukřižovaný,\
-  zde leží Janík, Janíček, Janík, zamordovaný.
+  #rep[#c[Ami]Ej, kří#c[G]žu, kří#c[Ami]žu, ukři#c[G]žova#c[Ami]ný,]\
+  #rep[#c[C]zde leží Janík, #c[G]Janíček, #c[Ami]Janík, zamor#c[G]dova#c[Ami]ný.]
 ]
 
 #verse[
-  Tu šla Anička, plakat Janíčka,\
-  hned na hrob padla, a viac nevstala, dobrá Anička.
+  #rep[#c[Ami]Tu šla #c[G]Anič#c[Ami]ka, plakat #c[G]Janíč#c[Ami]ka,]\
+  #rep[#c[C]hned na hrob padla, #c[G]a viac ne#c[Ami]vstala, dobrá #c[G]Anič#c[Ami]ka.]
 ]
 
 #verse(ref: <mezi-horami>)

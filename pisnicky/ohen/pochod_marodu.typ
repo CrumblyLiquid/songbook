@@ -15,10 +15,10 @@
   #c[Dmi]my jsme kámoši řidi#c[F]čů sani#c[C]tek, -#c[B]tek, -#c[Dmi]tek.
 ]
 #verse[
-  Měli jsme ledviny, ale už jsou nadranc, -dranc, -dranc,\
-  i tělní dutiny už ztratily glanc, glanc, glanc,\
-  u srdce divný zvuk, co je to, nemám šajn,\
-  je to vlastně fuk, žijem fajn, žijem fajn, fajn, fajn.
+  Mě#c[Dmi]li jsme ledviny, ale #c[F]už jsou na#c[C]dranc, -#c[B]dranc, -#c[Dmi]dranc,\
+  i #c[Dmi]tělní dutiny už #c[F]ztratily #c[C]glanc, #c[B]glanc, #c[Dmi]glanc,\
+  u #c[Gmi]srdce #c[B]divný #c[Dmi]zvuk, co #c[Gmi]je to, #c[B]nemám #c[A]šajn,\
+  #c[Dmi]je to vlastně fuk, žijem #c[F]fajn, žijem #c[C]fajn, #c[B]fajn, #c[Dmi]fajn.
 ]
 #chorus[
   #c[Dmi]Cirhóza, #c[F]trombóza, #c[C]dávivý #c[F]kašel,\
@@ -29,16 +29,16 @@
   #c[Gmi]žijem vese#c[Dmi]le, #c[A]juchuchuchu#c[Dmi]chu!
 ]<pochod-marodu>
 #verse[
-  Už kolem nás chodí pepka mrtvice, -ce, -ce,\
-  tak pozor, marodi, je zlá velice, -ce, -ce,\
-  zná naše adresy a je to čiperka,\
-  koho chce, najde si, ten natáhne perka, -rka, -rka.
+  Už #c[Dmi]kolem nás chodí pe#c[F]pka mrtvi#c[C]ce, -#c[B]ce, -#c[Dmi]ce,\
+  tak #c[Dmi]pozor, marodi, je #c[F]zlá veli#c[C]ce, -#c[B]ce, -#c[Dmi]ce,\
+  zná #c[Gmi]naše #c[B]adre#c[Dmi]sy a #c[Gmi]je to #c[B]čipe#c[A]rka,\
+  ko#c[Dmi]ho chce, najde si, ten na#c[F]táhne pe#c[C]rka, -#c[B]rka, -#c[Dmi]rka.
 ]
 #verse[
-  Zítra nás odvezou, bude veselo, -lo, -lo,\
-  medici vylezou na naše tělo, -lo, -lo,\
-  budou nám řezati ty naše vnitřnosti\
-  a přitom zpívati ze samé radosti, -sti, -sti.
+  Zí#c[Dmi]tra nás odvezou, bu#c[F]de vese#c[C]lo, -#c[B]lo, -#c[Dmi]lo,\
+  me#c[Dmi]dici vylezou na na#c[F]še tě#c[C]lo, -#c[B]lo, -#c[Dmi]lo,\
+  bu#c[Gmi]dou nám #c[B]řeza#c[Dmi]ti ty #c[Gmi]naše #c[B]vnitřnos#c[A]ti\
+  a #c[Dmi]přitom zpívati ze sa#c[F]mé rado#c[C]sti, -#c[B]sti, -#c[Dmi]sti.#c[Dmi F C B Dmi]
 ]
 #chorus(ref: <pochod-marodu>)[
   Zpívati: cirhóza, trombóza, dávivý kašel,\

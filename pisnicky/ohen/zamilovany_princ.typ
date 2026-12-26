@@ -20,10 +20,10 @@
   že jsem #c[G]kuchtík s pasem #c[A]králov#c[D]ským.
 ]<zamilovany-princ-chorus>
 #verse[
-  Vyhlašte troubou hlásnou,\
-  že je mi jedno, že se prý k ní nehodím.\
-  Pro tuhle dívku krásnou,\
-  já klíďo píďo, rodokmen svůj zahodím.
+  #c[D]Vyhlašte #c[D/F\#]troubou #c[A]hlásnou,\
+  že #c[D/F\#]je mi jedno, #c[G]že se prý k ní#c[A] neho#c[Dsus4]dím.#c[D]\
+  #c[D]Pro tuhle #c[D/F\#]dívku #c[A]krásnou,\
+  já #c[D/F\#]klíďo píďo, #c[G]rodokmen svůj#c[A] zaho#c[Dsus4]dím#c[D].
 ]
 #chorus(ref: <zamilovany-princ-chorus>)
 

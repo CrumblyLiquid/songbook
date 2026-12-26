@@ -20,30 +20,32 @@
 ]
 
 #verse[
-  Sedíme na pavlači, přichází ráno, tobě se lesknou oči.\
-  Sedíme na pavlači, přichází ráno a mně se hlava točí.\
-  Pojď dál, prosím tě nenech se, prosit se dá-ál -- nenech se!
+  #c[A]Sedíme na pavlači, #c[D]přichází ráno, #c[A]tobě se lesknou oči.#c[D]\
+  #c[A]Sedíme na pavlači, #c[D]přichází ráno #c[A]a mně se hlava točí.#c[D]\
+  Pojď #c[A]dál, prosím tě #c[D]nenech se, prosit se #c[A]dá-ál -- #c[D]nenech se!
 ]
 
 #chorus[
-  #c[F\#mi]Hodiny se zastaví a v #c[E]devět třicet v pondělí,
+  #snip[#c[F\#mi]Hodiny se zastaví] a v #c[E]devět třicet v pondělí,
   #c[A]Magdaléno, tvoje vlasy,\
   #c[F\#mi]leží pod mou postelí a #c[E]i když jsme to nechtěli,
   #c[A]oblíkáš se, pročpak asi?\
   #c[F\#mi]Hodiny se zastaví a v #c[E]devět třicet v pondělí jsem #c[A]sám.#c[D A D]
-]
+]<hodiny>
 
 #verse[
-  Stojíme na rozcestí a zvony zvoní, daleko od bolestí.\
-  Stojíme na rozcestí a zvony zvoní, možná nás čeká štěstí.\
-  Pojď dál. Prosím tě nenech se. Prosit se dá-ál -- nenech se!
+  #c[A]Stojíme na rozce#c[D]stí a zvony zvoní, #c[A]daleko od bolestí.#c[D]\
+  #c[A]Stojíme na rozce#c[D]stí a zvony zvoní, #c[A]možná nás čeká štěstí.#c[D]\
+  Pojď #c[A]dál. Prosím tě #c[D]nenech se. Prosit se #c[A]dá-ál -- #c[D]nenech se!
 ]
 
-#chorus[
-  #rep[Hodiny se zastaví...]
-]
+#chorus(ref: <hodiny>)
 
-#chorus[
+#chorus(ref: <hodiny>)
+
+#solo[D A D A D]
+
+#chorus(ref: <hodiny>)[
   #c[F\#mi]Hodiny se zastaví a v #c[E]devět třicet v pondělí,
   #c[A]Magdaléno, tvoje vlasy,\
   #c[F\#mi]leží pod mou postelí a #c[E]i když jsme to nechtěli,

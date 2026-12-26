@@ -29,11 +29,11 @@
 ]<hrisna-tela-kridla-motyli-chorus>
 
 #verse[
-  Jednou už tě málem měla, za duši tě podržela\
-  Hříšná těla, křídla motýlí\
-  Navrať se skálou, kterou‘s z cesty sešel\
-  Otoč kamenem, kde‘s vešel\
-  Napni slunci křídla motýlí
+  #c[H]Jednou už tě málem měla, #c[F\#]za duši tě podržela\
+  #c[G\#mi]Hříšná těla, křídla motý#c[E]lí\
+  Navrať se #c[H]skálou, kterou‘s z cesty sešel\
+  #c[F\#]Otoč kamenem, kde‘s vešel\
+  #c[G\#mi]Napni slunci křídla motý#c[E]lí
 ]
 
 #chorus(ref: <hrisna-tela-kridla-motyli-chorus>)
@@ -51,10 +51,10 @@
   Vzpomeň si na svět\
   Kdy pro kousek těla\
   Zázraky jsi neviděla\
-  Neměla jsi křídla motýlí\
-  V roklině pod skálou zjevení\
-  Údolí rozšklebené napětím, otevřené spojením\
-  Jeleni obtěžkáni vábením\
-  Vrhají se bezhlavě do hloubi země
+  Neměla jsi křídla motýlí#c[H]\
+  V roklině pod skálou zjevení#c[F\#]\
+  Údolí rozšklebené napětím, otevřené spoje#c[G\#mi]ním\
+  Jeleni obtěžkáni vábením#c[E]\
+  Vrhají se bezhlavě do hloubi #c[H]země
 ]
 

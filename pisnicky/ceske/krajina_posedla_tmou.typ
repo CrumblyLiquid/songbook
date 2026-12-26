@@ -23,21 +23,21 @@
 ]
 
 #verse[
-  Když západ v očích mi plál,\
-  s tebou jsem naposled stál,\
-  i když jsi čekala víc,\
+  #c[G]Když západ #c[C]v očích #c[G]mi plál,\
+  #c[G]s tebou jsem #c[C]naposled #c[G]stál,\
+  #c[G]i když jsi čekala #c[D]víc,\
   přijel jsem tenkrát ti říct,\
-  že mám tě na každý pád, jedinou na světě rád,\
-  a pak jsem zase jel dál,\
-  když západ v očích mi plál.
+  že mám tě na každý #c[G]pád, #c[H7]jedinou na světě #c[Emi]rád,\
+  #c[C]a pak jsem #c[C\#dim]zase jel #c[G]dál,#c[G]\
+  když západ v #c[D7]očích mi #c[G]plál.
 ]
 
 #verse[
-  Proč jsem se vracel tak rád,\
-  proč jsem měl touhu se smát,\
-  když cestou řekli mi: Joe,\
+  #c[G]Proč jsem se #c[C]vracel tak #c[G]rád,\
+  #c[G]proč jsem měl #c[C]touhu se #c[G]smát,\
+  #c[G]když cestou řekli mi: #c[D]Joe,\
   ta nikdy nebude tvou,\
-  že láska mizí jak dým, to dneska proklatě vím,\
-  jedno však musím se ptát,\
-  proč jsem se vracel tak rád?
+  že láska mizí jak #c[G]dým, #c[H7]to dneska proklatě #c[Emi]vím,\
+  #c[C]jedno však #c[C\#dim]musím se #c[G]ptát,\
+  #c[G]proč jsem se #c[D7]vracel tak #c[G]rád?
 ]

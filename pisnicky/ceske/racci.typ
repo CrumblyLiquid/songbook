@@ -29,10 +29,10 @@
 
 #chorus[
   #rep(3)[
-    Já a #c[Emi]ty, vlna #c[G]za vlnou\
+    #snip[Já a #c[Emi]ty, vlna #c[G]za vlnou]\
     #c[Hmi]to moře mává #c[A]křídly
   ]
-]
+]<racci>
 
 #verse[
   #c[Emi]Stařičký démon Posei#c[G]don\
@@ -43,6 +43,4 @@
   #c[Hmi]nežene srdce do pas#c[A]tí
 ]
 
-#chorus[
-  Já a ty, vlna za vlnou...
-]
+#chorus(ref: <racci>)

@@ -17,10 +17,10 @@
 ]
 
 #verse[
-  Život jde dál, lásko, musíme si zvykat,\
-  a není dobrý na tý cestě zůstat sám,\
-  pro jeden smutek nemá cenu stokrát vzlykat,\
-  když má svět otevřenou náruč dokořán.
+  Život jde #c[Ami]dál, lásko, musíme si #c[Dmi/A]zvykat,\
+  a není #c[G]dobrý na tý cestě zůstat #c[C]sám,#c[Emi/H]\
+  pro jeden #c[Ami]smutek nemá cenu stokrát #c[Dmi]vzlykat,\
+  když má svět #c[E]otevřenou náruč doko#c[Ami]řán.#c[G/H]
 ]
 
 // TODO: Odsazení?
@@ -32,10 +32,10 @@
 ]
 
 #verse[
-  V uších mi pořád zněly tvoje něžný věty,\
-  a do vlasů ti sedal bílej sníh,\
-  z oblohy černý jak díra mezi světy,\
-  se na mě snášel a studil na dlaních.
+  V uších mi #c[Ami]pořád zněly tvoje něžný #c[Dmi/A]věty,\
+  a do vla#c[G]sů ti sedal bílej #c[C]sníh,#c[Emi/H]\
+  z oblohy #c[Ami]černý jak díra mezi #c[Dmi]světy,\
+  se na mě #c[E]snášel a studil na dla#c[Ami]ních.#c[Gmi/H]
 ]
 
 #chorus[
@@ -43,10 +43,10 @@
 ]
 
 #verse[
-  V tom baru nevěděli, že je venku krize,\
-  z rádia zpíval Cohen "Lásko, jsem tvůj muž",\
-  tys vešla dovnitř jak zhmotnění mý vize,\
-  jako když do srdce mi někdo vrazí nůž.
+  V tom baru #c[Ami]nevěděli, že je venku #c[Dmi/A]krize,\
+  z rádia zpíval #c[G]Cohen "Lásko, jsem tvůj #c[C]muž",#c[Emi/H]\
+  tys vešla #c[Ami]dovnitř jak zhmotnění mý #c[Dmi]vize,\
+  jako když do #c[E]srdce mi někdo vrazí #c[Ami]nůž.#c[Gmi/H]
 ]
 
 #chorus[

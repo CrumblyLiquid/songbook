@@ -22,34 +22,34 @@
 ]<hallelujah>
 
 #verse[
-  Your faith was strong but you needed proof\
-  You saw her bathing on the roof\
-  Her beauty and the moonlight overthrew ya\
-  She tied you to her kitchen chair\
-  She broke your throne and she cut your hair\
-  And from your lips she drew the Hallelujah
+  Your #c[C]faith was strong but you #c[Ami]needed proof\
+  You #c[C]saw her bathing #c[Ami]on the roof\
+  Her #c[F]beauty and the #c[G]moonlight over#c[C]threw ya#c[G]\
+  She #c[C]tied you to her #c[F]kitchen #c[G]chair\
+  She #c[Ami]broke your throne and she #c[F]cut your hair\
+  And #c[G]from your lips she #c[E]drew the Halle#c[Ami]lujah
 ]
 
 #chorus(ref: <hallelujah>)
 
 #verse[
-  You say I took the name in vain, \
-  I don't even know the name \
-  but if I did, well really, what's it to ya? \
-  There's a blaze of light in every word, \
-  it doesn't matter which you heard, \
-  the holy or the broken Hallelujah. \
+  You #c[C]say I took the #c[Ami]name in vain, \
+  #c[C]I don't even #c[Ami]know the name \
+  but #c[F]if I did, well #c[G]really, what's it #c[C]to ya?#c[G] \
+  There's a #c[C]blaze of light in #c[F]every #c[G]word, \
+  it #c[Ami]doesn't matter #c[F]which you heard, \
+  the #c[G]holy or the #c[E]broken Halle#c[Ami]lujah. \
 ]
 
 #chorus(ref: <hallelujah>)
 
 #verse[
-  I did my best, it wasn't much, \
-  I couldn't feel, so I tried to touch, \
-  I've told the truth, I didn't come to fool ya. \
-  And even though it all went wrong, \
-  I'll stand before the Lord of Song \
-  with nothing on my tongue but Hallelujah \
+  I #c[C]did my best, it #c[Ami]wasn't much, \
+  I #c[C]couldn't feel, so I #c[Ami]tried to touch, \
+  I've #c[F]told the truth, I #c[G]didn't come to fool y#c[C]a.#c[G] \
+  And #c[C]even though it #c[F]all went #c[G]wrong, \
+  I'll #c[Ami]stand before the #c[F]Lord of Song \
+  with #c[G]nothing on my #c[E]tongue but Halle#c[Ami]lujah \
 ]
 
 #chorus(ref: <hallelujah>)

@@ -21,28 +21,28 @@
 ]<montgomery-chorus>
 
 #verse[
-  Na kopečku v prachu cesty,\
-  leží i tvůj generál,\
-  v ruce šátek od nevěsty,\
-  ale ruka leží dál.
+  #c[D]Na kopečku v prachu #c[G]cesty,#c[Emi]\
+  #c[A7]leží i tvůj gene#c[D]rál,#c[A7]\
+  #c[D]v ruce šátek od ne#c[G]věsty,#c[Emi]\
+  #c[A7]ale ruka leží #c[D]dál.#c[A7]
 ]
 
 #chorus(ref: <montgomery-chorus>)
 
 #verse[
-  Tvář má zšedivělou strachem,\
-  zbylo v ní pár těžkejch chvil,\
-  proužek krve stéká prachem,\
-  déšť mu slepil vlas jak jíl.
+  #c[D]Tvář má zšedivělou #c[G]strachem,#c[Emi]\
+  #c[A7]zbylo v ní pár těžkejch #c[D]chvil,#c[A7]\
+  #c[D]proužek krve stéká #c[G]prachem,#c[Emi]\
+  #c[A7]déšť mu slepil vlas jak #c[D]jíl.#c[A7]
 ]
 
 #chorus(ref: <montgomery-chorus>)
 
 #verse[
-  Déšť ti šeptá jeho jméno,\
-  šeptá ho i listoví,\
-  lásku měl rád víc než život,\
-  to ti nikdy nepoví.
+  #c[D]Déšť ti šeptá jeho #c[G]jméno,#c[Emi]\
+  #c[A7]šeptá ho i listo#c[D]ví,#c[A7]\
+  #c[D]lásku měl rád víc než #c[G]život,#c[Emi]\
+  #c[A7]to ti nikdy nepo#c[D]ví.#c[A7]
 ]
 
 #chorus(ref: <montgomery-chorus>)

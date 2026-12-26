@@ -15,10 +15,10 @@
 ]
 
 #verse[
-  Napravo, nalevo, nebudu mít klid,\
-  dala mi najevo, že mě nechce mít,\
-  zbitej a špinavej, tancuju sám,\
-  váš pohled káravej už dávno znám.
+  Napravo, #c[C]nalevo, nebudu mít #c[Ami]klid,\
+  dala mi #c[C]najevo, že mě nechce #c[Ami]mít,\
+  zbitej a #c[C]špinavej, tancuju #c[Ami]sám,\
+  váš pohled #c[Dmi]káravej už dávno #c[G]znám.
 ]
 
 #chorus[
@@ -29,10 +29,10 @@
 ]<na-kolena>
 
 #verse[
-  Cigáro do koutku si klidně dám,\
-  tuhletu pochoutku vychutnám sám,\
-  kašlu vám na bonton, vejmysly chytrejch hlav,\
-  sere mě Tichej Don a ten váš tupej dav.
+  Cigáro #c[C]do koutku si klidně #c[Ami]dám,\
+  tuhletu #c[C]pochoutku vychutnám #c[Ami]sám,\
+  kašlu vám #c[C]na bonton, vejmysly chytrejch #c[Ami]hlav,\
+  sere mě #c[F]Tichej Don a ten váš tupej #c[G]dav.
 ]
 
 #chorus(ref: <na-kolena>)[

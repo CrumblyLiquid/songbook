@@ -19,7 +19,7 @@
   #c[E]Kačer, úú, #c[C]teď k vám děti #c[D]z dálky letí\
   #c[E]Kačer, úú, #c[C]přináší sem #c[D]kouzelnou zem\
   #c[E]Kačer
-]
+]<kacer>
 
 #verse[
   #c[F\#mi]Kačeři přijdou #c[E]když jsi v nouzi\
@@ -27,10 +27,14 @@
   #c[F\#]Zavolat jen stačí heslo:
 ]
 
-#chorus[
-  #c[F\#]Kačer, úú, #c[D]teď k vám děti z #c[E]dálky letí\
-  #c[F\#]Kačer, úú, #c[D]přináší sem #c[E]kouzelnou zem\
-  #c[F\#]Kačer, úú, #c[D]na tváře smích #c[E]přináší pan\
-  #c[F\#]Kačer, uú.
+#chorus(ref: <kacer>)[
+  #transpose_offset(2)[
+    #primary[
+      #c[E]Kačer, úú, #c[C]teď k vám děti z #c[D]dálky letí\
+      #c[E]Kačer, úú, #c[C]přináší sem #c[D]kouzelnou zem\
+      #c[E]Kačer, úú, #c[C]na tváře smích #c[D]přináší pan\
+      #c[E]Kačer, uú.
+    ]
+  ]
 ]
 

@@ -20,8 +20,8 @@
 #c[D]můj #c[D7]pyšný #c[G]hlupáku, #c[A7]tebe já #c[D]znám.
 ]<hlupaku-najdu-te-chorus>
 #verse[
-Sotva byl váš svět stvořený, sotva byl váš svět stvořen,\
-pustila hloupost kořeny, pustila hloupost kořen.\
+#c[D]Sotva byl váš svět #c[G]stvoře#c[D]ný, #c[D]sotva byl váš svět #c[A]stvořen,\
+#c[D]pustila #c[D7]hloupost #c[G]koře#c[D]ny, #c[A]pustila hloupost #c[D]kořen.\
 Rodina zdravých mamlasů valí se jako proud,\
 jde s námi z časů do časů, dá se s tím vůbec hnout?
 ]
